@@ -1,5 +1,28 @@
 # Team and Title Details
 # Overview of the Project
+
+# Smart Living Community
+
+## Project Overview
+
+The **Smart Living Community** project is a digital platform designed to enhance the living experience in residential communities. It streamlines communication, improves service efficiency, and fosters a more connected environment for residents, property managers, and community committee members.
+
+### Key Features
+
+- **Maintenance Requests**: Residents can submit and track maintenance and plumbing requests online, ensuring quick responses and clear communication.
+  
+- **Notifications and Alerts**: Residents and committee members can receive and send notifications about community events, utility outages (e.g., water, power), and emergency situations (e.g., gas leaks, security breaches).
+  
+- **Utility and Payment Management**: The platform allows residents to view utility usage, bills, and receive reminders for rent or dues. Convenient online payment options are available, along with access to detailed billing history.
+  
+- **Community Engagement**: The platform includes a digital bulletin board for buying, selling, or trading items, and supports online polls or surveys, allowing residents to actively participate in community decisions.
+  
+- **Event and Facility Management**: Residents are notified about community events and new services. The system also allows for guest pass requests, while committee members can manage facility usage, monitor system performance, and send event notifications.
+  
+- **Security and Visitor Access**: Security officers can manage visitor logs, monitor live camera feeds, and send notifications about suspicious activities or individuals in the building.
+  
+- **Sustainability and Waste Management**: Educational campaigns on waste reduction and recycling practices are facilitated through the platform, along with notifications about waste collection schedules.
+
 # Project flow screens and flow
 # User Interface
 # Usage
