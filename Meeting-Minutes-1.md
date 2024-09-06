@@ -28,8 +28,8 @@
 
 ## Actions
 
-| Action                            | Allocated Team Member(s) | Deadline      |
-|------------------------------------|--------------------------|---------------|
+|: Action                            :|: Allocated Member(s) :|: Deadline      :|
+|:------------------------------------:|:--------------------------:|:---------------:|
 | **Documentation Tool: Javadoc**    | JK                       | 16/09/2024    |
 | **Documentation Tool: Doxygen**    | HT                       | 16/09/2024    |
 | **Documentation Tool: Sphinx with Java support** | SA              | 16/09/2024    |
