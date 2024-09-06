@@ -1,7 +1,7 @@
  # Date Time and Platform
- 05-SEPTEMBER-2024 AT 11:35 AM in CSE203 
+ `05-SEPTEMBER-2024` `11:35 AM` `CSE203` 
 # Meeting Chair and Note Taker
-  Irtifa Haider Ahona Shanjida Alam
+  `Irtifa Haider Ahona` `Shanjida Alam`
 # Information Updates/Reminders
 * We are going to work on a project.
 * Everyone should be able to use git, github wiki’s, Trello, Discord.
