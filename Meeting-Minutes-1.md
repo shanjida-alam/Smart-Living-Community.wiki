@@ -5,6 +5,7 @@
 **Start Time:** 3:00 PM  
 **End Time:** 4:30 PM  
 
+
 **Attendees:**  
 - Solaimi Hamid (SH)  
 - Shanjida Alam (SA)  
@@ -13,7 +14,6 @@
 - Tanvir Hossain (TH)  
 - Jubaer Ahmad Khan (JK)
 
----
 
 ## Decisions
 1. We will use the following for the project:
@@ -24,7 +24,6 @@
 3. **HT** will provide the meeting agenda for the next meeting.
 4. The application name is still under consideration.
 
----
 
 ## Actions
 
