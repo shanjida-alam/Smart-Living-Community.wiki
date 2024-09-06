@@ -21,7 +21,7 @@
    - **Language:** Java, XML
    - **Framework:** Android SDK
 2. Two sections of the SRS were distributed to everyone.
-3. **HT** will provide the meeting agenda for the next meeting.
+3. **HT** will provide the **Meeting Agenda 2** for the next meeting.
 4. The application name is still under consideration.
 
 
