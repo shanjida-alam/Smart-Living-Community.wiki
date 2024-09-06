@@ -1,4 +1,0 @@
-- [Home](Home)
-- [Welcome to Smart Living Community!](Welcome-to-Smart-Living-Community)
-- [Meeting Agenda 1](Meeting-Agenda-1)
-- [Meeting Minutes 1](Meeting-Minutes-1)
