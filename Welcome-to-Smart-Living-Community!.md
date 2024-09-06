@@ -32,6 +32,8 @@ The **Smart Living Community** project is a digital platform designed to enhance
 - **Sustainability and Waste Management**: Educational campaigns on waste reduction and recycling practices are facilitated through the platform, along with notifications about waste collection schedules.
 
 # Project flow screens and flow
+![Alt text](Workflow.png)
+
 # User Interface
  1.Login
 After clicking on login button, a login form will be showed.
