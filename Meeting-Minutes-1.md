@@ -1,8 +1,10 @@
 # Meeting Notes - 06-09-2024
 
 **Date/Duration/Platform:** 06-09-2024, 1hour 30 minutes, Discord  
+
 **Start Time:** 3:00 PM  
 **End Time:** 4:30 PM  
+
 **Attendees:**  
 - Solaimi Hamid (SH)  
 - Shanjida Alam (SA)  
