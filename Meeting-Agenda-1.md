@@ -6,9 +6,9 @@
 * We are going to work on a project.
 * Everyone should be able to use git, github wiki’s, Trello, Discord.
 # Decisions Needed
-  *	Decision about the programming language that we will use in the project.
+  *	Decision about the **programming language** that we will use in the project.
 
-  *	Decision about the frameworks (for implementation purposes) that we will use in the project.
+  *	Decision about the **frameworks** (for implementation purposes) that we will use in the project.
 
 # General Items
 
