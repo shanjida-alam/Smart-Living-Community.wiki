@@ -1,5 +1,3 @@
-<<<<<<< HEAD
-=======
 # Team and Title Details
 [[JU_ABC]]
 * Jubaer Ahmad Khan - ID-402
@@ -35,10 +33,9 @@ The **Smart Living Community** project is a digital platform designed to enhance
 ![Alt text](Workflow.png)
 
 # User Interface
- 1.Login
-After clicking on login button, a login form will be showed.
-In the form, Username/E-mail and Password input field is viewed.
-The informations being correct, clicking on Login button will direct the user to homepage of the system.
+ 
+
+ 
 # Usage
 The Smart Living Community App is designed to provide a user friendly interface. Here describe the mechanics or flows of the project:
  **User Login:**
@@ -46,7 +43,7 @@ The Smart Living Community App is designed to provide a user friendly interface.
      **Authentication:** The app authenticates the user's credentials with the server.
      **Success:** If the credentials are valid, the user is logged in and redirected to the dashboard.
      **Failure:** If the credentials are invalid, the user is presented with an error message and prompted to try again.
->>>>>>> 1be4f43cafef22f4d2f6ecac66f870d7b0fb56cc
+
 # Assests
 The Smart Living Community project needs multiple assets which are:
 
