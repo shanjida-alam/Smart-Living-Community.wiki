@@ -30,7 +30,7 @@
 
 | Action                            | Allocated Member(s) | Deadline      |
 |:------------------------------------:|:--------------------------:|:---------------:|
-| **Complete the Incomplete Sections of SRS**         | HT,SA,SH            | 13/09/2024    |
+| **Complete the Incomplete Sections of SRS**         | IH,HT,JK,TH,SA,SH            | 13/09/2024    |
 | **Review Completed Sections of SRS**     | IH,HT,JK,TH,SA,SH                       | 14/09/2024    |
 | **Improve User Stories**              | IH,HT,JK,TH,SA,SH                       | 14/09/2024    |
 
