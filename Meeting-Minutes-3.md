@@ -17,20 +17,21 @@
 
 ## Decisions
 
-1. Incomplete Sections of SRS will be done within the next meeting.
-2. Review on completed section of SRS.
-3. Application Name should be decided within the next meeting.
-4. **Jk** will provide the **Meeting Agenda 3** for the next meeting and 
-   **TH** will provide the **Meeting Minutes 3** for the next meeting.
+1. Android Application name is initally named as "SmartApt".
+2. A "Review" column will be introduced in Trello, where everyone can add their digital signature to review each assigned task.
+3. The completed section of the SRS will be reviewed.
+4. Functional requirements will be reallocated.
+5. User stories will be improved to refine the SRS.
+6. The final application name should be decided in the next meeting.
+7. **IT** will provide the **Meeting Agenda 4** for the next meeting, and **SA** will provide the **Meeting Minutes 4** for the next meeting.
 
 
 ## Actions
 
 | Action                            | Allocated Member(s) | Deadline      |
 |:------------------------------------:|:--------------------------:|:---------------:|
-| **Functional Requirement**         | IA,HT,JK,TH,SA,SH            | 10/09/2024    |
-| **Non-Functional Requirement**     | IA,HT,JK,TH,SA,SH                       | 10/09/2024    |
-| **Finalize Application Name**      | IA,HT,JK,TH,SA,SH              | 10/09/2024    |
-| **Review on Completed section of SRS**              | IA,HT,JK,TH,SA,SH                       | 13/09/2024    |
+| **Complete the Incomplete Sections of SRS**         | HT,SA,SH            | 13/09/2024    |
+| **Review Completed Sections of SRS**     | IA,HT,JK,TH,SA,SH                       | 14/09/2024    |
+| **Improve User Stories**              | IA,HT,JK,TH,SA,SH                       | 14/09/2024    |
 
 
