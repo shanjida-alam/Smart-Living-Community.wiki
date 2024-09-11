@@ -34,7 +34,7 @@ The **Smart Living Community** project is a digital platform designed to enhance
 
 # User Interface
  
-
+![Preview of the Login interface](Login-interface.png)
  
 # Usage
 The Smart Living Community App is designed to provide a user friendly interface. Here describe the mechanics or flows of the project:
