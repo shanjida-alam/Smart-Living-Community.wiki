@@ -23,7 +23,7 @@
 4. Functional requirements will be reallocated.
 5. User stories will be improved to refine the SRS.
 6. The final application name should be decided in the next meeting.
-7. **IT** will provide the **Meeting Agenda 4** for the next meeting, and **SA** will provide the **Meeting Minutes 4** for the next meeting.
+7. **SA** will provide the **Meeting Agenda 4** for the next meeting, and **IH** will provide the **Meeting Minutes 4** for the next meeting.
 
 
 ## Actions
@@ -31,7 +31,7 @@
 | Action                            | Allocated Member(s) | Deadline      |
 |:------------------------------------:|:--------------------------:|:---------------:|
 | **Complete the Incomplete Sections of SRS**         | HT,SA,SH            | 13/09/2024    |
-| **Review Completed Sections of SRS**     | IA,HT,JK,TH,SA,SH                       | 14/09/2024    |
-| **Improve User Stories**              | IA,HT,JK,TH,SA,SH                       | 14/09/2024    |
+| **Review Completed Sections of SRS**     | IH,HT,JK,TH,SA,SH                       | 14/09/2024    |
+| **Improve User Stories**              | IH,HT,JK,TH,SA,SH                       | 14/09/2024    |
 
 
