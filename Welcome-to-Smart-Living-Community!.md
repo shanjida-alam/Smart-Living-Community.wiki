@@ -34,7 +34,7 @@ The **Smart Living Community** project is a digital platform designed to enhance
 
 # User Interface
 - **Login:** When the user will go to the Login option in the system, they will get directed to the login interface where they must fill up the the input fields with required information, and click on the button 'Login'. The preview of the login interface will look like this,  
-![Preview of the Login interface](\images\Login-interface.png)
+![Preview of the Login interface ](images/Login-interface.png)
  
 # Usage
 The Smart Living Community App is designed to provide a user friendly interface. Here describe the mechanics or flows of the project:
