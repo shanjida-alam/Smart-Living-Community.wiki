@@ -20,8 +20,8 @@
 1. Incomplete Sections of SRS will be done within the next meeting.
 2. Review on completed section of SRS.
 3. Application Name should be decided within the next meeting.
-4. **Jk** will provide the **Meeting Agenda 3** for the next meeting and 
-   **TH** will provide the **Meeting Minutes 3** for the next meeting.
+4. **TH** will provide the **Meeting Agenda 3** for the next meeting and 
+   **JK** will provide the **Meeting Minutes 3** for the next meeting.
 
 
 ## Actions
