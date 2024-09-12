@@ -2,7 +2,9 @@
 <p align="center">
   <img src="images/project-name-motto.png" alt="image description" />
 </p>
+
 ## Project Name: Smart Living Community
+
 ## Team Members: 
 * Mst. Solaimi Hamid (ID-346) 
 * Shanjida Alam (ID-353)
