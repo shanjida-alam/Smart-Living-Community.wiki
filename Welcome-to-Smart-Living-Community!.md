@@ -5,6 +5,7 @@
 * Irtifa Haidar Ahona - ID-354
 * Shanjida Alam - ID-353
 * Tammana Totinee - ID-362
+* Mst. Solaimi Hamid - ID-346
 # Overview of the Project
 
 # Smart Living Community
