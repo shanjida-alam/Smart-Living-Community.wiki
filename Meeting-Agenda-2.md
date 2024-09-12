@@ -1,15 +1,20 @@
 # Date Time and Platform
- `09-SEPTEMBER-2024` `7:30 PM` `DISCORD VOICE CHANNEL` 
+ `14-SEPTEMBER-2024` `12:00 PM` `DISCORD VOICE CHANNEL` 
+
 # Meeting Chair and Note Taker
   `Hasneen Tamanna` `Solaimi Hamid`
-# Information Updates/Reminders
-* The next 3-5 weeks, we are going to work on a project.
-* Everyone should be able to use git, github wiki’s, Trello, Discord.
-# Decisions Needed
-  * Discussion about the **Git-Hub Wiki** that the team will use in the project.
-  * Decision about the **SRS Update** (for our pending Project) that we will work in upcoming days.
 
-  * Decision about the **Documentation tool** and **Coding standard** that we will use for the project.
+# Information Updates/Reminders
+
+* The next 3-5 weeks, we are going to work on a project.
+
+* Everyone should be able to use git, github wiki’s, Trello, Discord.
+
+# Decisions Needed
+
+  * Decision about the **Documentation tool** that will be used for the project.
+
+  * Decision about the **Coding standard** that we will use for the project.
 
 # General Items
 
@@ -23,4 +28,4 @@
 
 *   Allocate one/two team members to check SRS update. They should come up with at-least 2 Features which they will work on.
 
-*   Allocate one/two team members to check Git-Hub wiki. They should come up with ideas and design about wiki pages (with brief summary of the usage) for our upcoming project.
+*   Allocate team members to present on the **Architectural design** that should be used for the project.
