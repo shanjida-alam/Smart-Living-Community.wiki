@@ -1,5 +1,5 @@
 # Team and Title Details
-[[JU_ABC]]
+![Alt text](images/project-name-motto.png)
 * Jubaer Ahmad Khan - ID-402
 * Md. Tanvir Hossain Saon - ID-388
 * Irtifa Haidar Ahona - ID-354
@@ -31,7 +31,8 @@ The **Smart Living Community** project is a digital platform designed to enhance
 - **Sustainability and Waste Management**: Educational campaigns on waste reduction and recycling practices are facilitated through the platform, along with notifications about waste collection schedules.
 
 # Project flow screens and flow
-![Alt text](Workflow.png)
+![Alt text](images/Workflow.png)
+
 
 # User Interface
 - **Login:** When the user will go to the Login option in the system, they will get directed to the login interface where they must fill up the the input fields with required information, and click on the button 'Login'. The preview of the login interface will look like this,  
