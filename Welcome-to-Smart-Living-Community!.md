@@ -2,13 +2,15 @@
 <p align="center">
   <img src="images/project-name-motto.png" alt="image description" />
 </p>
+## Project Name: Smart Living Community
+## Team Members: 
+* Mst. Solaimi Hamid (ID-346) 
+* Shanjida Alam (ID-353)
+* Irtifa Haidar Ahona (ID-354)
+* Tammana Totinee (ID-362)
+* Md. Tanvir Hossain Saon (ID-388)
+* Jubaer Ahmad Khan (ID-402)
 
-* <a href="https://github.com/jubaerkhan49" style="text-decoration:none;">Jubaer Ahmad Khan</a> : ID-402
-* Md. Tanvir Hossain Saon - ID-388
-* Irtifa Haidar Ahona - ID-354
-* Shanjida Alam - ID-353
-* Tammana Totinee - ID-362
-* Mst. Solaimi Hamid - ID-346
 # Overview of the Project
 
 # Smart Living Community
