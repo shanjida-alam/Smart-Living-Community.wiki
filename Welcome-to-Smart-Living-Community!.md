@@ -1,6 +1,6 @@
 # Team and Title Details
 <p align="center">
-  <img src="/images/project-name-motto.png" alt="image description" />
+  <img src="images/project-name-motto.png" alt="image description" />
 </p>
 
 * Jubaer Ahmad Khan - ID-402
