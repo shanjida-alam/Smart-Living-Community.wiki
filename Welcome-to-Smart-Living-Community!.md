@@ -3,7 +3,7 @@
   <img src="images/project-name-motto.png" alt="image description" />
 </p>
 
-* <a href="https://github.com/jubaerkhan29" style="text-decoration:none;">Jubaer Ahmad Khan</a> : ID-402
+* <a href="https://github.com/jubaerkhan49" style="text-decoration:none;">Jubaer Ahmad Khan</a> : ID-402
 * Md. Tanvir Hossain Saon - ID-388
 * Irtifa Haidar Ahona - ID-354
 * Shanjida Alam - ID-353
