@@ -1,11 +1,18 @@
 # Team and Title Details
-[[JU_ABC]]
-* Jubaer Ahmad Khan - ID-402
-* Md. Tanvir Hossain Saon - ID-388
-* Irtifa Haidar Ahona - ID-354
-* Shanjida Alam - ID-353
-* Tammana Totinee - ID-362
-* Mst. Solaimi Hamid - ID-346
+<p align="center">
+  <img src="images/project-name-motto.png" alt="image description" />
+</p>
+
+## Project Name: Smart Living Community
+
+## Team Members: 
+* Mst. Solaimi Hamid (ID-346) 
+* Shanjida Alam (ID-353)
+* Irtifa Haidar Ahona (ID-354)
+* Tammana Totinee (ID-362)
+* Md. Tanvir Hossain Saon (ID-388)
+* Jubaer Ahmad Khan (ID-402)
+
 # Overview of the Project
 
 # Smart Living Community
@@ -31,7 +38,8 @@ The **Smart Living Community** project is a digital platform designed to enhance
 - **Sustainability and Waste Management**: Educational campaigns on waste reduction and recycling practices are facilitated through the platform, along with notifications about waste collection schedules.
 
 # Project flow screens and flow
-![Alt text](Workflow.png)
+![Alt text](images/Workflow.png)
+
 
 # User Interface
 - **Login:** When the user will go to the Login option in the system, they will get directed to the login interface where they must fill up the the input fields with required information, and click on the button 'Login'. The preview of the login interface will look like this,  
@@ -43,11 +51,13 @@ The **Smart Living Community** project is a digital platform designed to enhance
 # Usage
 The Smart Living Community App is designed to provide a user friendly interface. Here describe the mechanics or flows of the project:
  **User Login:**
-     **Login Screen:**  The user is presented with a login screen that requires their username and password.
-     **Authentication:** The app authenticates the user's credentials with the server.
-     **Success:** If the credentials are valid, the user is logged in and redirected to the dashboard.
-     **Failure:** If the credentials are invalid, the user is presented with an error message and prompted to try again.
-
+    - **Login Screen:**  The user is presented with a login screen that requires their username and password.
+    - **Authentication:** The app authenticates the user's credentials with the server.
+    - **Success:** If the credentials are valid, the user is logged in and redirected to the dashboard.
+    - **Failure:** If the credentials are invalid, the user is presented with an error message and prompted to try again.
+	<p align="center">
+  <img src="images/Workflow1.png" alt="image description" />
+</p>
 # Assests
 The Smart Living Community project needs multiple assets which are:
 

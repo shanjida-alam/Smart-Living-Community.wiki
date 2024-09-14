@@ -1,5 +1,5 @@
 # Date Time and Platform
- `14-SEPTEMBER-2024` `12:00 PM` `DISCORD VOICE CHANNEL` 
+ `14-SEPTEMBER-2024` `10:30 PM` `DISCORD VOICE CHANNEL` 
 
 # Meeting Chair and Note Taker
   `Hasneen Tamanna` `Solaimi Hamid`
