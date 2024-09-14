@@ -1,1 +1,1 @@
-[View Coding Standards PDF](https://github.com/username/repository/raw/main/path/to/your/file.pdf)
+[View Coding Standards PDF](https://github.com/shanjida-alam/Smart-Living-Community/blob/main/resources/Coding%20Standard%203.pdf)
