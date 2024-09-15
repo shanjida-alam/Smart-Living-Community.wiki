@@ -9,16 +9,22 @@ Shanjida Alam
 ## What is Sphinx?
 Sphinx is an open-source documentation generation tool that helps create and maintain high-quality documentation for software projects, libraries, APIs, and other text-based documentation requirements. It was originally developed for documenting Python projects but has since expanded to support multiple programming languages including Java. Sphinx generates documentation in various formats such as HTML, PDF, LaTeX, and ePub from source files written in reStructuredText or Markdown.
 ## Documentation
-To view the overview of Sphinx, [click here](https://www.sphinx-doc.org/en/master/)
+To view the overview of Sphinx, click [here](https://www.sphinx-doc.org/en/master/)
 # Installation
 ***
 ## How to install Sphinx?
+Click [here](https://youtu.be/jyrfgwhOmNQ?si=SyMOwJg-1YGRt3LK)
 ## How to make Sphinx documentation?
+Click [here](https://youtu.be/BWIrhgCAae0?si=wS91eOwVjRL8WLML)
 
 # Usage
 ***
 
 
 ## Source Code
+Here are the source codes of one python files the we’ve created: addition
+<p align="center">
+  <img src="images/sphinx-1.png" alt="image description" />
+</p>
 # Pros and Cons of Sphinx
 ***
