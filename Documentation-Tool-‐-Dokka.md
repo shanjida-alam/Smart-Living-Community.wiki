@@ -2,9 +2,6 @@
 
 ## Author: Jubaer Ahmad Khan  
 **Date:** 15 September, 2024  
-**University:** Jahangirnagar University  
-**University Address:** Savar, Dhaka-1342  
-
 ---
 
 ## Table of Contents
