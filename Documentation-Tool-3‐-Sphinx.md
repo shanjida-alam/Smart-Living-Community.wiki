@@ -26,6 +26,16 @@ Here are the source codes of one python files the we’ve created: addition
 <p align="center">
   <img src="images/sphinx-1.png" alt="image description" />
 </p>
+
 ## Produce Documentation
+Here is the documentation created for this python files.
+<p align="center">
+  <img src="images/sphinx_produce_documentation_1.png" alt="image description" />
+</p>
+
+<p align="center">
+  <img src="images/sphinx_produce_documentation_2.png" alt="image description" />
+</p>
+
 # Pros and Cons of Sphinx
 ***
