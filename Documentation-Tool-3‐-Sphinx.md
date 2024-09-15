@@ -39,3 +39,19 @@ Here is the documentation created for this python files.
 
 # Pros and Cons of Sphinx
 ***
+## Why Sphinx?
+*	Markup language support 
+*	Automatic document generation 
+*	Extensibility 
+*	Cross-referencing and indexing 
+*	Multiple output formats 
+*	Integration with version control systems
+
+## Why not Sphinx?
+*	Mastering the syntaxes and understanding the configuration options can take time for      beginners. 
+*	Complex for simple projects. 
+*	Integration with non-python projects might require additional effort or workarounds.
+
+Despite these limitations, Sphinx remains a powerful and widely used documentation tool in the 
+software development community.
+
