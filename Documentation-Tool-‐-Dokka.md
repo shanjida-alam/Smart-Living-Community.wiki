@@ -4,19 +4,7 @@
 **Date:** 15 September, 2024  
 ---
 
-## Table of Contents
-- [Introduction](#introduction)
-- [Objective](#objective)
-- [Installation and Working Process](#installation-and-working-process)
-  - [Installation](#installation)
-  - [Working Process](#working-process)
-- [Pros and Cons](#pros-and-cons)
-  - [Pros](#pros)
-  - [Cons](#cons)
-
----
-
-## Introduction
+## What is Dokka ?
 Dokka is a powerful documentation tool specifically designed for Kotlin and Java projects. It generates documentation from comments written in Javadoc or KDoc, which makes it particularly useful for developers using Android Studio, Java, and XML in their projects. In this report, I evaluate Dokka as a potential documentation tool for my project development process using Android Studio.
 
 ---
