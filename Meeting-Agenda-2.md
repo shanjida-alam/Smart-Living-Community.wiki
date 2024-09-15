@@ -1,5 +1,7 @@
 # Date Time and Platform
- `14-SEPTEMBER-2024` `01:00 PM` `DISCORD VOICE CHANNEL` 
+ `14-SEPTEMBER-2024` `10:00 PM` `DISCORD VOICE CHANNEL` `-->` `Postponed`
+ `15-SEPTEMBER-2024` `01:00 PM` `CSE 203` `-->` `Rescheduled`
+
 
 # Meeting Chair and Note Taker
   `Hasneen Tamanna` `Solaimi Hamid`
