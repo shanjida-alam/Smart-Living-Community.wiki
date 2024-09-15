@@ -1,5 +1,5 @@
 # **Author**
-`Shanjida Alam`
+`Shanjida Alam (SA)`
 # **Sphinx Documentation**
 ***
 
