@@ -576,8 +576,7 @@ So that, I can log into the system and have security-related access to it.
 
 **Confirmation:**
 - **Success:**
-– Upon selecting the Resident Type: Security Guard and clicking on the
-‘Submit’ button, the unit code is verified as a Security Guard.
+– Upon selecting the Resident Type: Security Guard and clicking on the ‘Submit’ button, the unit code is verified as a Security Guard.
 <br>
 – Display message: “Your registration as a Security Guard is successful”.
 <br>
@@ -602,16 +601,18 @@ registration”.
 <br>
 
 **Confirmation**
-- **Success Criteria:**
-– Upon clicking on the ‘Login’ button, the user interface is directed to the main page/homepage of the system.
+- **Success Criteria:** 
+<br>
+– Upon clicking on the ‘Login’ button, the user interface is directed to the main page/homepage of the system. <br>
 – Display message: “Login successful”.
 
 <br>
 
-**Failure Criteria:**
-– Display message: “Your unit code is invalid”.
-– Display message: “Your Password is incorrect”.
-– Display message: “Login failed! Please try again”.
+- **Failure Criteria:** 
+<br>
+– Display message: “Your unit code is invalid”. <br>
+– Display message: “Your Password is incorrect”. <br>
+– Display message: “Login failed! Please try again”. <br>
 – Display message: “Please provide correct and valid unit code and password.
 <br>
 
@@ -623,13 +624,15 @@ registration”.
 <br>
 **Confirmation:**
 - **Success Critera:**
-– pon clicking on the ‘Login’ button, the user interface is directed to the main page/homepage for the secretary(admin) or manager.
+<br>
+– pon clicking on the ‘Login’ button, the user interface is directed to the main page/homepage for the secretary(admin) or manager. <br>
 – Display message: “Login successful”.
 
 - **Failure Criteria**
-– Display message: “Your administrative code is invalid”.
-– Display message: “Your Password is incorrect”.
-– Display message: “Login failed! Please try again”.
+<br>
+– Display message: “Your administrative code is invalid”. <br>
+– Display message: “Your Password is incorrect”. <br>
+– Display message: “Login failed! Please try again”. <br>
 – Display message: “Please provide correct and valid unit code and password.”
 
 
@@ -642,27 +645,21 @@ my living experience.
 <br>
 
 **Confirmation:**
-- **Success Criteria:** 
+- **Success Criteria:** <br>
 – Residents can easily view and update their personal profile, including their contact 
-information and property details. 
+information and property details. <br> 
 – Any changes to the profile (e.g., contact info or property details) should show 
-immediately in the system and be accessible by community managers or service 
-providers who need it. 
-– The resident’s profile should integrate with other system features (e.g., booking 
-amenities, service requests, payments) so that their preferences and details are 
-shown in their profile. 
+immediately in the system and be accessible by community managers or service providers who need it. <br>
+– The resident’s profile should integrate with other system features (e.g., booking amenities, service requests, payments) so that their preferences and details are shown in their profile. <br>
 – The system provides residents to add optional information, such as emergency 
 contacts. 
 <br>
 
-- **Failure Criteria:** 
-–If residents are unable to create and update their profiles due to system or technical 
-errors. 
-– If profile details are not properly connected to other system features, like service 
-requests or booking amenities, residents may face issues when trying to use those 
-services. 
+- **Failure Criteria:** <br>
+–If residents are unable to create and update their profiles due to system or technical errors. <br>
+– If profile details are not properly connected to other system features, like service requests or booking amenities, residents may face issues when trying to use those services. <br>
 – Resident changes the profile information, but it doesn't immediately update their 
-profile due to technical or network errors or it takes a long time to update. 
+profile due to technical or network errors or it takes a long time to update. <br>
 – If residents log in to the system after a few months and try to manage their profile 
 in a different time zone, then the system will notify them with the proper reason.
 <br>
@@ -674,21 +671,21 @@ contact information and property details.
 <br>
 
 **Confirmation:**
-- **Success Criteria:** 
+- **Success Criteria:** <br>
 – The secretary/manager can easily view and update their personal profile, including 
-their contact information and property details. 
-– The secretary/manager can easily oversee the updating of the resident profiles. 
+their contact information and property details. <br>
+– The secretary/manager can easily oversee the updating of the resident profiles. <br>
 – The secretary/manager can track the progress of the service and all other related 
-activities. 
+activities. <br>
 – The secretary/manager can communicate with the resident through their profiles 
 using the message or notification features of the system. 
 <br>
 
-- **Failure Criteria:** 
-– If the secretary/manager cannot properly log in to the system. 
+- **Failure Criteria:** <br>
+– If the secretary/manager cannot properly log in to the system. <br>
 – If residents do not properly update their profile information or incomplete their 
 profile, then the system notifies both residents and secretary/managers with clear 
-reasons. 
+reasons. <br>
 – When residents change their profile information, it doesn't update in real-time; 
 systems must notify them. 
 <br>
@@ -702,7 +699,7 @@ systems must notify them.
 
 - **Success Criteria:** 
 – The security manager can easily update and manage his profile, including his contact 
-information and security services offered. 
+information and security services offered. <br>
 – The profile of the security manager integrates with the security system features, and then 
 he can easily monitor and track the visitors of the system. 
 <br>
@@ -710,10 +707,13 @@ he can easily monitor and track the visitors of the system.
 - **Failure Criteria:** 
 – If security manager trying to log in to the system after a few months and trying to 
 manage their profile in a different time zone, then the system will notify them with 
-the proper reason. 
+the proper reason. <br>
 – If security manager does not properly update their profile information or incomplete 
 their profile, then the system notifies both security manager and secretary/managers 
 with clear reasons.
+<br> 
+
+
 ###  3.1.4. Dashboard
 **As a Resident,**
 
@@ -807,19 +807,18 @@ Failure Criteria:
 <br>
 
 **Confirmation:**
-- **Success Criteria:**
-– A distinct alarm tone for every mentioned emergency will ring that will alert the residents.
-– Display message: “EMERGENCY ALERT! Fire detected in the building.
-Please evacuate immediately from the nearest exit. Please DO NOT use the lift.”
-– Display message: “EMERGENCY ALERT! Earthquake detected in the area. Please seek shelter immediately and follow emergency protocol. Please DO NOT use the lift.”
-– Display message: “WARNING! Gas leak detected in the building/ in your area. Please leave the premises immediately.”
-– Display message: “ATTENTION! Unauthorized access detected in the building. Secure your area and REPORT any suspicious activity immediately.”
+- **Success Criteria:** <br>
+– A distinct alarm tone for every mentioned emergency will ring that will alert the residents. <br>
+– Display message: “EMERGENCY ALERT! Fire detected in the building. Please evacuate immediately from the nearest exit. Please DO NOT use the lift.” <br>
+– Display message: “EMERGENCY ALERT! Earthquake detected in the area. Please seek shelter immediately and follow emergency protocol. Please DO NOT use the lift.” <br>
+– Display message: “WARNING! Gas leak detected in the building/ in your area. Please leave the premises immediately.” <br>
+– Display message: “ATTENTION! Unauthorized access detected in the building. Secure your area and REPORT any suspicious activity immediately.” <br>
 
-- **Failure Criteria:**
-– The system is unable to send alerts due to server failure or corrupted database.
-– The alerts are sent to the residents but after a significant amount of time delay.
-– The residents receive wrong or incomplete alerts, resulting in confusion and a false sense of security.
-– The system fails to maintain the alert sequence, such as the notification being sent but the alarm not ringing, or the alarm ringing but the emergency message not being sent.
+- **Failure Criteria:** <br>
+– The system is unable to send alerts due to server failure or corrupted database. <br>
+– The alerts are sent to the residents but after a significant amount of time delay. <br>
+– The residents receive wrong or incomplete alerts, resulting in confusion and a false sense of security. <br>
+– The system fails to maintain the alert sequence, such as the notification being sent but the alarm not ringing, or the alarm ringing but the emergency message not being sent. <br>
 
 
 ###  3.1.8. Event Management
