@@ -25,7 +25,7 @@ _September 2024_
 ***
 # Chapter 1: Introduction
 ## <a name='Purpose'></a>1.1 Purpose
-This document outlines the software requirements for SmartLiv – A Smart Living
+This document outlines the software requirements for LivSmart – A Smart Living
 Community, version 1.0. The system is designed to streamline operations within res-
 idential communities by providing a unified platform for essential tasks. It focuses
 on improving internal management and communication, allowing residents to handle
