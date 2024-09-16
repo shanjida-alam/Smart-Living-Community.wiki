@@ -859,7 +859,86 @@ I can ensure the safety and security of the community.
 ###  3.1.12. Issue Express
 ###  3.1.13. Reservation and Booking
 ###  3.1.14. Community Trade
-###  3.1.15. Directory 
+**As a Resident**,  
+**I want to**:
+- Post items for sale, including descriptions, images, and prices.
+- Browse and view items listed for sale by other residents.
+- Purchase items and receive a confirmation upon completion of the transaction.
+
+**So that**, I can participate in the community trade, buying and selling items securely and conveniently within the platform.
+
+### Confirmation:
+
+- **Success:**
+  - Residents can successfully post items with complete details, and view and purchase items listed by others.
+  - The system processes transactions securely, notifying both buyer and seller.
+  - Issues with transactions can be reported and addressed through the platform’s dispute resolution system.
+  - Feedback can be left after the transaction, viewable by other users.
+
+- **Failure:**
+  - Items cannot be listed or viewed if there are missing details (e.g., description, price) or if the image upload fails.
+  - Transactions fail if the system encounters technical issues or if the item is no longer available.
+  - Feedback submission fails due to system errors or if the transaction is incomplete.
+
+## Oversee and Approve Community Trade Transactions
+
+**As a Manager**,  
+**I want to**:
+- Approve and oversee all items listed for sale to ensure compliance with community policies.
+- Handle disputes and refund requests between buyers and sellers.
+- Monitor the overall transaction process, ensuring secure and fair trade practices.
+
+**So that**, I can maintain the integrity of the community trade platform, ensuring fair practices and resolving disputes efficiently.
+
+### Confirmation:
+
+- **Success:**
+  - The manager reviews and approves sales requests, ensuring compliance with policies.
+  - Disputes between buyers and sellers are resolved, with refunds processed if necessary.
+  - Notifications are sent to both buyer and seller regarding the status of transactions and disputes.
+
+- **Failure:**
+  - Sales requests remain pending if not reviewed or approved by the manager.
+  - Disputes are unresolved if not addressed, leading to user dissatisfaction.
+  - Refund requests are not processed if the external payment service fails.
+
+###  3.1.15. Directory
+**As a Resident**,  
+**I want to** access, search, and view contact details of community members in the directory,  
+**So that** I can quickly find the right person to communicate with, resolve issues, and facilitate connections efficiently.
+
+### Confirmation:
+
+- **Success:**
+  - The resident can successfully access the directory from the community platform, using the search function to easily find and view updated relevant contact details by name or role.
+  - The resident can initiate communication directly from the platform (via phone or email) by selecting a contact.
+  
+- **Failure:**
+  - If the system views "No Search Results were found," residents can't contact their necessary community members.
+  - If the contact details or directory is outdated, residents can't contact their desired parties.
+  - Unauthorized persons attempt to export directory information to a CSV or PDF file, causing security issues.
+
+### Manage Community Directory
+
+**As a Manager**,  
+**I want to** access, edit, and manage the community directory, ensuring that contact information for residents is accurate, up-to-date, and easily searchable,  
+**So that** I can facilitate efficient communication within the community, resolve issues promptly, and maintain high service standards.
+
+### Confirmation:
+
+- **Success:**
+  - The manager successfully manages and updates directory information for community members, ensuring the directory is accurate, complete, and easily searchable.
+  - The search functionality allows the manager to efficiently find specific residents by name or role.
+  - The manager can update and verify contact details, ensuring that the directory remains current and reliable.
+  - The manager uses the directory to resolve issues and manage service requests effectively, leading to improved service quality and resident satisfaction.
+
+- **Failure:**
+  - If a system error or data corruption happens, the manager fails to view and update directory information about community members, causing permission issues.
+  - If the system logs a fault, the search function in the directory returns incorrect or incomplete results, and the manager receives an error message.
+  - If the system encounters an error, the manager can’t enter new members' information and can’t save the updated directory.
+  - If there is a data mismatch or inconsistency in the directory information (outdated contact details), the manager has to face discrepancies.
+  - If the system malfunctions, unauthorized persons acting as a manager can attempt to export directory information to a CSV or PDF file, causing security issues.
+  - If the system fails to use keywords or filters, the manager has to search for a community member in the whole directory.
 
 ##  <a name='Non-FunctionalRequirements'></a>3.2 Non-Functional Requirements
 ### Performance Requirements
