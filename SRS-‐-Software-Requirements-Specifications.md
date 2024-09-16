@@ -467,7 +467,7 @@ disrupting service.
 ***
 # Chapter 3: Requirements
 ##   <a name='FunctionalRequirements'></a>3.1 Functional Requirements
-###  3.1.1 Register (Resident)
+###  3.1.1 Register
 **As a resident,**
 <br>
 **I want to** register to the system by providing my personal information, such as name,
@@ -505,7 +505,7 @@ numbers of my family members/ roommates, who will be staying with me,
      conducted.
      <br>
 
-## 3.1.2 Register (Secretary-Admin)
+<!-- ### 3.1.2 Register (Secretary-Admin) -->
 **As a Secretary,**
 <br>
 **I want to** register to the system by going through a separate registration process where
@@ -536,7 +536,7 @@ registration”.
 – Display message: “Please provide all correct and valid information”
 <br>
 
-## 3.1.3 Register(Manager)
+<!-- ### 3.1.3 Register(Manager) -->
 **As a Manager,**
 <br>
 **I want to** register to the system by going through a separate registration process where
@@ -565,7 +565,7 @@ registration”.
 – Display message: “Please provide all correct and valid information”.
 
 
-## 3.1.4 Register (Security Guard)
+<!-- ### 3.1.4 Register (Security Guard) -->
 **As a Security Guard,**
 <br>
 **I want to** register to the system by going through a separate registration process where
@@ -594,6 +594,45 @@ registration”.
 
 
 ###  3.1.2. Login and User Authentication
+**As a resident or a security guard,**
+<br>
+**I want to** log into the system by providing my unit code, name and password,
+<br>
+**So that,** I can finally get directed to the main page/homepage of the system.
+<br>
+
+**Confirmation**
+- **Success Criteria:**
+– Upon clicking on the ‘Login’ button, the user interface is directed to the main page/homepage of the system.
+– Display message: “Login successful”.
+
+<br>
+
+**Failure Criteria:**
+– Display message: “Your unit code is invalid”.
+– Display message: “Your Password is incorrect”.
+– Display message: “Login failed! Please try again”.
+– Display message: “Please provide correct and valid unit code and password.
+<br>
+
+**As a secretary or manager,**
+<br>
+**I want to** log into the system by providing my unit code, name and password,
+<br>
+**so that,** I can finally get directed to the main page homepage of the system that is required for the secretary(admin) or manager.
+<br>
+**Confirmation:**
+- **Success Critera:**
+– pon clicking on the ‘Login’ button, the user interface is directed to the main page/homepage for the secretary(admin) or manager.
+– Display message: “Login successful”.
+
+- **Failure Criteria**
+– Display message: “Your administrative code is invalid”.
+– Display message: “Your Password is incorrect”.
+– Display message: “Login failed! Please try again”.
+– Display message: “Please provide correct and valid unit code and password.”
+
+
 ###  3.1.3. Profile Management
 **As a resident,**  
 **I want to** create and manage my personal profile through my contact information, property 
@@ -602,28 +641,29 @@ details, and preferences.
 my living experience. 
 <br>
 
-**Success Criteria:** 
-- Residents can easily view and update their personal profile, including their contact 
+**Confirmation:**
+- **Success Criteria:** 
+– Residents can easily view and update their personal profile, including their contact 
 information and property details. 
-- Any changes to the profile (e.g., contact info or property details) should show 
+– Any changes to the profile (e.g., contact info or property details) should show 
 immediately in the system and be accessible by community managers or service 
 providers who need it. 
-- The resident’s profile should integrate with other system features (e.g., booking 
+– The resident’s profile should integrate with other system features (e.g., booking 
 amenities, service requests, payments) so that their preferences and details are 
 shown in their profile. 
-- The system provides residents to add optional information, such as emergency 
+– The system provides residents to add optional information, such as emergency 
 contacts. 
 <br>
 
-**Failure Criteria:** 
--If residents are unable to create and update their profiles due to system or technical 
+- **Failure Criteria:** 
+–If residents are unable to create and update their profiles due to system or technical 
 errors. 
-- If profile details are not properly connected to other system features, like service 
+– If profile details are not properly connected to other system features, like service 
 requests or booking amenities, residents may face issues when trying to use those 
 services. 
-- Resident changes the profile information, but it doesn't immediately update their 
+– Resident changes the profile information, but it doesn't immediately update their 
 profile due to technical or network errors or it takes a long time to update. 
-- If residents log in to the system after a few months and try to manage their profile 
+– If residents log in to the system after a few months and try to manage their profile 
 in a different time zone, then the system will notify them with the proper reason.
 <br>
 
@@ -633,42 +673,45 @@ contact information and property details.
 **So that** I can ensure all resident data is up-to-date, facilitate smooth communication, track the service progress and help with the efficient management of community services. 
 <br>
 
-**Success Criteria:** 
-- The secretary/manager can easily view and update their personal profile, including 
+**Confirmation:**
+- **Success Criteria:** 
+– The secretary/manager can easily view and update their personal profile, including 
 their contact information and property details. 
-- The secretary/manager can easily oversee the updating of the resident profiles. 
-- The secretary/manager can track the progress of the service and all other related 
+– The secretary/manager can easily oversee the updating of the resident profiles. 
+– The secretary/manager can track the progress of the service and all other related 
 activities. 
-- The secretary/manager can communicate with the resident through their profiles 
+– The secretary/manager can communicate with the resident through their profiles 
 using the message or notification features of the system. 
 <br>
 
-**Failure Criteria:** 
-- If the secretary/manager cannot properly log in to the system. 
-- If residents do not properly update their profile information or incomplete their 
+- **Failure Criteria:** 
+– If the secretary/manager cannot properly log in to the system. 
+– If residents do not properly update their profile information or incomplete their 
 profile, then the system notifies both residents and secretary/managers with clear 
 reasons. 
-- When residents change their profile information, it doesn't update in real-time; 
+– When residents change their profile information, it doesn't update in real-time; 
 systems must notify them. 
-<!-- <br> -->
+<br>
 
 **As a security manager,** 
 **I want to** manage my profile, including my contact information and security services offered. 
 **So that** I can provide timely security services to residents, ensuring their safety.
 <br>
 
-**Success Criteria:** 
--The security manager can easily update and manage his profile, including his contact 
+**Confirmation:**
+
+- **Success Criteria:** 
+– The security manager can easily update and manage his profile, including his contact 
 information and security services offered. 
-- The profile of the security manager integrates with the security system features, and then 
+– The profile of the security manager integrates with the security system features, and then 
 he can easily monitor and track the visitors of the system. 
 <br>
 
-**Failure Criteria:** 
-- If security manager trying to log in to the system after a few months and trying to 
+- **Failure Criteria:** 
+– If security manager trying to log in to the system after a few months and trying to 
 manage their profile in a different time zone, then the system will notify them with 
 the proper reason. 
-- If security manager does not properly update their profile information or incomplete 
+– If security manager does not properly update their profile information or incomplete 
 their profile, then the system notifies both security manager and secretary/managers 
 with clear reasons.
 ###  3.1.4. Dashboard
@@ -755,7 +798,30 @@ Failure Criteria:
 - If the parking allocation list is not provided in real-time, causing issues with slot allocation in parking.
 ###  3.1.5. Service Management
 ###  3.1.6. Service Bill
-###  3.1.7. Emergency Alerts
+###  3.1.7. Receive Emergency Alerts
+**As a resident,**
+<br>
+**I want to** receive emergency alerts in cases of fire outbreak, earthquake, gas leak, or security breach,
+<br>
+**so that,** I can take myself to a safe location and seek shelter.
+<br>
+
+**Confirmation:**
+- **Success Criteria:**
+– A distinct alarm tone for every mentioned emergency will ring that will alert the residents.
+– Display message: “EMERGENCY ALERT! Fire detected in the building.
+Please evacuate immediately from the nearest exit. Please DO NOT use the lift.”
+– Display message: “EMERGENCY ALERT! Earthquake detected in the area. Please seek shelter immediately and follow emergency protocol. Please DO NOT use the lift.”
+– Display message: “WARNING! Gas leak detected in the building/ in your area. Please leave the premises immediately.”
+– Display message: “ATTENTION! Unauthorized access detected in the building. Secure your area and REPORT any suspicious activity immediately.”
+
+- **Failure Criteria:**
+– The system is unable to send alerts due to server failure or corrupted database.
+– The alerts are sent to the residents but after a significant amount of time delay.
+– The residents receive wrong or incomplete alerts, resulting in confusion and a false sense of security.
+– The system fails to maintain the alert sequence, such as the notification being sent but the alarm not ringing, or the alarm ringing but the emergency message not being sent.
+
+
 ###  3.1.8. Event Management
 **As a Resident**  
 **I want to** register, view, and provide feedback on community events, 
