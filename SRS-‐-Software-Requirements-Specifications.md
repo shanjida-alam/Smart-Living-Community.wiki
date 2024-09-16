@@ -25,6 +25,24 @@ _September 2024_
 ***
 # Chapter 1: Introduction
 ##  1. <a name='Purpose'></a>1.1 Purpose
+This document outlines the software requirements for SmartLiv – A Smart Living
+Community, version 1.0. The system is designed to streamline operations within res-
+idential communities by providing a unified platform for essential tasks. It focuses
+on improving internal management and communication, allowing residents to handle
+service requests, make payments for services or management bills, and access commu-
+nity amenities. The scope does not include external vendor management or large-scale
+building maintenance. This Software Requirements Specification (SRS) provides a
+comprehensive guide to the system’s features, performance criteria, and responsibilities
+for development, implementation, and ongoing maintenance. The goal is to foster a
+more connected and organized community environment.
+<br>
+The system will emphasize user-friendliness and accessibility, ensuring that residents
+and committee members can efficiently navigate its features, regardless of technical
+expertise. By simplifying day-to-day tasks and enhancing communication, SmartLiv
+will contribute to a secure, organized, and connected community. This document offers
+a complete overview of what is needed to successfully implement the system, covering
+all functional, performance, and maintenance requirements to ensure user adoption and
+satisfaction.
 ##  2. <a name='IntendedAudience'></a>1.2 Intended Audience
 
 ##  3. <a name='IntendedUse'></a>1.3 Intended Use
