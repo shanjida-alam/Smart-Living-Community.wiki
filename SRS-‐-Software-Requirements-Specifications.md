@@ -596,6 +596,87 @@ registration”.
 ###  3.1.2. Login and User Authentication
 ###  3.1.3. Profile Management
 ###  3.1.4. Dashboard
+**As a Resident,**
+
+**I want**  
+to see the status of my service requests, payments, community events, the community board, amenity requests, complaints, product sale requests, sold statuses, and parking requests,
+
+**so that**  
+I can easily track the services I’ve requested, my payment history, event details, important community announcements, the status of amenities, list of complaints, products (including products I’ve listed for sale or have sold), and parking requests.
+
+Success Criteria:
+- The dashboard should display service request statuses like waste collection, plumbing, and electrical repairs, as well as statuses for amenity requests, complaints, product listings for sale, and sold products.
+- It should provide a clear overview of all pending and completed payments.
+- Residents should be able to view the status of upcoming community events they are involved in or interested in.
+- The community board should display important updates and community notices.
+- The dashboard should display parking request statuses.
+
+Failure Criteria:
+- If residents cannot see real-time updates for service requests, payments, amenity requests, complaints, product requests, or parking statuses.
+- If event details are not updated in time, leading residents to miss important community activities.
+- If the dashboard fails to display important community announcements from the board.
+- If notifications for service requests, payments, events, amenity requests, or product sales are delayed or not received.
+
+
+
+**As a Manager,**
+
+**I want**  
+to have an overview of service requests, security updates, parking requests by residents, upcoming events, and requests for complaints (about services or amenities), request forms for product sales, and amenity requests,
+
+**so that**  
+I can manage community operations efficiently and ensure residents’ needs are being met.
+
+Success Criteria:
+- The dashboard provides a real-time overview of all active and completed service requests, complaints, and amenity requests.
+- Security updates for the day are clearly displayed on the dashboard.
+- Parking availability, resident parking requests, and usage information are visible for better management.
+- The dashboard provides a real-time overview of upcoming events and request forms for product sales.
+
+Failure Criteria:
+- If service requests, complaints, or amenity requests are not shown in real-time, delaying responses to residents’ needs.
+- If security updates or parking statuses are missing, leading to potential risks or parking mismanagement.
+- If event details are incomplete or not updated, causing disruption in organizing community events.
+
+
+
+**As a Secretary,**
+
+**I want**  
+to approve resident, manager, and security officer registration requests, verify NID details efficiently, see complaints against residents, managers, or security officers, and approve event requests such as picnics or meetings,
+
+**so that**  
+I can ensure only valid members are registered, all residents are properly verified, and I can address complaints or event requests promptly.
+
+Success Criteria:
+- The dashboard allows easy approval or rejection of new registrations for residents, managers, and security officers.
+- NID verification should be simple and fast, with alerts for any verification issues.
+- Complaints against residents, managers, or security officers are easily accessible for review.
+- Event requests are easily visible and manageable.
+
+Failure Criteria:
+- If registration approvals are slow or erroneous, leading to delays in onboarding.
+- If NID verification is faulty, leading to incomplete or unverified registrations.
+- If complaints or event requests are not visible or updated in real-time.
+
+
+
+**As a Security Officer,**
+
+**I want**  
+to see guest entry details, listed parking details, non-resident entry logs, and view the community board,
+
+**so that**  
+I can effectively manage security and stay informed about important community updates.
+
+Success Criteria:
+- The dashboard shows guest entry details, parking information, and non-resident entry logs for easy monitoring.
+- Security officers can access the community board for updates on security alerts or announcements.
+
+Failure Criteria:
+- If guest entry requests are not updated in real-time, leading to potential security issues.
+- If the community board is not accessible or does not display the latest updates.
+- If the parking allocation list is not provided in real-time, causing issues with slot allocation in parking.
 ###  3.1.5. Service Management
 ###  3.1.6. Service Bill
 ###  3.1.7. Emergency Alerts
