@@ -838,7 +838,7 @@ I can ensure smooth operation and address conflicts promptly.
 - The manager is not informed of parking issues or disputes in a timely manner.
 - The parking logs are not accurate or accessible.
 - The system fails to provide an overview of parking availability and usage.
-##  3.1.11. Security Management
+###  3.1.11. Security Management
 **As a**  
 security guard,  
 **I want**  
@@ -858,6 +858,61 @@ I can ensure the safety and security of the community.
 
 ###  3.1.12. Issue Express
 ###  3.1.13. Reservation and Booking
+**As a Resident**,  
+**I want to** view available amenities, and if they are available, book community amenities such as the gym, hall, or guest parking,  
+**So that** I can plan and ensure availability when I need these resources.
+
+### Confirmation:
+
+- **Success:**
+  - The system allows residents to view available time slots for amenities like the gym, hall, or guest parking.
+  - Residents can book these amenities directly when they are available.
+  - A confirmation is sent once the booking is complete, and upcoming reservations are visible in the resident's profile.
+  - Real-time updates prevent double bookings and show alternative times if the selected amenity is unavailable.
+  
+- **Failure:**
+  - The system does not display real-time availability for amenities, leading to booking conflicts.
+  - Confirmation notifications are delayed or missed, preventing residents from being aware of their bookings.
+  - A complicated booking process results in residents not being able to secure the resources they need.
+
+### Manage Booking Requests
+
+**As a Secretary**,  
+**I want to** review and approve or reject resident booking requests for community amenities,  
+**So that** I can ensure proper management and usage of these facilities.
+
+### Confirmation:
+
+- **Success:**
+  - The system allows the secretary to see all pending booking requests, along with details of the requested amenities and time slots.
+  - The secretary can approve or reject bookings based on availability or specific community rules.
+  - Approved bookings are confirmed with the resident, and the calendar is updated automatically.
+  - The system allows for quick and easy management of all booking requests, including cancellations or changes.
+  
+- **Failure:**
+  - The secretary is unable to view pending booking requests in real-time, causing delays in approval or rejection.
+  - An incomplete or poorly designed booking interface leads to double bookings or mistakes in approving requests.
+  - A failure in the notification system prevents residents from being informed of rejected or modified bookings.
+
+### Oversee Booking System
+
+**As a Manager**,  
+**I want to** manage the overall booking system, ensuring that amenities are properly maintained and accessible,  
+**So that** the community can enjoy these resources without disruptions.
+
+### Confirmation:
+
+- **Success:**
+  - The system provides a comprehensive overview of all upcoming and past bookings, including usage trends and resident feedback.
+  - The manager can block time slots for maintenance or repairs, ensuring amenities are well-maintained and safe for use.
+  - The manager can track amenity usage statistics to improve resource allocation and scheduling for the community.
+  - Real-time alerts for any booking conflicts or maintenance issues are visible on the dashboard.
+  
+- **Failure:**
+  - The manager is unable to track or manage amenity availability, causing maintenance issues to go unaddressed, leading to resident dissatisfaction.
+  - If maintenance scheduling isn’t integrated into the booking system, it results in double bookings or unavailable amenities.
+  - A confusing booking dashboard hinders the manager's ability to oversee and optimize the system effectively.
+
 ###  3.1.14. Community Trade
 **As a Resident**,  
 **I want to**:
@@ -880,7 +935,7 @@ I can ensure the safety and security of the community.
   - Transactions fail if the system encounters technical issues or if the item is no longer available.
   - Feedback submission fails due to system errors or if the transaction is incomplete.
 
-## Oversee and Approve Community Trade Transactions
+### Oversee and Approve Community Trade Transactions
 
 **As a Manager**,  
 **I want to**:
