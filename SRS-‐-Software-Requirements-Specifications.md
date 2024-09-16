@@ -595,6 +595,82 @@ registration”.
 
 ###  3.1.2. Login and User Authentication
 ###  3.1.3. Profile Management
+**As a resident,**  
+**I want to** create and manage my personal profile through my contact information, property 
+details, and preferences.  
+**So that** I can easily access community services, receive important updates, and categorize 
+my living experience. 
+<br>
+
+**Success Criteria:** 
+- Residents can easily view and update their personal profile, including their contact 
+information and property details. 
+- Any changes to the profile (e.g., contact info or property details) should show 
+immediately in the system and be accessible by community managers or service 
+providers who need it. 
+- The resident’s profile should integrate with other system features (e.g., booking 
+amenities, service requests, payments) so that their preferences and details are 
+shown in their profile. 
+- The system provides residents to add optional information, such as emergency 
+contacts. 
+<br>
+
+**Failure Criteria:** 
+-If residents are unable to create and update their profiles due to system or technical 
+errors. 
+- If profile details are not properly connected to other system features, like service 
+requests or booking amenities, residents may face issues when trying to use those 
+services. 
+- Resident changes the profile information, but it doesn't immediately update their 
+profile due to technical or network errors or it takes a long time to update. 
+- If residents log in to the system after a few months and try to manage their profile 
+in a different time zone, then the system will notify them with the proper reason.
+<br>
+
+**As a manager or secretary,**  
+**I need the** ability to manage my personal profile and oversee resident profiles, including 
+contact information and property details.  
+**So that** I can ensure all resident data is up-to-date, facilitate smooth communication, track the service progress and help with the efficient management of community services. 
+<br>
+
+**Success Criteria:** 
+- The secretary/manager can easily view and update their personal profile, including 
+their contact information and property details. 
+- The secretary/manager can easily oversee the updating of the resident profiles. 
+- The secretary/manager can track the progress of the service and all other related 
+activities. 
+- The secretary/manager can communicate with the resident through their profiles 
+using the message or notification features of the system. 
+<br>
+
+**Failure Criteria:** 
+- If the secretary/manager cannot properly log in to the system. 
+- If residents do not properly update their profile information or incomplete their 
+profile, then the system notifies both residents and secretary/managers with clear 
+reasons. 
+- When residents change their profile information, it doesn't update in real-time; 
+systems must notify them. 
+<!-- <br> -->
+
+**As a security manager,** 
+**I want to** manage my profile, including my contact information and security services offered. 
+**So that** I can provide timely security services to residents, ensuring their safety.
+<br>
+
+**Success Criteria:** 
+-The security manager can easily update and manage his profile, including his contact 
+information and security services offered. 
+- The profile of the security manager integrates with the security system features, and then 
+he can easily monitor and track the visitors of the system. 
+<br>
+
+**Failure Criteria:** 
+- If security manager trying to log in to the system after a few months and trying to 
+manage their profile in a different time zone, then the system will notify them with 
+the proper reason. 
+- If security manager does not properly update their profile information or incomplete 
+their profile, then the system notifies both security manager and secretary/managers 
+with clear reasons.
 ###  3.1.4. Dashboard
 **As a Resident,**
 
@@ -858,6 +934,7 @@ I can ensure the safety and security of the community.
 
 ###  3.1.12. Issue Express
 ###  3.1.13. Reservation and Booking
+<<<<<<< HEAD
 **As a Resident**,  
 **I want to** view available amenities, and if they are available, book community amenities such as the gym, hall, or guest parking,  
 **So that** I can plan and ensure availability when I need these resources.
@@ -913,6 +990,68 @@ I can ensure the safety and security of the community.
   - If maintenance scheduling isn’t integrated into the booking system, it results in double bookings or unavailable amenities.
   - A confusing booking dashboard hinders the manager's ability to oversee and optimize the system effectively.
 
+=======
+**As a Resident,**
+
+**I want**  
+to view available amenities, and if they are available, book community amenities such as the gym, hall, or guest parking,  
+
+**so that**  
+I can plan and ensure availability when I need these resources.
+
+Success Criteria:
+- The system should allow residents to view available time slots for amenities like the gym, hall, or guest parking.
+- Residents should be able to book these amenities directly when they are available.
+- A confirmation should be sent once the booking is complete, and upcoming reservations should be visible in the resident's profile.
+- Real-time updates should prevent double bookings and show alternative times if the selected amenity is unavailable.
+
+Failure Criteria:
+- If the system does not display real-time availability for amenities, leading to booking conflicts.
+- If confirmation notifications are delayed or missed, residents may not be aware of their bookings.
+- A complicated booking process could result in residents not being able to secure the resources they need.
+
+
+
+**As a Secretary,**
+
+**I want**  
+to review and approve or reject resident booking requests for community amenities,  
+
+**so that**  
+I can ensure proper management and usage of these facilities.
+
+Success Criteria:
+- The system allows the secretary to see all pending booking requests, along with details of the requested amenities and time slots.
+- The secretary can approve or reject bookings based on availability or specific community rules.
+- Approved bookings should be confirmed with the resident, and the calendar should be updated automatically.
+- The system should allow for quick and easy management of all booking requests, including cancellations or changes.
+
+Failure Criteria:
+- If the secretary is unable to view pending booking requests in real-time, it could lead to delays in approval or rejection.
+- An incomplete or poorly designed booking interface may lead to double bookings or mistakes in approving requests.
+- A failure in notification systems may result in residents not being informed of rejected or modified bookings.
+
+
+
+**As a Manager,**
+
+**I need**  
+to manage the overall booking system, ensuring that amenities are properly maintained and accessible,  
+
+**so that**  
+the community can enjoy these resources without disruptions.
+
+Success Criteria:
+- The system should provide a comprehensive overview of all upcoming and past bookings, including usage trends and resident feedback.
+- The manager can block time slots for maintenance or repairs, ensuring amenities are well-maintained and safe for use.
+- The manager can track amenity usage statistics to improve resource allocation and scheduling for the community.
+- Real-time alerts for any booking conflicts or maintenance issues should be visible on the dashboard.
+
+ Failure Criteria:
+- If the manager cannot track or manage amenity availability, maintenance issues may go unaddressed, leading to resident dissatisfaction.
+- If maintenance scheduling isn’t integrated into the booking system, it could result in double bookings or unavailable amenities.
+- A confusing booking dashboard may hinder the manager's ability to oversee and optimize the system effectively.
+>>>>>>> 41d76e12a21173ab0cc94c8746b48f5bef56bd4e
 ###  3.1.14. Community Trade
 **As a Resident**,  
 **I want to**:
