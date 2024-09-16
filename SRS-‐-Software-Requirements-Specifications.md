@@ -172,6 +172,76 @@ incidents may be reported to managers, which would interfere with everyone’s d
 user experience and possibly compromise the Smart Living Community platform’s
 overall efficacy.
 
+## 1.5.1 Data Breach Risk
+The risk is that potential security vulnerabilities in the platform may expose sensitive
+user data, including personal information and financial transactions, posing risks to
+privacy and system integrity.
+**Mitigation:** Implement comprehensive security measures, including encryption,
+regular security audits, and real-time monitoring, to safeguard against data breaches
+and unauthorized access.
+## 1.5.2 Evolving Requirements/Stakeholder
+The risk is that the evolving needs and priorities of stakeholders may not be adequately
+captured in the project, leading to a system that does not fully meet current
+requirements. This could impact the effectiveness and satisfaction with the platform.
+**Mitigation:** Maintain ongoing communication with stakeholders to regularly review
+and update requirements, ensuring the system evolves to meet their changing needs.
+## 1.5.3 Failed Payments
+The risk is that external payment services could fail, leading to incomplete or delayed
+payments for utilities or services, potentially causing financial discrepancies.
+**Mitigation:** Integrating reliable payment gateways and offering alternative payment
+methods.
+## 1.5.4 Management Overload
+The risk is that the secretary and manager could become exhausted by the volume of
+tasks. it includes managing service requests and addressing resident complaints. The
+high number of requests, manual oversight, and slow resolution of issues may lead to
+delays, errors, and dissatisfaction among residents.
+**Mitigation:** Automation of routine tasks, prioritization of requests, and task
+delegation.
+## 1.5.5 Misclassified Marketplace Listings
+The risk is that users may post misclassified listings in the community marketplace.
+This includes intentionally misleading information about the condition, price, or
+availability of items, as well as placing items in incorrect categories or listing
+prohibited goods. Such issues can result in disputes, financial losses for buyers, and a
+decrease in overall trust and satisfaction with the marketplace. 
+**Mitigation:** Implement a verification process for all listings, use a reporting system for suspicious posts, and provide clear guidelines for accurate item descriptions and categorization.
+## 1.5.6 Missed Maintenance Updates
+The risk is that residents may miss important maintenance updates or community
+announcements due to not checking notifications or ignoring reminders, leading to
+confusion or dissatisfaction.
+**Mitigation:** Use multiple communication channels (email, SMS, app notifications) to
+ensure residents receive updates promptly.
+## 1.5.7 Poor Participation in Community Events
+There is the risk that Residents may not engage in community events due to
+insufficient interest, lack of awareness, or poorly timed notifications, leading to
+decreased community involvement and lower overall satisfaction.
+**Mitigation:** Implementation of targeted promotional strategies and ensuring timely
+and effective reminders.
+## 1.5.8 UncontrolledScope Change
+The risk is that unforeseen changes in project scope and requirements may not be
+promptly reflected in the system, leading to potential misalignment between the
+developed features and the users’ needs. This can cause delays, additional costs, and
+discrepancies in functionality.
+**Mitigation:** Establish a robust change management process to track and integrate
+scope changes efficiently, with clear documentation and communication to all
+stakeholders.
+## 1.5.9 Unresolved Complaints
+The risk is that resident complaints may not be addressed promptly, leading to
+dissatisfaction, loss of trust in the platform, and potential escalation of issues.
+**Mitigation:** Implementation of automatic tracking and set priorities.
+## 1.5.10 User Activity Gap
+The risk is that if users do not actively engage with the platform, it could result in
+unaddressed service requests, missed payments, and low participation in community
+events. This disengagement may undermine the collaborative nature of the community.
+**Mitigation:** Implementation of automated reminders, offering incentives for active
+participation and weekly collect user feedback.
+## 1.5.11 User Misalignment Risk
+The risk is that Users may not refer to the provided system requirements or guidelines,
+leading to a mismatch between their expectations and the actual platform features or
+performance. This could result in confusion, dissatisfaction, and inefficient use of the
+system.
+**Mitigation:** Ensure that system requirements are easily accessible and provide regular
+reminders and updates to users about key functionalities and guidelines.
+
 ***
 # Chapter 2: Overall Description
 In this Smart Living Community System, user class can be distinguished to meet
