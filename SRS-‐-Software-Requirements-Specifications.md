@@ -485,5 +485,5 @@ disrupting service.
 ###  3.1.14. Community Trade
 ###  3.1.15. Directory 
 
-##  12. <a name='Non-FunctionalRequirements'></a>3.2 Non-Functional Requirements
+##  <a name='Non-FunctionalRequirements'></a>3.2 Non-Functional Requirements
 ***
