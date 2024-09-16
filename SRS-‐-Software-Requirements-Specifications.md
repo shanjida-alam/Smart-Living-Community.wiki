@@ -164,7 +164,7 @@ Creating this system leads us to enhance how we manage apartment services. We ar
 making it simpler for the residents to handle requests, payments and emergencies,
 which is very important. This helps us stand out by offering a modern and efficient
 way to manage the apartment digitally and improve the resident experience.
-##  1.5 Risk Definition
+## <a name='RiskDefinition'></a> 1.5 Risk Definition
 The Need for Risk definitions in perspective that users (residents and service providers
 alike) can disregard platform rules, neighborhood norms, or privacy restrictions,
 according to the Software Requirement Specification. Because of this violation,
@@ -176,9 +176,9 @@ overall efficacy.
 # Chapter 2: Overall Description
 In this Smart Living Community System, user class can be distinguished to meet
 the specific roles and needs of residents, secretary, manager, security manager.
-##  6. <a name='UserClassesandCharacteristics'></a>2.1 User Classes and Characteristics
-###  6.1. <a name='UserClass:Residents'></a>2.1.1 User Class: Residents 
-####  6.1.1. <a name='Characteristics'></a>Characteristics
+##  2.1 User Classes and Characteristics
+### 2.1.1 User Class: Residents 
+#### Characteristics
 - Residents actively use this system to interact with the community services.  
 - They are requesting the service when they need it.  
 - They can pay the service fee using the online payment system that includes 
@@ -191,8 +191,8 @@ the specific roles and needs of residents, secretary, manager, security manager.
 - They have access to view the dashboard for seeing their service status and 
   monthly update.  
 - They have viewed the directory to connect with their neighbors.  
-###  6.2. <a name='UserClass:Secretary'></a>2.1.2 User Class: Secretary
-####  6.2.1. <a name='Characteristics-1'></a>Characteristics
+### 2.1.2 User Class: Secretary
+#### Characteristics
 - The secretary actively monitors the whole system.  
 - They have access to view the resident information, create and manage 
   events, and post and update notices.  
@@ -204,8 +204,8 @@ the specific roles and needs of residents, secretary, manager, security manager.
   system and track the status of the community services.  
 - They have viewed the directory to connect with their residents and 
   security manager. 
-###  6.3. <a name='UserClass:Manager'></a>2.1.3 User Class: Manager
-####  6.3.1. <a name='Characteristics-1'></a>Characteristics
+### 2.1.3 User Class: Manager
+#### Characteristics
 - Manager overseeing the entire community's operations, focusing on both 
   financial and operational management.  
 - They have access to manage the security manager and other staff.  
@@ -219,8 +219,8 @@ the specific roles and needs of residents, secretary, manager, security manager.
   manager.  
 - They have viewed and edited the notice board to inform the community.  
 - They ensure a secure community market place for buying and selling.  
-###  6.4. <a name='UserClass:SecurityManager'></a>2.1.4 User Class: Security Manager
-####  6.4.1. <a name='Characteristics-1'></a>Characteristics
+### 2.1.4 User Class: Security Manager
+#### Characteristics
 - A security manager can monitor the entire security system.  
 - They have access to control the CCTV cameras and visitor logs.  
 - They have coordinated with the manager to control and monitor the event 
@@ -231,9 +231,9 @@ the specific roles and needs of residents, secretary, manager, security manager.
   of the community.  
 - They are notified by the secretary of upcoming events to ensure the security 
   of those events. 
-##  7. <a name='UserNeeds'></a>2.2 User Needs
-##  8. <a name='OperatingEnvironment'></a>2.3 Operating Environment
-##  9. <a name='Constraints'></a>2.4 Constraints
+## 2.2 User Needs
+## 2.3 Operating Environment
+## 2.4 Constraints
 ***
 ##  10. <a name='Assumptions'></a>2.5 Assumptions
 ***
