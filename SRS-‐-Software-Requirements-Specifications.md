@@ -44,6 +44,21 @@ a complete overview of what is needed to successfully implement the system, cove
 all functional, performance, and maintenance requirements to ensure user adoption and
 satisfaction.
 ##  2. <a name='IntendedAudience'></a>1.2 Intended Audience
+The Software Requirements Specification is intended to address a diverse group of
+stakeholders involved in the development and implementation of the SmartLiv Com-
+munity Management System. The key stakeholders include:
+<br>
+- Community Secretary(Administrators): Maintain smart living infrastructure.
+- Business Analysts (BAs): Analyze needs and market potential.
+- Project Manager (PMs): Oversee project life-cycle to ensure development.
+- Developers: Develop and integrate smart living technologies.
+- QA/QC Engineers : Ensure smart systems’ quality.
+- Users (Residents, Managers, Security Guard, Secretary): Utilize smart
+  systems for convenience.
+- Stakeholders (Leadership, Sales, Marketing): Promote the Smart Living
+  Community product.
+- Testers: Validate functionalities of smart systems.
+- Investors: Gain potential for the Smart Living Community.
 
 ##  3. <a name='IntendedUse'></a>1.3 Intended Use
 Now that we know who our audience is, let's discuss how they can use the SRS for Smart Living
