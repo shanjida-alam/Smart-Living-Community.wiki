@@ -1,10 +1,9 @@
-# Smart Living Community: Connecting Communities, Simplifying Management
+# Smart Living Community: <br>Connecting Communities, Simplifying Management
 ***
 Created by `SH` `SA` `IH` `HT` `TS` `JK`
 <br>
 _September 2024_
 # Table of Contents
-***
 <!-- vscode-markdown-toc -->
 ### 1. [Purpose](#Purpose)
 ### 2. [Intended Audience](#IntendedAudience)
