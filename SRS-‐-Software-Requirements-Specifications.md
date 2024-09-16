@@ -476,10 +476,10 @@ profession and monthly income, along with the name and NID/birth certificate
 numbers of my family members/ roommates, who will be staying with me,
 <br>
 **So that,** I can log into the system and have proper access to it.
+
 <br>
 **Confirmation:**
-<br>
-- **Success:**
+- **Success:** <br>
    – Upon selecting the Resident Type: Resident and clicking on the ‘Submit’
      button, the NID / Birth certificate number is verified.
      <br>
@@ -487,9 +487,10 @@ numbers of my family members/ roommates, who will be staying with me,
    <br>
    – An e-mail containing the unit code is sent to the e-mail address.
    <br>
-   – An e-mail containing the summary of the profile is sent to the e-mail
-     address.
-- **Failure:**
+   – An e-mail containing the summary of the profile is sent to the e-mail address.
+<br>
+   
+- **Failure:** <br>
    – Display message: “No such e-mail address is found”.
    <br>
    – Display message: “Not a registered contact number”.
@@ -514,28 +515,23 @@ certificate number,
 <br>
 **So that,** I can log into the system and have administrative access to it.
 
-- **Confirmation:**
-
-- **Success:**
-<br>
-– Upon selecting the Resident Type: Secretary(Admin) and clicking on the
-‘Submit’ button, the unit code is verified as an admin.
+**Confirmation:**
+- **Success:** <br>
+– Upon selecting the Resident Type: Secretary(Admin) and clicking on the ‘Submit’ button, the unit code is verified as an admin.
 <br>
 – Display message: “Your registration as an admin is successful”.
 <br>
 – An e-mail is sent to the email address containing the identifier code for the
 admin.
 
-- **Failure:**
-– Display message: “Your unit code is not valid”. button, the unit code is
-verified as an admin.
+- **Failure:** <br>
+– Display message: “Your unit code is not valid”. 
 <br>
-– Display message: “Your unit code is not applicable for Admin
-registration”.
+– Display message: “Your unit code is not applicable for Admin registration”.
 <br>
 – Display message: “Please provide all correct and valid information”
-<br>
 
+<br>
 <!-- ### 3.1.3 Register(Manager) -->
 **As a Manager,**
 <br>
@@ -547,20 +543,18 @@ certificate number,
 
 **Confirmation:**
 
-- **Success:**
-– Upon selecting the Resident Type: Manager and clicking on the ‘Submit’
-button, the unit code is verified as a manager.
+- **Success:** <br>
+– Upon selecting the Resident Type: Manager and clicking on the ‘Submit’ button, the unit code is verified as a manager.
 <br>
 – Display message: “Your registration as a manager is successful”.
 <br>
 – An e-mail is sent to the email address containing the identifier code for the
 manager.
 
-- **Failure:**
+- **Failure:** <br>
 – Display message: “Your unit code is not valid”.
 <br>
-– Display message: “Your unit code is not applicable for Manager
-registration”.
+– Display message: “Your unit code is not applicable for Manager registration”.
 <br>
 – Display message: “Please provide all correct and valid information”.
 
@@ -575,7 +569,7 @@ certificate number,
 So that, I can log into the system and have security-related access to it.
 
 **Confirmation:**
-- **Success:**
+- **Success:** <br>
 – Upon selecting the Resident Type: Security Guard and clicking on the ‘Submit’ button, the unit code is verified as a Security Guard.
 <br>
 – Display message: “Your registration as a Security Guard is successful”.
@@ -583,7 +577,9 @@ So that, I can log into the system and have security-related access to it.
 – An e-mail is sent to the email address containing the identifier code for the
 security officer.
 
-- **Failure:**
+<br>
+
+- **Failure:** <br>
 – Display message: “Your unit code is not valid”.
 <br>
 – Display message: “Your unit code is not applicable for Security Guard
@@ -601,14 +597,12 @@ registration”.
 <br>
 
 **Confirmation**
-- **Success Criteria:** 
-<br>
+- **Success Criteria:** <br>
 – Upon clicking on the ‘Login’ button, the user interface is directed to the main page/homepage of the system. <br>
 – Display message: “Login successful”.
-
 <br>
 
-- **Failure Criteria:** 
+- **Failure Criteria:** <br>
 <br>
 – Display message: “Your unit code is invalid”. <br>
 – Display message: “Your Password is incorrect”. <br>
@@ -623,13 +617,12 @@ registration”.
 **so that,** I can finally get directed to the main page homepage of the system that is required for the secretary(admin) or manager.
 <br>
 **Confirmation:**
-- **Success Critera:**
-<br>
-– pon clicking on the ‘Login’ button, the user interface is directed to the main page/homepage for the secretary(admin) or manager. <br>
+- **Success Critera:** <br>
+– Upon clicking on the ‘Login’ button, the user interface is directed to the main page/homepage for the secretary(admin) or manager. <br>
 – Display message: “Login successful”.
-
-- **Failure Criteria**
 <br>
+
+- **Failure Criteria** <br>
 – Display message: “Your administrative code is invalid”. <br>
 – Display message: “Your Password is incorrect”. <br>
 – Display message: “Login failed! Please try again”. <br>
