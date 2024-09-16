@@ -1,10 +1,14 @@
 # Smart Living Community: Connecting Communities, Simplifying Management
 ***
+Created by `SH` `SA` `IH` `HT` `TS` `JK`
+<br>
+_September 2024_
 # Table of Contents
+***
 <!-- vscode-markdown-toc -->
-* 1. [Purpose](#Purpose)
-* 2. [Intended Audience](#IntendedAudience)
-* 3. [Intended Use](#IntendedUse)
+1. [Purpose](#Purpose)
+2. [Intended Audience](#IntendedAudience)
+3. [Intended Use](#IntendedUse)
 	<!-- * 3.1. [1.3.1 Community Secretary (Administrators)](#CommunitySecretaryAdministrators)
 	* 3.2. [1.3.2 Business Analysts(BAs)](#BusinessAnalystsBAs)
 	* 3.3. [1.3.3 Project Managers(PMs)](#ProjectManagersPMs)
@@ -14,9 +18,9 @@
 	* 3.7. [1.3.7 Stakeholders (Leadership, Sales, Marketing)](#StakeholdersLeadershipSalesMarketing)
 	* 3.8. [1.3.8 Testers](#Testers)
 	* 3.9. [1.3.9 Investors](#Investors) -->
-* 4. [Product Scope](#ProductScope)
-* 5. [Risk Definition](#RiskDefinition)
-* 6. [User Classes and Characteristics](#UserClassesandCharacteristics)
+4. [Product Scope](#ProductScope)
+5. [Risk Definition](#RiskDefinition)
+6. [User Classes and Characteristics](#UserClassesandCharacteristics)
 	<!-- * 6.1. [2.1.1 User Class: Residents](#UserClass:Residents)
 		* 6.1.1. [Characteristics](#Characteristics)
 	* 6.2. [2.1.2 User Class: Secretary](#UserClass:Secretary)
@@ -25,11 +29,11 @@
 		* 6.3.1. [Characteristics](#Characteristics-1)
 	* 6.4. [2.1.4 User Class: Security Manager](#UserClass:SecurityManager)
 		* 6.4.1. [Characteristics](#Characteristics-1) -->
-* 7. [User Needs](#UserNeeds)
-* 8. [Operating Environment](#OperatingEnvironment)
-* 9. [Constraints](#Constraints)
-* 10. [Assumptions](#Assumptions)
-* 11. [Functional Requirements](#FunctionalRequirements)
+7. [User Needs](#UserNeeds)
+8. [Operating Environment](#OperatingEnvironment)
+9. [Constraints](#Constraints)
+10. [Assumptions](#Assumptions)
+11. [Functional Requirements](#FunctionalRequirements)
 	<!-- * 11.1. [3.1.1. User Registration](#UserRegistration)
 	* 11.2. [3.1.2. Login](#Login)
 	* 11.3. [3.1.3. Profile Management](#ProfileManagement)
@@ -45,7 +49,7 @@
 	* 11.13. [3.1.13. Notice Platform(Community Bulletin)](#NoticePlatformCommunityBulletin)
 	* 11.14. [3.1.14. Community Marketplace](#CommunityMarketplace)
 	* 11.15. [3.1.15. Directory](#Directory) -->
-* 12. [3.2 Non-Functional Requirements](#Non-FunctionalRequirements)
+12. [Non-Functional Requirements](#Non-FunctionalRequirements)
 
 <!-- vscode-markdown-toc-config
 	numbering=true
@@ -53,9 +57,7 @@
 	/vscode-markdown-toc-config -->
 <!-- /vscode-markdown-toc -->
 
-Created by `SH` `SA` `IH` `HT` `TS` `JK`
-<br>
-_September 2024_
+
 # Chapter 1: Introduction
 ***
 ##  1. <a name='Purpose'></a>1.1 Purpose
