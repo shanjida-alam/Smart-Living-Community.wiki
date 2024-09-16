@@ -478,22 +478,35 @@ numbers of my family members/ roommates, who will be staying with me,
 **So that,** I can log into the system and have proper access to it.
 <br>
 **Confirmation:**
+<br>
 - **Success:**
+<br>
    – Upon selecting the Resident Type: Resident and clicking on the ‘Submit’
      button, the NID / Birth certificate number is verified.
+     <br>
    – Display message: “Your registration is successful”.
+   <br>
    – An e-mail containing the unit code is sent to the e-mail address.
+   <br>
    – An e-mail containing the summary of the profile is sent to the e-mail
      address.
+     <br>
 - **Failure:**
+<br>
    – Display message: “No such e-mail address is found”.
+   <br>
    – Display message: “Not a registered contact number”.
+   <br>
    – Display message: “No such NID is found”.
+   <br>
    – Display message: “No such Birth certificate number is found”.
+   <br>
    – Display message: “Please provide all correct and valid information”.
+   <br>
    – Upon finding the NID/ Birth certificate registered to a convicted person, the
      registration process is paused until a proper police verification is
      conducted.
+     <br>
 
 ## 3.1.2 Register (Secretary-Admin)
 **As a Secretary,**
@@ -505,19 +518,27 @@ certificate number,
 **So that,** I can log into the system and have administrative access to it.
 <br>
 Confirmation:
+<br>
 - **Success:**
+<br>
 – Upon selecting the Resident Type: Secretary(Admin) and clicking on the
 ‘Submit’ button, the unit code is verified as an admin.
+<br>
 – Display message: “Your registration as an admin is successful”.
+<br>
 – An e-mail is sent to the email address containing the identifier code for the
 admin.
 <br>
 - **Failure:**
+<br>
 – Display message: “Your unit code is not valid”. button, the unit code is
 verified as an admin.
+<br>
 – Display message: “Your unit code is not applicable for Admin
 registration”.
+<br>
 – Display message: “Please provide all correct and valid information”
+<br>
 
 ## 3.1.3 Register(Manager)
 **As a Manager,**
@@ -531,17 +552,24 @@ certificate number,
 **Confirmation:**
 <br>
 - **Success:**
+<br>
 – Upon selecting the Resident Type: Manager and clicking on the ‘Submit’
 button, the unit code is verified as a manager.
+<br>
 – Display message: “Your registration as a manager is successful”.
+<br>
 – An e-mail is sent to the email address containing the identifier code for the
 manager.
 <br>
 - **Failure:**
+<br>
 – Display message: “Your unit code is not valid”.
+<br>
 – Display message: “Your unit code is not applicable for Manager
 registration”.
+<br>
 – Display message: “Please provide all correct and valid information”.
+
 
 ## 3.1.4 Register (Security Guard)
 **As a Security Guard,**
@@ -555,16 +583,22 @@ So that, I can log into the system and have security-related access to it.
 **Confirmation:**
 <br>
 - **Success:**
+<br>
 – Upon selecting the Resident Type: Security Guard and clicking on the
 ‘Submit’ button, the unit code is verified as a Security Guard.
+<br>
 – Display message: “Your registration as a Security Guard is successful”.
+<br>
 – An e-mail is sent to the email address containing the identifier code for the
 security officer.
 <br>
 - **Failure:**
+<br>
 – Display message: “Your unit code is not valid”.
+<br>
 – Display message: “Your unit code is not applicable for Security Guard
 registration”.
+<br>
 – Display message: “Please provide all correct and valid information”.
 
 
