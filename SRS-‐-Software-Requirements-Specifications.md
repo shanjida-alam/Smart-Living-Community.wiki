@@ -476,9 +476,8 @@ profession and monthly income, along with the name and NID/birth certificate
 numbers of my family members/ roommates, who will be staying with me,
 <br>
 **So that,** I can log into the system and have proper access to it.
-<br>
+
 **Confirmation:**
-<br>
 - **Success:**
    – Upon selecting the Resident Type: Resident and clicking on the ‘Submit’
      button, the NID / Birth certificate number is verified.
@@ -515,9 +514,7 @@ certificate number,
 **So that,** I can log into the system and have administrative access to it.
 
 - **Confirmation:**
-
 - **Success:**
-<br>
 – Upon selecting the Resident Type: Secretary(Admin) and clicking on the
 ‘Submit’ button, the unit code is verified as an admin.
 <br>
@@ -546,7 +543,6 @@ certificate number,
 **So that,** I can log into the system and have managerial access to it.
 
 **Confirmation:**
-
 - **Success:**
 – Upon selecting the Resident Type: Manager and clicking on the ‘Submit’
 button, the unit code is verified as a manager.
