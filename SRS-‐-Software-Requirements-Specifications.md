@@ -862,4 +862,37 @@ I can ensure the safety and security of the community.
 ###  3.1.15. Directory 
 
 ##  <a name='Non-FunctionalRequirements'></a>3.2 Non-Functional Requirements
-***
+### Performance Requirements
+- The system must accept service requirement submissions within 2 seconds to ensure a smooth user experience.
+- The platform should support up to 50 concurrent users submitting complaints without a drop in performance.
+- The system should be compatible with a wide range of devices, including smartphones and tablets.
+- The system should maintain a smooth and error-free updating process during the application upgrade.
+- The user should be able to request service, notify the community, or receive any alerts or notifications via voice command.
+
+### Safety Requirements
+- The system should allow a strong user authentication process (i.e. multi-factor authentication) for any user.
+- The system should comply with local fire safety regulations in case of emergencies.
+- The system should ensure redundancy in communication channels to ensure that alerts go through, even if some systems fail.
+
+### Security Requirements
+- The system should implement an encryption-decryption algorithm to ensure the confidentiality of resident information, service management, and monetary transactions.
+- Only authorized users (residents and management) can access and modify data.
+- The system should consider automated system backups and a disaster recovery plan to restore critical functions in case of system failure or cyber-attack.
+
+### Reliability Requirements
+- The system should ensure a 99.9% uptime for service requirement submission and tracking services.
+- Complaints, items for sale, and announcement data should be backed up daily to avoid data loss in the event of a system crash.
+- Each submitted service requirement should have the unit code as the identifier for tracking, ensuring data integrity.
+
+### Usability Requirements
+- The service requirement submission process should be user-friendly, requiring no more than three steps to complete.
+- The interface should provide clear feedback (success/failure) after a service requirement is submitted.
+- The system must have an intuitive and easy-to-navigate interface for all users.
+- A clear and organized user manual must be provided to assist users with setup, configuration, and troubleshooting.
+- The system should follow accessibility standards to ensure people with disabilities can use the system.
+- The system should allow the cancellation of any requested service within 15 minutes of the service request. Upon canceling within the time limit, the total bill, if already paid, will be refunded. If cancellation is done after 15 minutes, the user will receive demerits on their credit and be notified accordingly.
+
+### Legal and Regulatory Requirements
+- The system must comply with data protection regulations, ensuring user data is stored and processed lawfully.
+- The system needs to comply with cybersecurity standards that provide a framework for information security management systems.
+
