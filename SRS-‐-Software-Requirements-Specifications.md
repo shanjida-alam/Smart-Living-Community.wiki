@@ -75,8 +75,64 @@ Community System to better understand.
 
 # Chapter 2: Overall Description
 ***
+In this Smart Living Community System, user class can be distinguished to meet
+the specific roles and needs of residents, secretary, manager, security manager.
 ## 2.1 User Classes and Characteristics
 ***
+### 2.1.1 User Class: Residents 
+#### Characteristics
+- Residents actively use this system to interact with the community services.  
+- They are requesting the service when they need it.  
+- They can pay the service fee using the online payment system that includes 
+  our platform.  
+- They have access to view and update their profile information.  
+- They can view the emergency alerts and community announcements.  
+- They should be notified of upcoming events and also be able to view the past 
+  and upcoming event details, including the attendee list.  
+- They can submit the complaint and feedback about the community services.  
+- They have access to view the dashboard for seeing their service status and 
+  monthly update.  
+- They have viewed the directory to connect with their neighbors.  
+### 2.1.2 User Class: Secretary
+#### Characteristics
+- The secretary actively monitors the whole system.  
+- They have access to view the resident information, create and manage 
+  events, and post and update notices.  
+- They can send notifications and reminders to residents about events 
+  and community news.  
+- They have access to the security management system to monitor the 
+  security of the system.  
+- They have viewed the dashboard to analyze the situation of the entire 
+  system and track the status of the community services.  
+- They have viewed the directory to connect with their residents and 
+  security manager. 
+### 2.1.3 User Class: Manager
+#### Characteristics
+- Manager overseeing the entire community's operations, focusing on both 
+  financial and operational management.  
+- They have access to manage the security manager and other staff.  
+- They can engage with the residents and respond to their needs.  
+- They have viewed the feedback of the residents and replied to them for 
+  improving future community services.  
+- They have monitored the reservation and booking system, event 
+  management system, parking system, and so on, which are including that 
+  system.  
+- They have viewed the directory to connect with the residents and security 
+  manager.  
+- They have viewed and edited the notice board to inform the community.  
+- They ensure a secure community market place for buying and selling.  
+### 2.1.4 User Class: Security Manager
+#### Characteristics
+- A security manager can monitor the entire security system.  
+- They have access to control the CCTV cameras and visitor logs.  
+- They have coordinated with the manager to control and monitor the event 
+  management and parking registration.  
+- They use the directory to communicate with the residents, secretary, and 
+  managers of the community.  
+- They have viewed the notice board to be aware of the entire notice and news 
+  of the community.  
+- They are notified by the secretary of upcoming events to ensure the security 
+  of those events. 
 ## 2.2 User Needs
 ***
 ## 2.3 Operating Environment
