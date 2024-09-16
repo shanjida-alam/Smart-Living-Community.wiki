@@ -476,16 +476,14 @@ profession and monthly income, along with the name and NID/birth certificate
 numbers of my family members/ roommates, who will be staying with me,
 <br>
 **So that,** I can log into the system and have proper access to it.
-
 <br>
+
 **Confirmation:**
 - **Success:** <br>
-   – Upon selecting the Resident Type: Resident and clicking on the ‘Submit’
-     button, the NID / Birth certificate number is verified.
-     <br>
-   – Display message: “Your registration is successful”.
+   – Upon selecting the Resident Type: Resident and clicking on the ‘Submit’ button, the NID / Birth certificate number is verified. 
    <br>
-   – An e-mail containing the unit code is sent to the e-mail address.
+   – Display message: “Your registration is successful”.<br>
+   – An e-mail containing the unit code is sent to the e-mail address. 
    <br>
    – An e-mail containing the summary of the profile is sent to the e-mail address.
 <br>
@@ -517,82 +515,67 @@ certificate number,
 
 **Confirmation:**
 - **Success:** <br>
-– Upon selecting the Resident Type: Secretary(Admin) and clicking on the ‘Submit’ button, the unit code is verified as an admin.
-<br>
-– Display message: “Your registration as an admin is successful”.
-<br>
+– Upon selecting the Resident Type: Secretary(Admin) and clicking on the ‘Submit’ button, the unit code is verified as an admin. <br>
+– Display message: “Your registration as an admin is successful”. <br>
 – An e-mail is sent to the email address containing the identifier code for the
 admin.
+<br>
 
 - **Failure:** <br>
-– Display message: “Your unit code is not valid”. 
-<br>
-– Display message: “Your unit code is not applicable for Admin registration”.
-<br>
+– Display message: “Your unit code is not valid”. <br>
+– Display message: “Your unit code is not applicable for Admin registration”. <br>
 – Display message: “Please provide all correct and valid information”
+<br>
 
-<br>
 <!-- ### 3.1.3 Register(Manager) -->
-**As a Manager,**
-<br>
+**As a Manager,** <br>
 **I want to** register to the system by going through a separate registration process where
 I must provide my unit code as a resident along with my e-mail and NID / Birth
-certificate number,
-<br>
+certificate number, <br>
 **So that,** I can log into the system and have managerial access to it.
+<br>
 
 **Confirmation:**
-
 - **Success:** <br>
-– Upon selecting the Resident Type: Manager and clicking on the ‘Submit’ button, the unit code is verified as a manager.
-<br>
-– Display message: “Your registration as a manager is successful”.
-<br>
+– Upon selecting the Resident Type: Manager and clicking on the ‘Submit’ button, the unit code is verified as a manager. <br>
+– Display message: “Your registration as a manager is successful”. <br>
 – An e-mail is sent to the email address containing the identifier code for the
 manager.
+<br>
 
 - **Failure:** <br>
-– Display message: “Your unit code is not valid”.
-<br>
-– Display message: “Your unit code is not applicable for Manager registration”.
-<br>
+– Display message: “Your unit code is not valid”. <br>
+– Display message: “Your unit code is not applicable for Manager registration”. <br>
 – Display message: “Please provide all correct and valid information”.
+<br>
 
 
 <!-- ### 3.1.4 Register (Security Guard) -->
-**As a Security Guard,**
-<br>
+**As a Security Guard,** <br>
 **I want to** register to the system by going through a separate registration process where
 I must provide my unit code as a resident along with my e-mail and NID / Birth
-certificate number,
+certificate number, <br>
+**So that,** I can log into the system and have security-related access to it.
 <br>
-So that, I can log into the system and have security-related access to it.
 
 **Confirmation:**
 - **Success:** <br>
-– Upon selecting the Resident Type: Security Guard and clicking on the ‘Submit’ button, the unit code is verified as a Security Guard.
-<br>
-– Display message: “Your registration as a Security Guard is successful”.
-<br>
+– Upon selecting the Resident Type: Security Guard and clicking on the ‘Submit’ button, the unit code is verified as a Security Guard. <br>
+– Display message: “Your registration as a Security Guard is successful”. <br>
 – An e-mail is sent to the email address containing the identifier code for the
 security officer.
-
 <br>
 
 - **Failure:** <br>
-– Display message: “Your unit code is not valid”.
-<br>
-– Display message: “Your unit code is not applicable for Security Guard
-registration”.
-<br>
+– Display message: “Your unit code is not valid”. <br>
+– Display message: “Your unit code is not applicable for Security Guard registration”. <br>
 – Display message: “Please provide all correct and valid information”.
+<br>
 
 
 ###  3.1.2. Login and User Authentication
-**As a resident or a security guard,**
-<br>
-**I want to** log into the system by providing my unit code, name and password,
-<br>
+**As a resident or a security guard,** <br>
+**I want to** log into the system by providing my unit code, name and password, <br>
 **So that,** I can finally get directed to the main page/homepage of the system.
 <br>
 
@@ -603,19 +586,16 @@ registration”.
 <br>
 
 - **Failure Criteria:** <br>
-<br>
 – Display message: “Your unit code is invalid”. <br>
 – Display message: “Your Password is incorrect”. <br>
 – Display message: “Login failed! Please try again”. <br>
 – Display message: “Please provide correct and valid unit code and password.
 <br>
 
-**As a secretary or manager,**
-<br>
-**I want to** log into the system by providing my unit code, name and password,
-<br>
-**so that,** I can finally get directed to the main page homepage of the system that is required for the secretary(admin) or manager.
-<br>
+**As a secretary or manager,** <br>
+**I want to** log into the system by providing my unit code, name and password, <br>
+**so that,** I can finally get directed to the main page homepage of the system that is required for the secretary(admin) or manager.<br> 
+
 **Confirmation:**
 - **Success Critera:** <br>
 – Upon clicking on the ‘Login’ button, the user interface is directed to the main page/homepage for the secretary(admin) or manager. <br>
@@ -792,10 +772,8 @@ Failure Criteria:
 ###  3.1.5. Service Management
 ###  3.1.6. Service Bill
 ###  3.1.7. Receive Emergency Alerts
-**As a resident,**
-<br>
-**I want to** receive emergency alerts in cases of fire outbreak, earthquake, gas leak, or security breach,
-<br>
+**As a resident,** <br>
+**I want to** receive emergency alerts in cases of fire outbreak, earthquake, gas leak, or security breach, <br>
 **so that,** I can take myself to a safe location and seek shelter.
 <br>
 
