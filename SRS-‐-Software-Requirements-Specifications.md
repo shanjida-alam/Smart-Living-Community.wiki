@@ -934,7 +934,7 @@ I can ensure the safety and security of the community.
 
 ###  3.1.12. Issue Express
 ###  3.1.13. Reservation and Booking
-# Reservation and Booking
+
 
 **As a Resident,**
 
