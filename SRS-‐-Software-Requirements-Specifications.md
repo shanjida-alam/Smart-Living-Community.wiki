@@ -156,20 +156,20 @@ the specific roles and needs of residents, secretary, manager, security manager.
 ##  11. <a name='FunctionalRequirements'></a>3.1 Functional Requirements
 ***
 ###  11.1.  3.1.1. Register and User Verification
-###  11.2. <a name='Login and User Authentication'></a>3.1.2. Login and User Authentication
-###  11.3. <a name='ProfileManagement'></a>3.1.3. Profile Management
-###  11.4. <a name='Dashboard'></a>3.1.4. Dashboard
-###  11.5. <a name='Service Management'></a>3.1.5. Service Management
-###  11.6. <a name='Service Bill'></a>3.1.6. Service Bill
-###  11.7. <a name='Emergency Alerts'></a>3.1.7. Emergency Alerts
-###  11.8. <a name='Event Management'></a>3.1.8. Event Management
-###  11.9. <a name='Community Board'></a>3.1.9. Community Board
-###  11.10. <a name='Parking Management'></a>3.1.10. Parking Management
-###  11.11. <a name='Security Management'></a>3.1.11. Security Management
-###  11.12. <a name='Issue Express'></a>3.1.12. Issue Express
-###  11.13. <a name='Reservation and Booking'></a>3.1.13. Reservation and Booking
-###  11.14. <a name='CommunityTrade'></a>3.1.14. Community Trade
-###  11.15. <a name='Directory'></a>3.1.15. Directory 
+###  11.2.  3.1.2. Login and User Authentication
+###  11.3.  3.1.3. Profile Management
+###  11.4.  3.1.4. Dashboard
+###  11.5.  3.1.5. Service Management
+###  11.6.  3.1.6. Service Bill
+###  11.7.  3.1.7. Emergency Alerts
+###  11.8.  3.1.8. Event Management
+###  11.9.  3.1.9. Community Board
+###  11.10. 3.1.10. Parking Management
+###  11.11. 3.1.11. Security Management
+###  11.12. 3.1.12. Issue Express
+###  11.13. 3.1.13. Reservation and Booking
+###  11.14. 3.1.14. Community Trade
+###  11.15. 3.1.15. Directory 
 
 ##  12. <a name='Non-FunctionalRequirements'></a>3.2 Non-Functional Requirements
 ***
