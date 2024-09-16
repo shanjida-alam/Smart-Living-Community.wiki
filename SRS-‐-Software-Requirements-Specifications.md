@@ -601,8 +601,104 @@ registration”.
 ###  3.1.7. Emergency Alerts
 ###  3.1.8. Event Management
 ###  3.1.9. Community Board
-###  3.1.10. Parking Management
-###  3.1.11. Security Management
+## Parking Management User Stories
+### Secretary User Story
+**As a**  
+secretary,  
+**I want**  
+to verify parking registrations and reservations for residents  
+**so that**  
+I can track, approve, or deny parking requests and allocate available parking spaces conveniently.
+
+#### Success Criteria:
+- The secretary has access to verify and approve parking registrations and reservations for residents, ensuring accurate tracking or denial of requests, and allocating available parking spaces smoothly.
+- When the secretary approves the parking registration and request, the system notifies the residents, "A parking slot is available," and the system automatically updates the parking slot.
+- If denied, the system notifies the residents, "A parking slot is not available."
+- The secretary can track the status of all parking registrations (approved, pending, denied) through the dashboard.
+
+#### Failure Criteria:
+- The secretary is unable to view or access parking registration details due to system errors.
+- The system does not provide accurate or timely information on parking reservations status.
+- Approved parking spaces are not updated in real-time.
+- The system fails to track and display the current status of registrations.
+- Incorrect or incomplete resident and vehicle information is displayed due to system errors or delays.
+
+### Security Officer User Story
+**As a**  
+security officer,  
+**I want**  
+to manage vehicle entry, exit, and parking allocations,  
+**so that**  
+I can ensure only authorized vehicles park in the designated spots and handle any parking violations.
+
+#### Success Criteria:
+- Security officers can verify and approve/deny vehicle entry based on reservations or resident authorization.
+- A real-time list of parked vehicles and their assigned spots is available to security.
+- The system alerts security officers to any unauthorized vehicles or parking violations, prompting immediate action.
+- Security can log vehicle entries and exits, ensuring accurate tracking and reporting.
+
+#### Failure Criteria:
+- The system does not provide accurate or timely information on parking reservations or vehicle status.
+- Unauthorized vehicles are not flagged, or alerts are delayed.
+- The log of vehicle entries and exits is incomplete or inaccurate, leading to confusion.
+
+### Resident User Story
+
+**As a**  
+resident,  
+**I want**  
+to register my vehicle and reserve a parking spot,  
+**so that**  
+I can ensure an available parking slot in my community.
+
+#### Success Criteria:
+- Residents can view available parking spots and make reservations via the app.
+- Residents receive notifications when their reserved spot is confirmed or if any changes occur (e.g., spot becomes unavailable).
+- Residents can modify or cancel reservations as needed.
+- The system notifies residents if their vehicle is flagged for any parking violation or issue.
+
+#### Failure Criteria:
+- Parking spot availability is not shown correctly in the app.
+- Residents do not receive confirmations or notifications for their parking reservations.
+- The system does not notify residents of parking violations or issues, causing delays in resolution.
+
+### Manager User Story
+
+**As a**  
+manager,  
+**I want**  
+to oversee the parking system, including handling escalated issues,  
+**so that**  
+I can ensure smooth operation and address conflicts promptly.
+
+#### Success Criteria:
+- Managers can monitor real-time parking usage and handle disputes or unauthorized vehicles.
+- Managers are notified of any unresolved issues related to parking (e.g., ongoing violations).
+- The manager can access parking logs to review vehicle entries, exits, and violations.
+
+#### Failure Criteria:
+- The manager is not informed of parking issues or disputes in a timely manner.
+- The parking logs are not accurate or accessible.
+- The system fails to provide an overview of parking availability and usage.
+
+##  3.1.11. Security Management
+**As a**  
+security guard,  
+**I want**  
+to monitor surveillance, manage visitor logs, and receive alerts for intrusions,  
+**so that**  
+I can ensure the safety and security of the community.
+
+### Success Criteria:
+- The surveillance system is continuously monitored with real-time video feeds available.
+- Visitor logs are accurately updated with details of incoming and outgoing visitors.
+- Intrusion alerts are triggered immediately upon detection, and security staff is notified promptly.
+
+### Failure Criteria:
+- Video feeds are not accessible, or there are delays in monitoring.
+- Visitor logs are incomplete or incorrectly updated, leading to gaps in tracking.
+- Intrusion alerts are delayed or not sent to the security team in a timely manner.
+
 ###  3.1.12. Issue Express
 ###  3.1.13. Reservation and Booking
 ###  3.1.14. Community Trade
