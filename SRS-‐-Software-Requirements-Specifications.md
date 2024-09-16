@@ -176,6 +176,7 @@ overall efficacy.
 The risk is that potential security vulnerabilities in the platform may expose sensitive
 user data, including personal information and financial transactions, posing risks to
 privacy and system integrity.
+<br>
 **Mitigation:** Implement comprehensive security measures, including encryption,
 regular security audits, and real-time monitoring, to safeguard against data breaches
 and unauthorized access.
@@ -183,11 +184,13 @@ and unauthorized access.
 The risk is that the evolving needs and priorities of stakeholders may not be adequately
 captured in the project, leading to a system that does not fully meet current
 requirements. This could impact the effectiveness and satisfaction with the platform.
+<br>
 **Mitigation:** Maintain ongoing communication with stakeholders to regularly review
 and update requirements, ensuring the system evolves to meet their changing needs.
 ## 1.5.3 Failed Payments
 The risk is that external payment services could fail, leading to incomplete or delayed
 payments for utilities or services, potentially causing financial discrepancies.
+<br>
 **Mitigation:** Integrating reliable payment gateways and offering alternative payment
 methods.
 ## 1.5.4 Management Overload
@@ -195,6 +198,7 @@ The risk is that the secretary and manager could become exhausted by the volume 
 tasks. it includes managing service requests and addressing resident complaints. The
 high number of requests, manual oversight, and slow resolution of issues may lead to
 delays, errors, and dissatisfaction among residents.
+<br>
 **Mitigation:** Automation of routine tasks, prioritization of requests, and task
 delegation.
 ## 1.5.5 Misclassified Marketplace Listings
@@ -203,17 +207,20 @@ This includes intentionally misleading information about the condition, price, o
 availability of items, as well as placing items in incorrect categories or listing
 prohibited goods. Such issues can result in disputes, financial losses for buyers, and a
 decrease in overall trust and satisfaction with the marketplace. 
+<br>
 **Mitigation:** Implement a verification process for all listings, use a reporting system for suspicious posts, and provide clear guidelines for accurate item descriptions and categorization.
 ## 1.5.6 Missed Maintenance Updates
 The risk is that residents may miss important maintenance updates or community
 announcements due to not checking notifications or ignoring reminders, leading to
 confusion or dissatisfaction.
+<br>
 **Mitigation:** Use multiple communication channels (email, SMS, app notifications) to
 ensure residents receive updates promptly.
 ## 1.5.7 Poor Participation in Community Events
 There is the risk that Residents may not engage in community events due to
 insufficient interest, lack of awareness, or poorly timed notifications, leading to
 decreased community involvement and lower overall satisfaction.
+<br>
 **Mitigation:** Implementation of targeted promotional strategies and ensuring timely
 and effective reminders.
 ## 1.5.8 UncontrolledScope Change
@@ -221,17 +228,20 @@ The risk is that unforeseen changes in project scope and requirements may not be
 promptly reflected in the system, leading to potential misalignment between the
 developed features and the users’ needs. This can cause delays, additional costs, and
 discrepancies in functionality.
+<br>
 **Mitigation:** Establish a robust change management process to track and integrate
 scope changes efficiently, with clear documentation and communication to all
 stakeholders.
 ## 1.5.9 Unresolved Complaints
 The risk is that resident complaints may not be addressed promptly, leading to
 dissatisfaction, loss of trust in the platform, and potential escalation of issues.
+<br>
 **Mitigation:** Implementation of automatic tracking and set priorities.
 ## 1.5.10 User Activity Gap
 The risk is that if users do not actively engage with the platform, it could result in
 unaddressed service requests, missed payments, and low participation in community
 events. This disengagement may undermine the collaborative nature of the community.
+<br>
 **Mitigation:** Implementation of automated reminders, offering incentives for active
 participation and weekly collect user feedback.
 ## 1.5.11 User Misalignment Risk
@@ -239,6 +249,7 @@ The risk is that Users may not refer to the provided system requirements or guid
 leading to a mismatch between their expectations and the actual platform features or
 performance. This could result in confusion, dissatisfaction, and inefficient use of the
 system.
+<br>
 **Mitigation:** Ensure that system requirements are easily accessible and provide regular
 reminders and updates to users about key functionalities and guidelines.
 
@@ -302,6 +313,75 @@ the specific roles and needs of residents, secretary, manager, security manager.
 - They are notified by the secretary of upcoming events to ensure the security 
   of those events. 
 ## <a name= 'UserNeeds'></a>2.2 User Needs
+This section of the Software Requirements Specification (SRS) outlines the
+requirements and expectations of the end-users in the Smart Living Community
+system, covering residents, managers, secretaries, and security personnel.
+Additionally, it notes that service providers, payment, surveillance, and emergency
+sensors are external systems.
+## 2.2.1 Residents
+- **Registration and Profile Management:** Residents need a simple way to sign
+   up and manage their personal details, such as contact information, property
+   details, and service preferences.
+- **Service Requests and Tracking:** Residents should be able to easily request
+   maintenance services (like plumbing or electrical work) and check the status
+   until completion.
+- **Payments:** The system should help residents pay for rent, utilities, or services
+    by linking them to secure external payment systems. Real-time updates on
+    payment statuses should also be available.
+- **Booking Amenities:** Residents need an easy way to book community facilities
+  (like the gym, pool, or guest parking) and receive quick approvals.
+- **Complaints and Feedback:** Residents should be able to report issues or provide
+  feedback, with the ability to track progress until resolved.
+- **Emergency Alerts:** Residents need real-time, multi-channel notifications (SMS,
+  email, in-app) for emergencies, ensuring they can take immediate action to stay
+  safe.
+- **Security and Visitor Management:** Residents should be able to pre-register
+  visitors and track their arrival in the community.
+- **Community Events and Polls:** Residents should have a simple way to
+  participate in community events and vote in polls, fostering involvement.
+- **Notification Preferences:** Residents need the ability to customize notification
+  settings to receive updates via SMS, email, or in-app notifications according to
+  their preference.
+
+## 2.2.2 Managers
+- **Resident and Profile Management:** Managers need to view and manage
+   resident profiles and service provider details to keep all information accurate.
+- **Service Requests Management:** Managers need to view, approve, and help
+   resolve service requests, ensuring timely completion.
+- **Payment Tracking and Dashboard:** Managers should be able to track payment
+  statuses (like rent or service fees) using an external system, set reminders, and
+  generate reports, without handling payments directly.
+- **Event and Amenity Management:** Managers need tools to organize events,
+  manage bookings for community facilities, and track resident participation.
+- **Complaint Handling:** Managers should be able to quickly resolve resident
+  complaints and provide updates until issues are resolved.
+- **Emergency Coordination:** Managers should receive emergency alerts and be
+  able to inform residents and coordinate with service providers during
+  emergencies, using external emergency sensors and surveillance systems.
+- **Directory Management:** Managers should have access to an updated directory
+  of resident and service provider contact details.
+## 2.2.3 Secretaries
+- **Registration and Profile Approval:** Secretaries need the ability to approve new
+  resident registrations and manage profile updates to ensure records remain
+  accurate.
+- **NID Verification:** Secretaries need tools to verify residents’ National ID details,
+  with alerts for any discrepancies.
+- **Event and Announcement Management:** Secretaries should be able to create,
+  edit, and share announcements, events, and updates with the entire community.
+- **Directory Management:** Secretaries need a way to maintain an up-to-date
+ directory of resident and service provider contact information.
+## 2.2.4 Security Officers
+- **Visitor and Security Monitoring:** Security officers need a system to track
+visitors in real-time, monitor external surveillance systems, and handle any
+security alerts.
+- **Emergency Response:** Security officers should receive immediate notifications
+of emergencies and be able to coordinate with managers and service providers
+for effective response, integrating with external emergency sensor systems.
+- **Community Board Access:** Security officers should have access to the
+community board to stay updated on announcements, particularly those related
+to security.
+
+
 ## <a name= 'OperatingEnvironment'></a>2.3 Operating Environment
 ## <a name= 'Constraints'></a>2.4 Constraints
 ***
