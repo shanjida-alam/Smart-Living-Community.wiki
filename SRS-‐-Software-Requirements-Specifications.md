@@ -231,31 +231,31 @@ the specific roles and needs of residents, secretary, manager, security manager.
   of the community.  
 - They are notified by the secretary of upcoming events to ensure the security 
   of those events. 
-## 2.2 User Needs
-## 2.3 Operating Environment
-## 2.4 Constraints
+## <a name= 'UserNeeds'></a>2.2 User Needs
+## <a name= 'OperatingEnvironment'></a>2.3 Operating Environment
+## <a name= 'Constraints'></a>2.4 Constraints
 ***
-##  10. <a name='Assumptions'></a>2.5 Assumptions
+## <a name='Assumptions'></a>2.5 Assumptions
 ***
 # Chapter 3: Requirements
 ***
-##  11. <a name='FunctionalRequirements'></a>3.1 Functional Requirements
+##   <a name='FunctionalRequirements'></a>3.1 Functional Requirements
 ***
-###  11.1.  3.1.1. Register and User Verification
-###  11.2.  3.1.2. Login and User Authentication
-###  11.3.  3.1.3. Profile Management
-###  11.4.  3.1.4. Dashboard
-###  11.5.  3.1.5. Service Management
-###  11.6.  3.1.6. Service Bill
-###  11.7.  3.1.7. Emergency Alerts
-###  11.8.  3.1.8. Event Management
-###  11.9.  3.1.9. Community Board
-###  11.10. 3.1.10. Parking Management
-###  11.11. 3.1.11. Security Management
-###  11.12. 3.1.12. Issue Express
-###  11.13. 3.1.13. Reservation and Booking
-###  11.14. 3.1.14. Community Trade
-###  11.15. 3.1.15. Directory 
+###  3.1.1. Register and User Verification
+###  3.1.2. Login and User Authentication
+###  3.1.3. Profile Management
+###  3.1.4. Dashboard
+###  3.1.5. Service Management
+###  3.1.6. Service Bill
+###  3.1.7. Emergency Alerts
+###  3.1.8. Event Management
+###  3.1.9. Community Board
+###  3.1.10. Parking Management
+###  3.1.11. Security Management
+###  3.1.12. Issue Express
+###  3.1.13. Reservation and Booking
+###  3.1.14. Community Trade
+###  3.1.15. Directory 
 
 ##  12. <a name='Non-FunctionalRequirements'></a>3.2 Non-Functional Requirements
 ***
