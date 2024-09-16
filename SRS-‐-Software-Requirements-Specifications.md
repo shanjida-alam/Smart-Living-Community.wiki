@@ -5,26 +5,24 @@ Created by `SH` `SA` `IH` `HT` `TS` `JK`
 _September 2024_
 # Table of Contents
 ***
-<div style = "font-size: 12px">
 <!-- vscode-markdown-toc -->
-1. [Purpose](#Purpose)
-2. [Intended Audience](#IntendedAudience)
-3. [Intended Use](#IntendedUse)
-4. [Product Scope](#ProductScope)
-5. [Risk Definition](#RiskDefinition)
-6. [User Classes and Characteristics](#UserClassesandCharacteristics)
-7. [User Needs](#UserNeeds)
-8. [Operating Environment](#OperatingEnvironment)
-9. [Constraints](#Constraints)
-10. [Assumptions](#Assumptions)
-11. [Functional Requirements](#FunctionalRequirements)
-12. [Non-Functional Requirements](#Non-FunctionalRequirements)
+# 1. [Purpose](#Purpose)
+# 2. [Intended Audience](#IntendedAudience)
+# 3. [Intended Use](#IntendedUse)
+# 4. [Product Scope](#ProductScope)
+# 5. [Risk Definition](#RiskDefinition)
+# 6. [User Classes and Characteristics](#UserClassesandCharacteristics)
+# 7. [User Needs](#UserNeeds)
+# 8. [Operating Environment](#OperatingEnvironment)
+# 9. [Constraints](#Constraints)
+# 10. [Assumptions](#Assumptions)
+# 11. [Functional Requirements](#FunctionalRequirements)
+# 12. [Non-Functional Requirements](#Non-FunctionalRequirements)
 <!-- vscode-markdown-toc-config
 	numbering=true
 	autoSave=true
 	/vscode-markdown-toc-config -->
 <!-- /vscode-markdown-toc -->
-</div>
 
 
 # Chapter 1: Introduction
