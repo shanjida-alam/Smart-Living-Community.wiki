@@ -411,6 +411,59 @@ The development and operation of the Smart Living Community system are subject t
 - **Hardware Limitations:** The application must consider the limited processing power, battery life, and storage of mobile devices while maintaining efficient performance.
 
 ## <a name='Assumptions'></a>2.5 Assumptions
+The Smart Living Community project assumes that residents and administrators will
+actively engage with the platform for daily activities, including monitoring living
+conditions, requesting maintenance, and managing security features. This assumption
+serves as the foundation for the seamless integration of smart systems and services
+envisioned for the Smart Living Community.
+## 2.5.1 User Participation
+It is assumed that residents will actively engage with the platform to submit service
+requests, make payments, access community amenities, and stay informed about
+important community updates.
+## 2.5.2 User Proficiency
+Assumes that residents and administrators possess basic digital literacy, enabling them
+to effectively navigate and use the platform on devices like smartphones, tablets, or
+computers.
+## 2.5.3 Administrator Authority
+Assumes that community administrators are properly trained, have the necessary
+skills, and are granted the authority to manage the system, monitor activities, and
+coordinate with residents.
+## 2.5.4 Document Accessibility
+Assumes that all relevant Intended Audiences, have access to this SRS and are capable
+of understanding its content to ensure a unified approach to the system’s
+implementation.
+## 2.5.5 Document Relevance
+It is assumed that the information within the SRS is tailored to the needs of each
+stakeholder group, ensuring that it accurately addresses the specific concerns and
+requirements of users, developers, administrators, and project managers.
+## 2.5.6 Aligned Objectives
+Assumes that the objectives outlined in this document align with the expectations of all
+involved stakeholders, including developers, testers, project managers, administrators,
+and residents, fostering a shared understanding of the system’s purpose.
+## 2.5.7 Stakeholder Collaboration
+It is assumed that effective collaboration and communication will take place among all
+stakeholders, including developers, residents and administrators ensuring that
+everyone involved is working toward the same goals.
+## 2.5.8 Consistent Connectivity
+Assumes that users, including residents and administrators, have reliable and
+consistent internet access, allowing them to interact with the system’s real-time
+features, such as service requests, announcements, and online payments.
+## 2.5.9 System Integration
+Assumes that the smart living system will seamlessly integrate with existing devices
+and infrastructure, such as security cameras and smart appliances, to provide
+uninterrupted service.
+## 2.5.10 Security Compliance
+It is assumed that the system will meet all relevant security and privacy regulations,
+ensuring that residents’ personal data and financial transactions are handled securely.
+## 2.5.11 Third-party Service Availability
+Assumes that external services, such as payment gateways and service providers, will
+remain operational and reliable throughout the system’s lifecycle.
+## 2.5.12 Regular Maintenance and Updates
+It is assumed that the system will receive regular updates and maintenance to address
+bugs, improve performance, and introduce new features without significantly
+disrupting service.
+
+
 ***
 # Chapter 3: Requirements
 ***
