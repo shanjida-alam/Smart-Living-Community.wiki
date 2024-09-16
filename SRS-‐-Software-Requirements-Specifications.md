@@ -476,8 +476,9 @@ profession and monthly income, along with the name and NID/birth certificate
 numbers of my family members/ roommates, who will be staying with me,
 <br>
 **So that,** I can log into the system and have proper access to it.
-
+<br>
 **Confirmation:**
+<br>
 - **Success:**
    – Upon selecting the Resident Type: Resident and clicking on the ‘Submit’
      button, the NID / Birth certificate number is verified.
@@ -514,6 +515,7 @@ certificate number,
 **So that,** I can log into the system and have administrative access to it.
 
 - **Confirmation:**
+
 - **Success:**
 <br>
 – Upon selecting the Resident Type: Secretary(Admin) and clicking on the
@@ -525,7 +527,6 @@ certificate number,
 admin.
 
 - **Failure:**
-<br>
 – Display message: “Your unit code is not valid”. button, the unit code is
 verified as an admin.
 <br>
@@ -545,8 +546,8 @@ certificate number,
 **So that,** I can log into the system and have managerial access to it.
 
 **Confirmation:**
+
 - **Success:**
-<br>
 – Upon selecting the Resident Type: Manager and clicking on the ‘Submit’
 button, the unit code is verified as a manager.
 <br>
@@ -556,7 +557,6 @@ button, the unit code is verified as a manager.
 manager.
 
 - **Failure:**
-<br>
 – Display message: “Your unit code is not valid”.
 <br>
 – Display message: “Your unit code is not applicable for Manager
@@ -576,7 +576,6 @@ So that, I can log into the system and have security-related access to it.
 
 **Confirmation:**
 - **Success:**
-<br>
 – Upon selecting the Resident Type: Security Guard and clicking on the
 ‘Submit’ button, the unit code is verified as a Security Guard.
 <br>
@@ -586,7 +585,6 @@ So that, I can log into the system and have security-related access to it.
 security officer.
 
 - **Failure:**
-<br>
 – Display message: “Your unit code is not valid”.
 <br>
 – Display message: “Your unit code is not applicable for Security Guard
@@ -603,8 +601,7 @@ registration”.
 ###  3.1.7. Emergency Alerts
 ###  3.1.8. Event Management
 ###  3.1.9. Community Board
-## Parking Management User Stories
-### Secretary User Story
+###  3.1.10. Parking Management
 **As a**  
 secretary,  
 **I want**  
@@ -625,7 +622,6 @@ I can track, approve, or deny parking requests and allocate available parking sp
 - The system fails to track and display the current status of registrations.
 - Incorrect or incomplete resident and vehicle information is displayed due to system errors or delays.
 
-### Security Officer User Story
 **As a**  
 security officer,  
 **I want**  
@@ -643,8 +639,6 @@ I can ensure only authorized vehicles park in the designated spots and handle an
 - The system does not provide accurate or timely information on parking reservations or vehicle status.
 - Unauthorized vehicles are not flagged, or alerts are delayed.
 - The log of vehicle entries and exits is incomplete or inaccurate, leading to confusion.
-
-### Resident User Story
 
 **As a**  
 resident,  
@@ -664,8 +658,6 @@ I can ensure an available parking slot in my community.
 - Residents do not receive confirmations or notifications for their parking reservations.
 - The system does not notify residents of parking violations or issues, causing delays in resolution.
 
-### Manager User Story
-
 **As a**  
 manager,  
 **I want**  
@@ -682,7 +674,6 @@ I can ensure smooth operation and address conflicts promptly.
 - The manager is not informed of parking issues or disputes in a timely manner.
 - The parking logs are not accurate or accessible.
 - The system fails to provide an overview of parking availability and usage.
-
 ##  3.1.11. Security Management
 **As a**  
 security guard,  
