@@ -600,6 +600,8 @@ registration”.
 details, and preferences.  
 **So that** I can easily access community services, receive important updates, and categorize 
 my living experience. 
+<br>
+
 **Success Criteria:** 
 - Residents can easily view and update their personal profile, including their contact 
 information and property details. 
@@ -611,6 +613,8 @@ amenities, service requests, payments) so that their preferences and details are
 shown in their profile. 
 - The system provides residents to add optional information, such as emergency 
 contacts. 
+<br>
+
 **Failure Criteria:** 
 -If residents are unable to create and update their profiles due to system or technical 
 errors. 
@@ -620,11 +624,15 @@ services.
 - Resident changes the profile information, but it doesn't immediately update their 
 profile due to technical or network errors or it takes a long time to update. 
 - If residents log in to the system after a few months and try to manage their profile 
-in a different time zone, then the system will notify them with the proper reason. 
+in a different time zone, then the system will notify them with the proper reason.
+<br>
+
 **As a manager or secretary,**  
 **I need the** ability to manage my personal profile and oversee resident profiles, including 
 contact information and property details.  
 **So that** I can ensure all resident data is up-to-date, facilitate smooth communication, track the service progress and help with the efficient management of community services. 
+<br>
+
 **Success Criteria:** 
 - The secretary/manager can easily view and update their personal profile, including 
 their contact information and property details. 
@@ -633,6 +641,8 @@ their contact information and property details.
 activities. 
 - The secretary/manager can communicate with the resident through their profiles 
 using the message or notification features of the system. 
+<br>
+
 **Failure Criteria:** 
 - If the secretary/manager cannot properly log in to the system. 
 - If residents do not properly update their profile information or incomplete their 
@@ -640,14 +650,20 @@ profile, then the system notifies both residents and secretary/managers with cle
 reasons. 
 - When residents change their profile information, it doesn't update in real-time; 
 systems must notify them. 
+<br>
+
 **As a security manager,** 
 **I want to** manage my profile, including my contact information and security services offered. 
-**So that** I can provide timely security services to residents, ensuring their safety. 
+**So that** I can provide timely security services to residents, ensuring their safety.
+<br>
+
 **Success Criteria:** 
 -The security manager can easily update and manage his profile, including his contact 
 information and security services offered. 
 - The profile of the security manager integrates with the security system features, and then 
 he can easily monitor and track the visitors of the system. 
+<br>
+
 **Failure Criteria:** 
 - If security manager trying to log in to the system after a few months and trying to 
 manage their profile in a different time zone, then the system will notify them with 
