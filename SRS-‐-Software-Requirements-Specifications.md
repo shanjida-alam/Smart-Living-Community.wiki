@@ -60,6 +60,10 @@ munity Management System. The key stakeholders include:
 - Testers: Validate functionalities of smart systems.
 - Investors: Gain potential for the Smart Living Community.
 
+By tailoring information to each group’s specific needs, the SRS aims to ensure a
+unified approach among the various stakeholders involved in the development and
+management of **SmartLiv - A Smart Living Community**.
+
 ##  <a name='IntendedUse'></a>1.3 Intended Use
 Now that we know who our audience is, let's discuss how they can use the SRS for Smart Living
 Community System to better understand.
@@ -117,8 +121,57 @@ Community System to better understand.
 - By providing a detailed and comprehensive overview of the system, the SRS helps
   investors make smart investment decisions and supports the project's success.
 
-##  <a name='ProductScope'></a>1.4 Product Scopee
-##  <a name='RiskDefinition'></a>1.5 Risk Definition
+##  <a name='ProductScope'></a>1.4 Product Scope
+The SmartLiv system acts as an integrated platform where residents can manage their
+day-to-day community interactions. It allows them to submit service requests, make
+payments for services or management bills, and access community amenities.
+
+### 1.4.1 Purpose
+The system is designed to digitalize and simplify management and communication
+within residential communities. It introduces the residents and the apartment authority
+members to an integrated platform, where the residents can share their concerns and
+service requirements in an easy and simple way to the apartment managerial bodies,
+and by receiving proper solution and priority, every resident can live in the apartment
+ensuring a secured environment.
+### 1.4.2 Benefits and Objectives
+- Easy service request: It allows easy submission, tracking, and management of
+  service and maintenance requests. And ensures efficient routing of requests to
+  service providers.
+- An all-in-one platform: It has a centralized platform for residents to receive
+  emergency alerts, announcements, updates, to perform monetary transactions
+  online, and to submit complaints and feedback to the management team.
+- Easy request for amenities and event organizing: It provides a simplified and
+  user-friendly process for residents to request and get approved for amenities and
+  to register for community events.
+- Efficient committee management: It ensures a properly functional committee
+  management system that handles requests communicates with service providers,
+  posts necessary announcements, and organizes a community meeting.
+- Centralized security alerts and monitoring: It has an integrated system for
+  responding to security alerts, trespassing notifications and monitoring guest logs
+  and surveillance footage.
+- Safe and easy access to necessary document storage: It introduces to a
+  centralized and secured storage for personnel records and important documents
+  which is accessible to residents and management team members as needed.
+### 1.4.3 Alignment with Corporate Goals
+The system helps with the goals of enhancing customer satisfaction through increased
+convenience and faster service delivery. It also helps in cutting costs of property
+management by reducing manual workload. And securing online rent payment and
+easy service requests and proper management lead to timely payments and a better
+experience for the residents. This ultimately helps to keep the residents happy and also
+reduces vacancies in the apartment.
+### 1.4.4 Relating to Business Strategy
+Creating this system leads us to enhance how we manage apartment services. We are
+making it simpler for the residents to handle requests, payments and emergencies,
+which is very important. This helps us stand out by offering a modern and efficient
+way to manage the apartment digitally and improve the resident experience.
+##  1.5 Risk Definition
+The Need for Risk definitions in perspective that users (residents and service providers
+alike) can disregard platform rules, neighborhood norms, or privacy restrictions,
+according to the Software Requirement Specification. Because of this violation,
+incidents may be reported to managers, which would interfere with everyone’s desired
+user experience and possibly compromise the Smart Living Community platform’s
+overall efficacy.
+
 ***
 # Chapter 2: Overall Description
 In this Smart Living Community System, user class can be distinguished to meet
