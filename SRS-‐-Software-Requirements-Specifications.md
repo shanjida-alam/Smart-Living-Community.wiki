@@ -1,5 +1,4 @@
 # Smart Living Community: <br>Connecting Communities, Simplifying Management
-***
 Created by `SH` `SA` `IH` `HT` `TS` `JK`
 <br>
 _September 2024_
@@ -23,16 +22,12 @@ _September 2024_
 	/vscode-markdown-toc-config -->
 <!-- /vscode-markdown-toc -->
 
-
+***
 # Chapter 1: Introduction
-***
 ##  1. <a name='Purpose'></a>1.1 Purpose
-***
 ##  2. <a name='IntendedAudience'></a>1.2 Intended Audience
-***
 
 ##  3. <a name='IntendedUse'></a>1.3 Intended Use
-***
 Now that we know who our audience is, let's discuss how they can use the SRS for Smart Living
 Community System to better understand.
 ###  3.1. <a name='CommunitySecretaryAdministrators'></a>1.3.1 Community Secretary (Administrators)
@@ -90,16 +85,12 @@ Community System to better understand.
   investors make smart investment decisions and supports the project's success.
 
 ##  4. <a name='ProductScope'></a>1.4 Product Scopee
-***
 ##  5. <a name='RiskDefinition'></a>1.5 Risk Definition
 ***
-
 # Chapter 2: Overall Description
-***
 In this Smart Living Community System, user class can be distinguished to meet
 the specific roles and needs of residents, secretary, manager, security manager.
 ##  6. <a name='UserClassesandCharacteristics'></a>2.1 User Classes and Characteristics
-***
 ###  6.1. <a name='UserClass:Residents'></a>2.1.1 User Class: Residents 
 ####  6.1.1. <a name='Characteristics'></a>Characteristics
 - Residents actively use this system to interact with the community services.  
@@ -155,9 +146,7 @@ the specific roles and needs of residents, secretary, manager, security manager.
 - They are notified by the secretary of upcoming events to ensure the security 
   of those events. 
 ##  7. <a name='UserNeeds'></a>2.2 User Needs
-***
 ##  8. <a name='OperatingEnvironment'></a>2.3 Operating Environment
-***
 ##  9. <a name='Constraints'></a>2.4 Constraints
 ***
 ##  10. <a name='Assumptions'></a>2.5 Assumptions
@@ -166,20 +155,20 @@ the specific roles and needs of residents, secretary, manager, security manager.
 ***
 ##  11. <a name='FunctionalRequirements'></a>3.1 Functional Requirements
 ***
-###  11.1. <a name='UserRegistration'></a>3.1.1. User Registration
-###  11.2. <a name='Login'></a>3.1.2. Login
+###  11.1.  3.1.1. Register and User Verification
+###  11.2. <a name='Login and User Authentication'></a>3.1.2. Login and User Authentication
 ###  11.3. <a name='ProfileManagement'></a>3.1.3. Profile Management
-###  11.4. <a name='ServiceManagement'></a>3.1.4. Service Management
-###  11.5. <a name='Payment'></a>3.1.5. Payment
-###  11.6. <a name='AmenityReservationandBooking'></a>3.1.6. Amenity Reservation and Booking
-###  11.7. <a name='EventManagement'></a>3.1.7. Event Management
-###  11.8. <a name='SecurityManagement'></a>3.1.8. Security Management
-###  11.9. <a name='ParkingRegistration'></a>3.1.9. Parking Registration
-###  11.10. <a name='Dashboard'></a>3.1.10. Dashboard
-###  11.11. <a name='ComplaintandFeedback'></a>3.1.11. Complaint and Feedback
-###  11.12. <a name='EmergencyAlert'></a>3.1.12. Emergency Alert
-###  11.13. <a name='NoticePlatformCommunityBulletin'></a>3.1.13. Notice Platform(Community Bulletin)
-###  11.14. <a name='CommunityMarketplace'></a>3.1.14. Community Marketplace
+###  11.4. <a name='Dashboard'></a>3.1.4. Dashboard
+###  11.5. <a name='Service Management'></a>3.1.5. Service Management
+###  11.6. <a name='Service Bill'></a>3.1.6. Service Bill
+###  11.7. <a name='Emergency Alerts'></a>3.1.7. Emergency Alerts
+###  11.8. <a name='Event Management'></a>3.1.8. Event Management
+###  11.9. <a name='Community Board'></a>3.1.9. Community Board
+###  11.10. <a name='Parking Management'></a>3.1.10. Parking Management
+###  11.11. <a name='Security Management'></a>3.1.11. Security Management
+###  11.12. <a name='Issue Express'></a>3.1.12. Issue Express
+###  11.13. <a name='Reservation and Booking'></a>3.1.13. Reservation and Booking
+###  11.14. <a name='CommunityTrade'></a>3.1.14. Community Trade
 ###  11.15. <a name='Directory'></a>3.1.15. Directory 
 
 ##  12. <a name='Non-FunctionalRequirements'></a>3.2 Non-Functional Requirements
