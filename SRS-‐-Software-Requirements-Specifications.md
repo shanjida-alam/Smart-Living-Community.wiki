@@ -1,4 +1,4 @@
-# [Smart Living Community: <br>Connecting Communities, Simplifying Management](https://github.com/shanjida-alam/Smart-Living-Community/blob/main/resources/SRS_for_LivSmart_A_Smart_Living_Community.pdf)
+# Smart Living Community: <br>Connecting Communities, Simplifying Management
 Created by `SH` `SA` `IH` `HT` `TS` `JK`
 <br>
 _September 2024_
