@@ -466,10 +466,93 @@ disrupting service.
 
 ***
 # Chapter 3: Requirements
-***
 ##   <a name='FunctionalRequirements'></a>3.1 Functional Requirements
-***
-###  3.1.1. Register and User Verification
+###  3.1.1 Register (Resident)
+**As a resident,**
+**I want to** register to the system by providing my personal information, such as name,
+e-mail, contact number, an emergency contact number, NID/birth certificate number,
+profession and monthly income, along with the name and NID/birth certificate
+numbers of my family members/ roommates, who will be staying with me,
+**So that,** I can log into the system and have proper access to it.
+
+**Confirmation:**
+- **Success:**
+   – Upon selecting the Resident Type: Resident and clicking on the ‘Submit’
+     button, the NID / Birth certificate number is verified.
+   – Display message: “Your registration is successful”.
+   – An e-mail containing the unit code is sent to the e-mail address.
+   – An e-mail containing the summary of the profile is sent to the e-mail
+     address.
+- **Failure:**
+   – Display message: “No such e-mail address is found”.
+   – Display message: “Not a registered contact number”.
+   – Display message: “No such NID is found”.
+   – Display message: “No such Birth certificate number is found”.
+   – Display message: “Please provide all correct and valid information”.
+   – Upon finding the NID/ Birth certificate registered to a convicted person, the
+     registration process is paused until a proper police verification is
+     conducted.
+
+## 3.1.2 Register (Secretary-Admin)
+**As a Secretary,**
+**I want to** register to the system by going through a separate registration process where
+I must provide my unit code as a resident along with my e-mail and NID / Birth
+certificate number,
+**So that,** I can log into the system and have administrative access to it.
+Confirmation:
+- **Success:**
+– Upon selecting the Resident Type: Secretary(Admin) and clicking on the
+‘Submit’ button, the unit code is verified as an admin.
+– Display message: “Your registration as an admin is successful”.
+– An e-mail is sent to the email address containing the identifier code for the
+admin.
+- **Failure:**
+– Display message: “Your unit code is not valid”. button, the unit code is
+verified as an admin.
+– Display message: “Your unit code is not applicable for Admin
+registration”.
+– Display message: “Please provide all correct and valid information”
+
+## 3.1.3 Register(Manager)
+**As a Manager,**
+**I want to** register to the system by going through a separate registration process where
+I must provide my unit code as a resident along with my e-mail and NID / Birth
+certificate number,
+**So that,** I can log into the system and have managerial access to it.
+**Confirmation:**
+- **Success:**
+– Upon selecting the Resident Type: Manager and clicking on the ‘Submit’
+button, the unit code is verified as a manager.
+– Display message: “Your registration as a manager is successful”.
+– An e-mail is sent to the email address containing the identifier code for the
+manager.
+- **Failure:**
+– Display message: “Your unit code is not valid”.
+– Display message: “Your unit code is not applicable for Manager
+registration”.
+– Display message: “Please provide all correct and valid information”.
+
+## 3.1.4 Register (Security Guard)
+**As a Security Guard,**
+**I want to** register to the system by going through a separate registration process where
+I must provide my unit code as a resident along with my e-mail and NID / Birth
+certificate number,
+So that, I can log into the system and have security-related access to it.
+**Confirmation:**
+- **Success:**
+– Upon selecting the Resident Type: Security Guard and clicking on the
+‘Submit’ button, the unit code is verified as a Security Guard.
+– Display message: “Your registration as a Security Guard is successful”.
+– An e-mail is sent to the email address containing the identifier code for the
+security officer.
+
+- **Failure:**
+– Display message: “Your unit code is not valid”.
+– Display message: “Your unit code is not applicable for Security Guard
+registration”.
+– Display message: “Please provide all correct and valid information”.
+
+
 ###  3.1.2. Login and User Authentication
 ###  3.1.3. Profile Management
 ###  3.1.4. Dashboard
