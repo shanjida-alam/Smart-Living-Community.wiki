@@ -650,7 +650,7 @@ profile, then the system notifies both residents and secretary/managers with cle
 reasons. 
 - When residents change their profile information, it doesn't update in real-time; 
 systems must notify them. 
-<br>
+<!-- <br> -->
 
 **As a security manager,** 
 **I want to** manage my profile, including my contact information and security services offered. 
