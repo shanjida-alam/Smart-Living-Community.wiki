@@ -515,6 +515,7 @@ certificate number,
 
 - **Confirmation:**
 - **Success:**
+<br>
 – Upon selecting the Resident Type: Secretary(Admin) and clicking on the
 ‘Submit’ button, the unit code is verified as an admin.
 <br>
@@ -524,6 +525,7 @@ certificate number,
 admin.
 
 - **Failure:**
+<br>
 – Display message: “Your unit code is not valid”. button, the unit code is
 verified as an admin.
 <br>
@@ -544,6 +546,7 @@ certificate number,
 
 **Confirmation:**
 - **Success:**
+<br>
 – Upon selecting the Resident Type: Manager and clicking on the ‘Submit’
 button, the unit code is verified as a manager.
 <br>
@@ -553,6 +556,7 @@ button, the unit code is verified as a manager.
 manager.
 
 - **Failure:**
+<br>
 – Display message: “Your unit code is not valid”.
 <br>
 – Display message: “Your unit code is not applicable for Manager
@@ -572,6 +576,7 @@ So that, I can log into the system and have security-related access to it.
 
 **Confirmation:**
 - **Success:**
+<br>
 – Upon selecting the Resident Type: Security Guard and clicking on the
 ‘Submit’ button, the unit code is verified as a Security Guard.
 <br>
@@ -581,6 +586,7 @@ So that, I can log into the system and have security-related access to it.
 security officer.
 
 - **Failure:**
+<br>
 – Display message: “Your unit code is not valid”.
 <br>
 – Display message: “Your unit code is not applicable for Security Guard
