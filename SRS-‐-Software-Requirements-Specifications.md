@@ -469,12 +469,14 @@ disrupting service.
 ##   <a name='FunctionalRequirements'></a>3.1 Functional Requirements
 ###  3.1.1 Register (Resident)
 **As a resident,**
+<br>
 **I want to** register to the system by providing my personal information, such as name,
 e-mail, contact number, an emergency contact number, NID/birth certificate number,
 profession and monthly income, along with the name and NID/birth certificate
 numbers of my family members/ roommates, who will be staying with me,
+<br>
 **So that,** I can log into the system and have proper access to it.
-
+<br>
 **Confirmation:**
 - **Success:**
    – Upon selecting the Resident Type: Resident and clicking on the ‘Submit’
@@ -495,10 +497,13 @@ numbers of my family members/ roommates, who will be staying with me,
 
 ## 3.1.2 Register (Secretary-Admin)
 **As a Secretary,**
+<br>
 **I want to** register to the system by going through a separate registration process where
 I must provide my unit code as a resident along with my e-mail and NID / Birth
 certificate number,
+<br>
 **So that,** I can log into the system and have administrative access to it.
+<br>
 Confirmation:
 - **Success:**
 – Upon selecting the Resident Type: Secretary(Admin) and clicking on the
@@ -506,6 +511,7 @@ Confirmation:
 – Display message: “Your registration as an admin is successful”.
 – An e-mail is sent to the email address containing the identifier code for the
 admin.
+<br>
 - **Failure:**
 – Display message: “Your unit code is not valid”. button, the unit code is
 verified as an admin.
@@ -515,17 +521,22 @@ registration”.
 
 ## 3.1.3 Register(Manager)
 **As a Manager,**
+<br>
 **I want to** register to the system by going through a separate registration process where
 I must provide my unit code as a resident along with my e-mail and NID / Birth
 certificate number,
+<br>
 **So that,** I can log into the system and have managerial access to it.
+<br>
 **Confirmation:**
+<br>
 - **Success:**
 – Upon selecting the Resident Type: Manager and clicking on the ‘Submit’
 button, the unit code is verified as a manager.
 – Display message: “Your registration as a manager is successful”.
 – An e-mail is sent to the email address containing the identifier code for the
 manager.
+<br>
 - **Failure:**
 – Display message: “Your unit code is not valid”.
 – Display message: “Your unit code is not applicable for Manager
@@ -534,18 +545,22 @@ registration”.
 
 ## 3.1.4 Register (Security Guard)
 **As a Security Guard,**
+<br>
 **I want to** register to the system by going through a separate registration process where
 I must provide my unit code as a resident along with my e-mail and NID / Birth
 certificate number,
+<br>
 So that, I can log into the system and have security-related access to it.
+<br>
 **Confirmation:**
+<br>
 - **Success:**
 – Upon selecting the Resident Type: Security Guard and clicking on the
 ‘Submit’ button, the unit code is verified as a Security Guard.
 – Display message: “Your registration as a Security Guard is successful”.
 – An e-mail is sent to the email address containing the identifier code for the
 security officer.
-
+<br>
 - **Failure:**
 – Display message: “Your unit code is not valid”.
 – Display message: “Your unit code is not applicable for Security Guard
