@@ -5,57 +5,26 @@ Created by `SH` `SA` `IH` `HT` `TS` `JK`
 _September 2024_
 # Table of Contents
 ***
+<div style = "font-size: 12px">
 <!-- vscode-markdown-toc -->
 1. [Purpose](#Purpose)
 2. [Intended Audience](#IntendedAudience)
 3. [Intended Use](#IntendedUse)
-	<!-- * 3.1. [1.3.1 Community Secretary (Administrators)](#CommunitySecretaryAdministrators)
-	* 3.2. [1.3.2 Business Analysts(BAs)](#BusinessAnalystsBAs)
-	* 3.3. [1.3.3 Project Managers(PMs)](#ProjectManagersPMs)
-	* 3.4. [1.3.4 Developers](#Developers)
-	* 3.5. [1.3.5 QA/QC Engineers](#QAQCEngineers)
-	* 3.6. [1.3.6 Users (Residents, Secretary, Managers, Security Manager)](#UsersResidentsSecretaryManagersSecurityManager)
-	* 3.7. [1.3.7 Stakeholders (Leadership, Sales, Marketing)](#StakeholdersLeadershipSalesMarketing)
-	* 3.8. [1.3.8 Testers](#Testers)
-	* 3.9. [1.3.9 Investors](#Investors) -->
 4. [Product Scope](#ProductScope)
 5. [Risk Definition](#RiskDefinition)
 6. [User Classes and Characteristics](#UserClassesandCharacteristics)
-	<!-- * 6.1. [2.1.1 User Class: Residents](#UserClass:Residents)
-		* 6.1.1. [Characteristics](#Characteristics)
-	* 6.2. [2.1.2 User Class: Secretary](#UserClass:Secretary)
-		* 6.2.1. [Characteristics](#Characteristics-1)
-	* 6.3. [2.1.3 User Class: Manager](#UserClass:Manager)
-		* 6.3.1. [Characteristics](#Characteristics-1)
-	* 6.4. [2.1.4 User Class: Security Manager](#UserClass:SecurityManager)
-		* 6.4.1. [Characteristics](#Characteristics-1) -->
 7. [User Needs](#UserNeeds)
 8. [Operating Environment](#OperatingEnvironment)
 9. [Constraints](#Constraints)
 10. [Assumptions](#Assumptions)
 11. [Functional Requirements](#FunctionalRequirements)
-	<!-- * 11.1. [3.1.1. User Registration](#UserRegistration)
-	* 11.2. [3.1.2. Login](#Login)
-	* 11.3. [3.1.3. Profile Management](#ProfileManagement)
-	* 11.4. [3.1.4. Service Management](#ServiceManagement)
-	* 11.5. [3.1.5. Payment](#Payment)
-	* 11.6. [3.1.6. Amenity Reservation and Booking](#AmenityReservationandBooking)
-	* 11.7. [3.1.7. Event Management](#EventManagement)
-	* 11.8. [3.1.8. Security Management](#SecurityManagement)
-	* 11.9. [3.1.9. Parking Registration](#ParkingRegistration)
-	* 11.10. [3.1.10. Dashboard](#Dashboard)
-	* 11.11. [3.1.11. Complaint and Feedback](#ComplaintandFeedback)
-	* 11.12. [3.1.12. Emergency Alert](#EmergencyAlert)
-	* 11.13. [3.1.13. Notice Platform(Community Bulletin)](#NoticePlatformCommunityBulletin)
-	* 11.14. [3.1.14. Community Marketplace](#CommunityMarketplace)
-	* 11.15. [3.1.15. Directory](#Directory) -->
 12. [Non-Functional Requirements](#Non-FunctionalRequirements)
-
 <!-- vscode-markdown-toc-config
 	numbering=true
 	autoSave=true
 	/vscode-markdown-toc-config -->
 <!-- /vscode-markdown-toc -->
+</div>
 
 
 # Chapter 1: Introduction
