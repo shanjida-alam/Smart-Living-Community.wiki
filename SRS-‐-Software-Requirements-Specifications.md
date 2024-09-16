@@ -176,7 +176,7 @@ overall efficacy.
 # Chapter 2: Overall Description
 In this Smart Living Community System, user class can be distinguished to meet
 the specific roles and needs of residents, secretary, manager, security manager.
-##  2.1 User Classes and Characteristics
+##  <a name= 'UserClassesandCharacteristics'></a>2.1 User Classes and Characteristics
 ### 2.1.1 User Class: Residents 
 #### Characteristics
 - Residents actively use this system to interact with the community services.  
