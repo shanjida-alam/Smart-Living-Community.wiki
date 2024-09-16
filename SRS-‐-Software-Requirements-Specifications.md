@@ -321,16 +321,15 @@ The Smart Living Community system will primarily operate as an Android mobile ap
 ## <a name= 'Constraints'></a>2.4 Constraints
 The development and operation of the Smart Living Community system are subject to the following constraints:
 
-\begin{itemize}
-    \item \textbf{Platform Limitation:} The application is developed specifically for the Android platform, with no current support for iOS or web-based platforms.
-    \item \textbf{Payment Processing:} Payment processing will rely on external services, and the application itself will not handle sensitive financial transactions internally. The system must ensure secure hand-offs to external payment gateways.
-    \item \textbf{Device Compatibility:} The system requires a device with at least Android 7.0 (API 24), a minimum of 4 GB RAM, and 200 MB of free storage space. Users with lower-end devices or insufficient storage/RAM may experience performance issues or be unable to install the application.
-    \item \textbf{GPS Dependency:} Certain features, such as location tracking and emergency alerts, require that GPS be enabled on the user's device. If GPS is disabled, some functionalities may not work correctly.
-    \item \textbf{Network Requirements:} A stable mobile data or Wi-Fi connection is required for real-time operations like emergency alerts, service requests, and payments. The application will not function offline for these features.
-    \item \textbf{Security Constraints:} User authentication and data privacy are critical. The system must comply with best practices in data security and user privacy, including encryption for sensitive information and secure login mechanisms.
-    \item \textbf{Real-time Operations:} Emergency alerts, service requests, and maintenance notifications will require real-time data synchronization. A stable and efficient server infrastructure will be required to handle these real-time operations.
-    \item \textbf{Hardware Limitations:} The application must consider the limited processing power, battery life, and storage of mobile devices while maintaining efficient performance.
-\end{itemize}
+- **Platform Limitation:** The application is developed specifically for the Android platform, with no current support for iOS or web-based platforms.
+- **Payment Processing:** Payment processing will rely on external services, and the application itself will not handle sensitive financial transactions internally. The system must ensure secure hand-offs to external payment gateways.
+- **Device Compatibility:** The system requires a device with at least Android 7.0 (API 24), a minimum of 4 GB RAM, and 200 MB of free storage space. Users with lower-end devices or insufficient storage/RAM may experience performance issues or be unable to install the application.
+- **GPS Dependency:** Certain features, such as location tracking and emergency alerts, require that GPS be enabled on the user's device. If GPS is disabled, some functionalities may not work correctly.
+- **Network Requirements:** A stable mobile data or Wi-Fi connection is required for real-time operations like emergency alerts, service requests, and payments. The application will not function offline for these features.
+- **Security Constraints:** User authentication and data privacy are critical. The system must comply with best practices in data security and user privacy, including encryption for sensitive information and secure login mechanisms.
+- **Real-time Operations:** Emergency alerts, service requests, and maintenance notifications will require real-time data synchronization. A stable and efficient server infrastructure will be required to handle these real-time operations.
+- **Hardware Limitations:** The application must consider the limited processing power, battery life, and storage of mobile devices while maintaining efficient performance.
+
 ## <a name='Assumptions'></a>2.5 Assumptions
 ***
 # Chapter 3: Requirements
