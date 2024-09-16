@@ -480,7 +480,6 @@ numbers of my family members/ roommates, who will be staying with me,
 **Confirmation:**
 <br>
 - **Success:**
-<br>
    – Upon selecting the Resident Type: Resident and clicking on the ‘Submit’
      button, the NID / Birth certificate number is verified.
      <br>
@@ -490,9 +489,7 @@ numbers of my family members/ roommates, who will be staying with me,
    <br>
    – An e-mail containing the summary of the profile is sent to the e-mail
      address.
-     <br>
 - **Failure:**
-<br>
    – Display message: “No such e-mail address is found”.
    <br>
    – Display message: “Not a registered contact number”.
@@ -516,9 +513,9 @@ I must provide my unit code as a resident along with my e-mail and NID / Birth
 certificate number,
 <br>
 **So that,** I can log into the system and have administrative access to it.
-<br>
-Confirmation:
-<br>
+
+- **Confirmation:**
+
 - **Success:**
 <br>
 – Upon selecting the Resident Type: Secretary(Admin) and clicking on the
@@ -528,9 +525,8 @@ Confirmation:
 <br>
 – An e-mail is sent to the email address containing the identifier code for the
 admin.
-<br>
+
 - **Failure:**
-<br>
 – Display message: “Your unit code is not valid”. button, the unit code is
 verified as an admin.
 <br>
@@ -548,11 +544,10 @@ I must provide my unit code as a resident along with my e-mail and NID / Birth
 certificate number,
 <br>
 **So that,** I can log into the system and have managerial access to it.
-<br>
+
 **Confirmation:**
-<br>
+
 - **Success:**
-<br>
 – Upon selecting the Resident Type: Manager and clicking on the ‘Submit’
 button, the unit code is verified as a manager.
 <br>
@@ -560,9 +555,8 @@ button, the unit code is verified as a manager.
 <br>
 – An e-mail is sent to the email address containing the identifier code for the
 manager.
-<br>
+
 - **Failure:**
-<br>
 – Display message: “Your unit code is not valid”.
 <br>
 – Display message: “Your unit code is not applicable for Manager
@@ -579,11 +573,9 @@ I must provide my unit code as a resident along with my e-mail and NID / Birth
 certificate number,
 <br>
 So that, I can log into the system and have security-related access to it.
-<br>
+
 **Confirmation:**
-<br>
 - **Success:**
-<br>
 – Upon selecting the Resident Type: Security Guard and clicking on the
 ‘Submit’ button, the unit code is verified as a Security Guard.
 <br>
@@ -591,9 +583,8 @@ So that, I can log into the system and have security-related access to it.
 <br>
 – An e-mail is sent to the email address containing the identifier code for the
 security officer.
-<br>
+
 - **Failure:**
-<br>
 – Display message: “Your unit code is not valid”.
 <br>
 – Display message: “Your unit code is not applicable for Security Guard
