@@ -126,4 +126,4 @@ Add comments in XML files to explain the section.
 
 ## Why Some Conventions Were Not Chosen
 
-For more information on why some conventions were not chosen, please refer to the [project document](https://www.overleaf.com/project/66e9b6ea61421f67152ba697).
+For more information on why some conventions were not chosen, please refer to the [{\textbf{Why Not Us? We Are Not Standard Enough?}}](https://www.overleaf.com/project/66e9b6ea61421f67152ba697).
