@@ -1,9 +1,12 @@
-# Meeting Notes - 09-09-2024
+# Meeting Notes - 15-09-2024
 
-**Date/Duration/Platform:** `September 9, 2024`  `1 hour 30 minutes`  `Discord`  
-
-**Start Time:** 7:30 PM  
-**End Time:** 9:00 PM  
+**Date/Duration/Platform:** `14-SEPTEMBER-2024` `10:00 PM` `DISCORD VOICE CHANNEL` `-->` `Postponed`
+                            `15-SEPTEMBER-2024` `01:00 PM` `CSE 203` `-->` `Rescheduled` `1:30 minutes`
+# Meeting Chair and Note Taker
+ 'Md.Tanvir Hossain Saon (TH)' 'Jubaer Ahmad Khan (JK)'
+ 
+**Start Time:** 1:00 PM  
+**End Time:** 2:30 PM  
 
 
 **Attendees:**  
@@ -17,20 +20,22 @@
 
 ## Decisions
 
-1. Incomplete Sections of SRS will be done within the next meeting.
-2. Review on completed section of SRS.
-3. Application Name should be decided within the next meeting.
+1. Coding Standard has been chosen.
+2. Documentation tool Dokka has been selected.
+3. Application name is selected as "LivSmart".
+4. Architectural pattern researched should be done within the next meeting.
+5. Database(DB) scheme work researched should be done within 19 september,2024.
 4. **TH** will provide the **Meeting Agenda 3** for the next meeting and 
    **JK** will provide the **Meeting Minutes 3** for the next meeting.
 
 
 ## Actions
 
-| Action                            | Allocated Member(s) | Deadline      |
-|:------------------------------------:|:--------------------------:|:---------------:|
-| **Functional Requirement**         | IA,HT,JK,TH,SA,SH            | 10/09/2024    |
-| **Non-Functional Requirement**     | IA,HT,JK,TH,SA,SH                       | 10/09/2024    |
-| **Finalize Application Name**      | IA,HT,JK,TH,SA,SH              | 10/09/2024    |
-| **Review on Completed section of SRS**              | IA,HT,JK,TH,SA,SH                       | 13/09/2024    |
+| Action                                                | Allocated Member(s)        | Deadline      |
+|:-----------------------------------------------------:|:--------------------------:|:---------------:|
+| **Database(DB) scheme**                               | IA,HT,JK,TH,SA,SH          | 19/09/2024    |
+| **Architectural pattern(MVC(Model-View-Controller))** | JK,SA                      | 19/09/2024    |
+| **Architectural pattern(MVP(Model-View-Presenter))**  | HT,TH                      | 19/09/2024    |
+| **Architectural pattern(MVVM(Model-View-View-Model))**| IA,SH                      | 19/09/2024    |
 
 
