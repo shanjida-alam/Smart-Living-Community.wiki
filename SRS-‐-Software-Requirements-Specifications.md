@@ -770,7 +770,133 @@ Failure Criteria:
 - If the community board is not accessible or does not display the latest updates.
 - If the parking allocation list is not provided in real-time, causing issues with slot allocation in parking.
 ###  3.1.5. Service Management
+**As a Resident**,  
+**I need to** submit service requests(e.g.,plumbing,electrical repair) and track them through
+a community dashboard and notifications and track them via notifications, 
+**So that** I can ensure my maintenance issues are addressed efficiently and stay informed
+about the status.<br>
+### Confirmation:
+
+- **Success Criteria:**<br>
+  - Residents can successfully submit their service requests with all required details,and the request is automatically 
+    forwarded to the community administrator(Manager).
+  - Residents are informed when a service provider is assigned and receive real-time
+    updates on service progress.
+  - Residents can communicate with administrators(Manager) and service providers
+    without any issue.
+  - Residents can track service request status and history in the dashboard.
+  - Residents, after receiving service,can give feedback and high ratings so it can
+    reflect satisfaction with service quality.
+  
+- **Failure Criteria:**
+  - If the service request form submission fails due to incomplete forms,
+    network issues, or unpaid invoices.
+  - If the system fails to validate the input,resulting in an inaccurate service request.
+  - If administrators(Manager) fail to assign service requests to relevant service providers,
+    service requests remain unfulfilled.
+  - Residents receive incorrect updates, such as inaccurate service progress.
+  - If the resident is unavailable at the time the service provider arrives for the scheduled task.
+  <br>
+  **As a manager,**  
+  **I need to** efficiently manage and monitor all resident service requests, track the progress
+    and assign relevant service providers, 
+  **So that**  I can ensure timely service completion,reduce delays and maintain high service standards. 
+<br>
+
+ **Confirmation:**
+ - **Success Criteria:** <br>
+ - Manager Successfully receives new requests from residents with details of the issue and with relevant 
+   attachments and assigns the task to a qualified service provider. <br>
+ - The manager tracks progress and updates residents about the status of the request. <br>
+ - The manager ensures that tasks are completed within the agreed timeframe and marks the service as "resolved" in the system. <br>
+ - Manager reviews the completed service request to ensure it meets the platform’s required standard and service quality.
+ - The manager maintains a log of service feedback to assess the quality and satisfaction rate.
+<br>
+
+- **Failure Criteria:** <br>
+ - If a service request fails to be received due to network issues or relevant details of
+   the request from a resident,the manager can’t receive a new request. <br>
+ - If a system fails or encounters an error to create a unique request Id, completion date,or can’t track progress 
+   due to technical issues, the manager can’t assign service requests to the service provider and the request will 
+   be in “pending” state and a wrong service provider will be chosen. <br>
+ - If a manager is unaware of a new service request due to multiple submissions from
+   the resident, it may result in a failure to assign the request to a service provider. 
+ - If a resident does not give feedback and ratings,it’s difficult for the manager to assess the service quality.
+ - If the service provider doesn’t have the quality to meet the required standard,the manager has to reassign the service.
+ - Miscommunication occurs between the manager and the service provider, leading to delays.
+
+<br>
+
+
 ###  3.1.6. Service Bill
+**As a Resident**,  
+**I need to** initiate service or management bill payments through the app and
+be redirected to an external system to complete payments,
+**So that** I can conveniently manage and pay my dues without any manual
+intervention.<br>
+### Confirmation:
+
+- **Success Criteria:**<br>
+  - The tenant successfully initiates the payment request through the app
+    and is redirected to the external system for secure payment completion.
+  - The payment is processed successfully, and the resident receives a
+    confirmation notification from both the external system and the app.
+  - The tenant's payment status is updated in the system without any delay,
+    ensuring that no further reminders or penalties are due.
+   <br>
+  
+- **Failure Criteria:**
+  - The tenant experiences an error while being redirected to the external
+    payment system, preventing the completion of the transaction.
+  - The payment link does not function correctly, causing the resident to be unable to pay the requested amount.
+  - After the payment is completed, the system fails to update the resident's status, resulting in repeated payment reminders or penalties.
+  <br>
+
+  **As a Manager**,  
+  **I need to** send service or management bill payment reminders and track
+  payment status for the property through the app,
+  **So that** I can ensure timely payments from residents without having to
+  manage transactions directly.<br>
+  ### Confirmation:
+
+  - **Success Criteria:**<br>
+  - The manager sends payment reminders to tenants through the app, and
+    residents receive notifications on time.
+  - The manager is able to track the payment status in real-time and
+    identify which residents have completed their payments.
+  - The system accurately reflects payment status, ensuring that the
+    manager can monitor outstanding payments without discrepancies.
+   <br>
+  
+  - **Failure Criteria:**
+  - The payment reminders fail to be sent to residents, leading to delayed payments.
+  - The payment status tracking malfunctions, causing the manager to be unaware of completed payments or overdue amounts.
+  - The app displays incorrect payment status, leading to confusion or unnecessary follow-ups with tenants.
+  <br>
+
+  
+  **As a Secretary**,  
+  **I need to** track service or management bill payments and ensure that
+    notifications are sent to residents,
+  **So that** I can help maintain smooth financial management without manual involvement.<br>
+  ### Confirmation:
+
+  - **Success Criteria:**<br>
+  - The secretary can monitor all payment requests and track their statuses in real-time.
+  - Notifications are sent to residents in a timely manner regarding
+    their outstanding payments and due dates.
+  - The system automatically updates once payments are received,reducing manual errors.
+   <br>
+  
+  - **Failure Criteria:**
+  - The system fails to send out notifications to residents about their payment dues.
+  - Payments made through the external system do not update in the app, 
+    causing confusion and delays in financial record-keeping
+  - Errors in the system result in inaccurate payment tracking or reporting.
+  <br>
+
+
+
 ###  3.1.7. Receive Emergency Alerts
 **As a resident,** <br>
 **I want to** receive emergency alerts in cases of fire outbreak, earthquake, gas leak, or security breach, <br>
@@ -807,7 +933,7 @@ attendee list.
 - The resident receives notifications and reminders about upcoming 
 events.  
 - Residents can provide feedback about the events.  
-Failure Criteria:  
+**Failure Criteria:**  
 - Residents face failure issues when they are trying to register for 
 events, such as incomplete registration, missing confirmations, etc.  
 - The resident missed the notification of the event because the event 
@@ -1078,7 +1204,7 @@ Failure Criteria:
 
 ###  3.1.15. Directory
 **As a Resident**,  
-**I want to** access, search, and view contact details of community members in the directory,  
+**I need to** access, search, and view contact details of community members in the directory,  
 **So that** I can quickly find the right person to communicate with, resolve issues, and facilitate connections efficiently.
 
 ### Confirmation:
@@ -1095,7 +1221,7 @@ Failure Criteria:
 ### Manage Community Directory
 
 **As a Manager**,  
-**I want to** access, edit, and manage the community directory, ensuring that contact information for residents is accurate, up-to-date, and easily searchable,  
+**I need to** access, edit, and manage the community directory, ensuring that contact information for residents is accurate, up-to-date, and easily searchable,  
 **So that** I can facilitate efficient communication within the community, resolve issues promptly, and maintain high service standards.
 
 ### Confirmation:
