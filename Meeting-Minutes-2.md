@@ -1,7 +1,8 @@
 # Meeting Notes - 15-09-2024
 
-# Date, Time and Location:** `14-SEPTEMBER-2024` `10:00 PM` `DISCORD VOICE CHANNEL` `-->` `Postponed`
-                            `15-SEPTEMBER-2024` `01:00 PM - 2:30 PM` `CSE 203` `-->` `Rescheduled` `1:30 minutes`  
+# Date, Time and Location:**
+`14-SEPTEMBER-2024` `10:00 PM` `DISCORD VOICE CHANNEL` `-->` `Postponed`
+`15-SEPTEMBER-2024` `01:00 PM - 2:30 PM` `CSE 203` `-->` `Rescheduled` `1:30 minutes`  
 
 # Attendees:  
 - Solaimi Hamid (SH)  
