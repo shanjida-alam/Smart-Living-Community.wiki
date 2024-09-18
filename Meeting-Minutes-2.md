@@ -1,15 +1,9 @@
 # Meeting Notes - 15-09-2024
 
-**Date/Duration/Platform:** `14-SEPTEMBER-2024` `10:00 PM` `DISCORD VOICE CHANNEL` `-->` `Postponed`
-                            `15-SEPTEMBER-2024` `01:00 PM` `CSE 203` `-->` `Rescheduled` `1:30 minutes`
-# Meeting Chair and Note Taker
- 'Md.Tanvir Hossain Saon (TH)' 'Jubaer Ahmad Khan (JK)'
- 
-**Start Time:** 1:00 PM  
-**End Time:** 2:30 PM  
+# Date, Time and Location:** `14-SEPTEMBER-2024` `10:00 PM` `DISCORD VOICE CHANNEL` `-->` `Postponed`
+                            `15-SEPTEMBER-2024` `01:00 PM - 2:30 PM` `CSE 203` `-->` `Rescheduled` `1:30 minutes`  
 
-
-**Attendees:**  
+# Attendees:  
 - Solaimi Hamid (SH)  
 - Shanjida Alam (SA)  
 - Irtifa Haider (IH)  
@@ -18,18 +12,16 @@
 - Jubaer Ahmad Khan (JK)
 
 
-## Decisions
+# Decisions
 
-1. Coding Standard has been chosen.
+1. Coding Standard-1 has been chosen.
 2. Documentation tool Dokka has been selected.
 3. Application name is selected as "LivSmart".
 4. Architectural pattern researched should be done within the next meeting.
 5. Database(DB) scheme work researched should be done within 19 september,2024.
-4. **TH** will provide the **Meeting Agenda 3** for the next meeting and 
-   **JK** will provide the **Meeting Minutes 3** for the next meeting.
+4. **TH** will provide the **Meeting Agenda 3** for the next meeting.
 
-
-## Actions
+# Actions
 
 | Action                                                | Allocated Member(s)        | Deadline      |
 |:-----------------------------------------------------:|:--------------------------:|:---------------:|
