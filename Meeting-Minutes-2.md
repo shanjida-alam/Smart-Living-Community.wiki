@@ -1,4 +1,4 @@
-# Meeting Notes - 15-09-2024
+<!-- # Meeting Notes - 15-09-2024 -->
 
 # Date, Time and Location:
 `14-SEPTEMBER-2024` `10:00 PM` `DISCORD VOICE CHANNEL` `-->` `Postponed`
