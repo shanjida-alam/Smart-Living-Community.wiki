@@ -42,4 +42,4 @@ Stores resident-related documents and attachments for record-keeping.
 
 ---
 
-![Database Schema for Smart Living Community](images/db-schema.md)
+![Database Schema for Smart Living Community](images/db-schema.jpg)
