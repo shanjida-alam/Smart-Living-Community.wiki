@@ -44,4 +44,4 @@ Stores resident-related documents and attachments for record-keeping.
 
 ![Database Schema for Smart Living Community](images/db-schema.jpg)
 
-*Figure: Database Schema for Smart Living Community Management System*
+<p align="center"><em>Figure: Database Schema for Smart Living Community Management System</em></p>
