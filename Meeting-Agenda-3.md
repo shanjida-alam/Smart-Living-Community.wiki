@@ -1,5 +1,5 @@
 # Date Time and Platform
- `20-SEPTEMBER-2024` `3:00 PM` `Discord Voice Channel`
+ `22-SEPTEMBER-2024` `1:00 PM` `CSE-203`
 # Meeting Chair and Note Taker
   `Md.Tanvir Hossain Saon` `Md.Jubaer Ahmad Khan`
 # Information Updates/Reminders
@@ -8,7 +8,6 @@
 # Decisions Needed
 
   * Research on Architectural pattern .
-  * Database(DB) schema working process check.
 
 # General Items
 
