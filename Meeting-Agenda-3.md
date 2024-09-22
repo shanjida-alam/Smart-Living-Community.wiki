@@ -8,6 +8,7 @@
 # Decisions Needed
 
   * Research on Architectural pattern .
+  * Research on DFD.
 
 # General Items
 
