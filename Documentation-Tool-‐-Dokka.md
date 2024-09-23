@@ -48,16 +48,17 @@ Before installing Dokka, ensure the following are available:
     ```
     See the screenshots below for better understanding:  <br>
     ![Step2](images/dokka-setup/4.jpg)  
-    <p align="center"><em>Figure 2.1: Dokka plugin setup in Gradle</em></p>  <br>
+    <p align="center"><em>Figure 2.1: Dokka plugin setup in Gradle</em></p> <br>
 
     ![Step3](images/dokka-setup/6.jpg)  
     <p align="center"><em>Figure 2.2: Syncing Gradle after Dokka plugin setup</em></p> <br> 
 
 3. Sync the Gradle file by navigating to `File -> Sync Project with Gradle Files` to apply the changes.
 <br>
-4. Add a `BlankFragment` by navigating to `File -> New -> Fragment -> Fragment (Blank)`, and select **Kotlin** as the source language, then click **Finish**.  <br>
+
+4. Add a `BlankFragment` by navigating to `File -> New -> Fragment -> Fragment (Blank)`, and select **Kotlin** as the source language, then click **Finish**. <br>
     ![Step4](images/dokka-setup/7.jpg)  
-    <p align="center"><em>Figure 4.1: Adding Kotlin fragment for Dokka compatibility</em></p>  <br>
+    <p align="center"><em>Figure 4.1: Adding Kotlin fragment for Dokka compatibility</em></p> <br>
 
     ![Step5](images/dokka-setup/8.jpg)  
     <p align="center"><em>Figure 4.2: Selecting Kotlin as the fragment language</em></p>  <br>
