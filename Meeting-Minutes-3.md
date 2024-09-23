@@ -1,7 +1,7 @@
 <!-- # Meeting Notes - 15-09-2024 -->
 
 # Date, Duration and Location:
-`22-SEPTEMBER-2024` `12:00 PM` `Two Hour` `CSE 203` 
+`22-SEPTEMBER-2024` `12:00 PM` `2 Hours` `CSE 203` 
 
 # Attendees:  
 - Solaimi Hamid (SH)  
@@ -22,7 +22,7 @@
 
 | Action                                                | Allocated Member(s)        | Deadline      |
 |:-----------------------------------------------------:|:--------------------------:|:---------------:|
-| **Architectural pattern(MVP(Model-View-Presenter))** | JK,SA, HT                      | 25/09/2024    |
-| **Architectural pattern(MVVM(Model-View-View-Model))**| IA,SH,TH                      | 19/09/2024    |
+| **Architectural pattern(MVP(Model-View-Presenter))** | JK, SA, HT                      | 25/09/2024    |
+| **Architectural pattern(MVVM(Model-View-View-Model))**| IA, SH, TH                      | 19/09/2024    |
 
 
