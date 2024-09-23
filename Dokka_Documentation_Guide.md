@@ -27,50 +27,65 @@ Before installing Dokka, ensure the following are available:
 - Sucessfully syncing project with gradle files.
 
 ### Step-by-Step Installation
-1. At first Sync the gradle files with the project.
-![Step1](images/dokka-setup/1.jpg)![Step2](images/dokka-setup/3.jpg)
-<p align="center"><em>Figure: </em></p>
-1. Add the Dokka dependency to the project’s module level `build.gradle.kts` file:
+1. At first Sync the gradle files with project by navigating `file -> Sync Project with Gradle Files`
+![Step1](images/dokka-setup/1.png)
+<p align="center"><em>Figure 1.1: Open the project and Sync with gradle files</em></p>
+
+2. Add the Dokka dependency to the project’s module level `build.gradle.kts` file:
     ```gradle
     plugins {
         id("org.jetbrains.dokka") version "1.9.20"
     }
+
 	dependencies {
 		dokkaPlugin("org.jetbrains.dokka:android-documentation-plugin:1.9.20")
 	}
     ```
-2. Sync the Gradle file from `file -> Sync Project with Gradle Files` to apply changes.
-3. Add a `BlankFragment` from `file -> New -> Fragment -> Fragment(Blank)` and select source language as **Kotlin** then click finish.
+    See the below Screenshots for better understanding - <br>
+    ![Step2](images/dokka-setup/4.jpg)
+    <p align="center"><em>Figure 2.1: Open the project and Sync with gradle files</em></p> <br>
+
+    ![Step3](images/dokka-setup/6.jpg)
+    <p align="center"><em>Figure 2.2: Open the project and Sync with gradle files</em></p> <br>
+3. Sync the Gradle file from `file -> Sync Project with Gradle Files` to apply changes.
+4. Add a `BlankFragment` from `file -> New -> Fragment -> Fragment(Blank)` and select source language as **Kotlin** then click finish. <br>
+    See the below Screenshots for better understanding - <br>
+    ![Step2](images/dokka-setup/7.jpg)
+    <p align="center"><em>Figure 4.1: Adding Kotlin fragment in order to Dokka to be compatible for our project</em></p> <br>
+    
+    ![Step2](images/dokka-setup/8.jpg)
+    <p align="center"><em>Figure 4.2: Select Kotlin as fragment language</em></p> <br>
+5. Now at the bottom left corner of the Android Studio, you can find **Terminal**. After clicking it, the terminal will open with the android project directory,
+Now type the command - <br>
+```./gradlew dokkaHtml ```
+    <br>
+
+    See the below Screenshot - <br>
+    ![Step2](images/dokka-setup/9.jpg)
+    <p align="center"><em>Figure 5.1: HTML Documentation generating command</em></p> <br>
+
+    ![Step2](images/dokka-setup/10.jpg)
+    <p align="center"><em>Figure 5.2: HTML Documentation Successfully generated</em></p> <br>
+6. You can find the generated HTML Doc in the directory as shown in below screenshot - <br>
+    ![Step2](images/dokka-setup/11.jpg)
+    <p align="center"><em>Figure 6.1: Open <b>index.html</b> to see the documentation for the project</em></p> <br>
+7. After opening index.html file, you can see the documentation file as webpage in your web browser -
+    ![Step2](images/dokka-setup/12.jpg)
+    <p align="center"><em>Figure 7.1: The Documentation file for Smart Living Community project</em></p> <br>
+
+#### To generate documentation in other formats like Javadoc or Markdown, change the task to:
+```bash
+./gradlew dokkaJavadoc
+./gradlew dokkaMarkdown
+```
 
 ### Common Installation Issues
 - Mismatch Java and Kotlin Version: There can be a mismatch between the Java version and the Kotlin JVM target version in your project.
-Fix: 
-- Missing plugins or wrong Gradle version: Make sure that you’re using compatible Gradle and Kotlin versions as per the Dokka documentation.
+<br>
+##### Quick Fix: 
+![Step2](images/dokka-setup/version.png)
+<p align="center"><em>Figure: Set <b>jvmTarget</b> and <b>JavaVersion</b> to be same</em></p> <br>
 
-## 4. Working Process
-
-### How to Use Dokka
-- To generate documentation after installation, run the following command in the terminal:
-    ```bash
-    ./gradlew dokkaHtml
-    ```
-- To generate documentation in other formats like Javadoc or Markdown, change the task to:
-    ```bash
-    ./gradlew dokkaJavadoc
-    ./gradlew dokkaMarkdown
-    ```
-
-### Configuration Options
-- You can customize Dokka’s output by adjusting the settings in `build.gradle`.
-  
-   **Example**:
-    ```gradle
-    dokka {
-        outputDirectory.set(buildDir.resolve("dokka"))
-        outputFormat = "html"
-        // Other configuration options
-    }
-    ```
 
 ## 5. Pros and Cons of Dokka
 
@@ -84,13 +99,11 @@ Fix:
 - Some customization options can be tricky and require deeper configuration.
 
 ## 6. Why Dokka over Traditional JavaDoc?
-- **Kotlin Support**: While Javadoc is primarily designed for Java, Dokka supports both Java and Kotlin projects, making it more versatile for modern Android development.
+- **Java and Kotlin Support**: While Javadoc is primarily designed for Java, Dokka supports both Java and Kotlin projects, making it more versatile for modern Android development.
 - **Multiple Formats**: Dokka supports multiple output formats like **HTML, Markdown, and Javadoc**, whereas traditional Javadoc only generates HTML documentation.
 - **Customizable Output**: Dokka allows for more customization in documentation generation compared to Javadoc, providing better control over what to include and how to format the output.
 - **Seamless Integration**: Dokka integrates easily with Java and Android Studio, making the documentation process smoother in Android development workflows.
 
-  **Example**:
-  > Dokka is the ideal choice for Android projects that use both Kotlin and Java. It provides a more flexible and comprehensive documentation solution than traditional Javadoc, supporting a wider range of output formats and customizations.
 ## 7. Conclusion
 Using Dokka in our project ensures that we maintain clean, well-organized API documentation. This will improve collaboration between teammates and make the project easier to maintain in the long run.
 
