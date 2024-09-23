@@ -46,7 +46,8 @@ Before installing Dokka, ensure the following are available:
         dokkaPlugin("org.jetbrains.dokka:android-documentation-plugin:1.9.20")
     }
     ```
-    See the screenshots below for better understanding:  <br>
+    See the screenshots below for better understanding:
+
     ![Step2](images/dokka-setup/4.jpg)  
     <p align="center"><em>Figure 2.1: Dokka plugin setup in Gradle</em></p> <br>
 
