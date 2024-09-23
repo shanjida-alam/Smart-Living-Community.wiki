@@ -18,6 +18,7 @@
 ## 2. Objective
 
 - The goal of using Dokka in this project is to create organized, maintainable documentation that reflects the project's APIs and their use cases, fostering seamless collaboration among team members.
+
   **Example**:
   > Dokka helps us automatically generate structured API documentation in the **Smart Living Community** project, making it easier for both new and existing team members to understand and collaborate on the project.
 
@@ -46,37 +47,42 @@ Before installing Dokka, ensure the following are available:
         dokkaPlugin("org.jetbrains.dokka:android-documentation-plugin:1.9.20")
     }
     ```
-    See the screenshots below for better understanding:  <br>
+    See the screenshots below for better understanding:
+
     ![Step2](images/dokka-setup/4.jpg)  
-    <p align="center"><em>Figure 2.1: Dokka plugin setup in Gradle</em></p> <br>
+    <p align="center"><em>Figure 2.1: Dokka plugin setup in Gradle</em></p>
 
     ![Step3](images/dokka-setup/6.jpg)  
-    <p align="center"><em>Figure 2.2: Syncing Gradle after Dokka plugin setup</em></p> <br> 
+    <p align="center"><em>Figure 2.2: Syncing Gradle after Dokka plugin setup</em></p>
 
 3. Sync the Gradle file by navigating to `File -> Sync Project with Gradle Files` to apply the changes.
-<br>
 
-4. Add a `BlankFragment` by navigating to `File -> New -> Fragment -> Fragment (Blank)`, and select **Kotlin** as the source language, then click **Finish**. <br>
+4. Add a `BlankFragment` by navigating to `File -> New -> Fragment -> Fragment (Blank)`, and select **Kotlin** as the source language, then click **Finish**.
+
     ![Step4](images/dokka-setup/7.jpg)  
     <p align="center"><em>Figure 4.1: Adding Kotlin fragment for Dokka compatibility</em></p> <br>
 
     ![Step5](images/dokka-setup/8.jpg)  
-    <p align="center"><em>Figure 4.2: Selecting Kotlin as the fragment language</em></p>  <br>
+    <p align="center"><em>Figure 4.2: Selecting Kotlin as the fragment language</em></p>
 
-5. At the bottom-left corner of Android Studio, open **Terminal**. Type the following command in the terminal:  <br><br>
+5. At the bottom-left corner of Android Studio, open **Terminal**. Type the following command in the terminal:
+
     ```bash
     ./gradlew dokkaHtml
     ```  
     ![Step6](images/dokka-setup/9.jpg)  
-    <p align="center"><em>Figure 5.1: HTML documentation generation command</em></p>  <br>
+    <p align="center"><em>Figure 5.1: HTML documentation generation command</em></p>
 
     ![Step7](images/dokka-setup/10.jpg)  
-    <p align="center"><em>Figure 5.2: HTML documentation successfully generated</em></p>  <br>
+    <p align="center"><em>Figure 5.2: HTML documentation successfully generated</em></p>
 
-6. You can find the generated HTML documentation in the directory shown in the screenshot below:  <br>
+6. You can find the generated HTML documentation in the directory shown in the screenshot below:
+
     ![Step8](images/dokka-setup/11.jpg)  
-    <p align="center"><em>Figure 6.1: Open <b>index.html</b> to view the documentation</em></p>  <br>
-7. After opening the `index.html` file, the documentation will appear as a webpage in your browser:  <br>
+    <p align="center"><em>Figure 6.1: Open <b>index.html</b> to view the documentation</em></p>
+
+7. After opening the `index.html` file, the documentation will appear as a webpage in your browser:
+
     ![Step9](images/dokka-setup/12.jpg)  
     <p align="center"><em>Figure 7.1: The documentation file for the Smart Living Community project</em></p>
 
