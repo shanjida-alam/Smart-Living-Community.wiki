@@ -28,7 +28,9 @@ Before installing Dokka, ensure the following are available:
 
 ### Step-by-Step Installation
 1. At first Sync the gradle files with the project.
-2. Add the Dokka dependency to the project’s module level `build.gradle.kts` file:
+![Step1](images/dokka-setup/1.jpg)![Step2](images/dokka-setup/3.jpg)
+<p align="center"><em>Figure: </em></p>
+1. Add the Dokka dependency to the project’s module level `build.gradle.kts` file:
     ```gradle
     plugins {
         id("org.jetbrains.dokka") version "1.9.20"
@@ -37,8 +39,8 @@ Before installing Dokka, ensure the following are available:
 		dokkaPlugin("org.jetbrains.dokka:android-documentation-plugin:1.9.20")
 	}
     ```
-3. Sync the Gradle file from `file -> Sync Project with Gradle Files` to apply changes.
-4. Add a `BlankFragment` from `file -> New -> Fragment -> Fragment(Blank)` and select source language as **Kotlin** then click finish.
+2. Sync the Gradle file from `file -> Sync Project with Gradle Files` to apply changes.
+3. Add a `BlankFragment` from `file -> New -> Fragment -> Fragment(Blank)` and select source language as **Kotlin** then click finish.
 
 ### Common Installation Issues
 - Mismatch Java and Kotlin Version: There can be a mismatch between the Java version and the Kotlin JVM target version in your project.
