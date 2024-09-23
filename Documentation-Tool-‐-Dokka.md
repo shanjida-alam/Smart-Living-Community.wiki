@@ -50,10 +50,10 @@ Before installing Dokka, ensure the following are available:
     See the screenshots below for better understanding:
 
     ![Step2](images/dokka-setup/4.jpg)  
-    <p align="center"><em>Figure 2.1: Dokka plugin setup in Gradle</em></p>
+    <p align="center"><em>Figure 2.1: Add the annotated line inside plugins block</em></p>
 
     ![Step3](images/dokka-setup/6.jpg)  
-    <p align="center"><em>Figure 2.2: Syncing Gradle after Dokka plugin setup</em></p>
+    <p align="center"><em>Figure 2.2: Add the annotated line inside dependencies block</em></p>
 
 3. Sync the Gradle file by navigating to `File -> Sync Project with Gradle Files` to apply the changes.
 
