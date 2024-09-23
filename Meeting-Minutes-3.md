@@ -16,7 +16,7 @@
 
 1. Again, analyse the architectural patterns **MVP** and **MVVM** for analysing which pattern is suitable for our project.
 2. Finalise the **DFD** Level 1.
-3. **IH** will provide the **Meeting Agenda 3** for the next meeting.
+3. **SH** will provide the **Meeting Agenda 3** for the next meeting.
 
 # Actions
 
