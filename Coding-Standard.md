@@ -246,10 +246,11 @@ public class Order {
         this.price = price;
     }
 }
+```
 
 **Reason**: Providing a high-level overview of what the method/class does makes it much easier for others to understand its functionality without needing to examine the implementation details line by line.  
 
-### 4.3 XML Layout Comments  
+## 4.3 XML Layout Comments  
 Add comments in XML files to explain the section.  
 Example:  
  ```xml
