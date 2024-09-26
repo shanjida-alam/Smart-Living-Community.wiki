@@ -100,6 +100,41 @@ To generate documentation in formats like Javadoc or Markdown, change the task t
 - **Version Mismatch**: Ensure the Kotlin JVM target version and the Java version are the same.  
     ![VersionFix](images/dokka-setup/version.png)  
     <p align="center"><em>Figure: Ensure JVM target and Java version match</em></p>
+## A workthrough how JavaDoc comments can be prepared
+
+## Overview of JavaDoc
+Javadoc is a documentation tool provided by Oracle for generating API documentation in HTML format from Java source code. It uses special comments called "Javadoc comments" that are written in the source code and parsed to create user-friendly documentation.
+
+## Javadoc Comments
+Javadoc comments are written using `/** ... */` notation. These comments precede the class, method, or field definitions that they describe. Some common tags used in Javadoc are:
+
+- `@author` - Specifies the author of the code.
+- `@version` - Specifies the version of the code.
+- `@param` - Describes the parameters of a method.
+- `@return` - Describes what a method returns.
+- `@throws` - Lists the exceptions that a method can throw.
+
+Example:
+```java
+/**
+ * This class represents a simple calculator.
+ * 
+ * @author Jubaer
+ * @version 1.0
+ */
+public class Calculator {
+
+    /**
+     * Adds two integers.
+     * 
+     * @param a the first integer
+     * @param b the second integer
+     * @return the sum of a and b
+     */
+    public int add(int a, int b) {
+        return a + b;
+    }
+}
 
 ## 5. Pros and Cons of Dokka
 
