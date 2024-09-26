@@ -1,115 +1,298 @@
-# Naming Conventions
+## Contents
 
-## Variables
+1. [Naming Conventions](#naming-conventions)  
+   1.1. [Variables](#variables)  
+   1.2. [Constants](#constants)  
+   1.3. [Functions/Methods](#functionsmethods)  
+   1.4. [Classes](#classes)  
+   1.5. [XML Elements](#xml-elements)  
+   1.6. [Packages](#packages)  
+
+2. [Layout Conventions](#layout-conventions)  
+   2.1. [Indentation](#indentation)  
+   2.2. [Empty Lines](#empty-lines)  
+   2.3. [Braces](#braces)  
+
+3. [Member Order](#member-order)  
+
+4. [Code Comments](#code-comments)  
+   4.1. [Inline Comments](#inline-comments)  
+   4.2. [Method and Class Comments](#method-and-class-comments)  
+   4.3. [XML Layout Comments](#xml-layout-comments)  
+
+5. [Error Handling](#error-handling)  
+
+
+---
+
+
+# Chapter 1  
+## Naming Conventions  
+
+### 1.1 Variables  
 Use camelCase for variable names.  
-*Example:*  
-![Variable Example](images/CodingStandard/v1.PNG)  
-**Reason:** The use of capitalization in the middle of the variable helps distinguish individual words. This makes variable names easy to read and consistent with Java’s common practices.
+Example:  
+ ```java
+ int userAge;
+ ```
+**Reason**: The use of capitalization in the middle of the variable helps distinguish individual words. This makes variable names easy to read and consistent with Java’s common practices.  
 
-## Constants
-Constants should be written in `UPPERCASE_SNAKE_CASE`.  
-*Example:*  
-![Constant Example](images/CodingStandard/c1.PNG)  
-**Reason:** `UPPERCASE_SNAKE_CASE` makes constants stand out from other elements in the code. Since constants are meant to represent values that don't change, making them easily identifiable helps programmers quickly recognize them.
+### 1.2 Constants  
+Constants should be written in UPPERCASE_SNAKE_CASE.  
+Example:  
+ ```java
+ final int MAX_SPEED = 120;
+ ```
+**Reason**: UPPERCASE_SNAKE_CASE makes constants stand out from other elements in the code. Since constants are meant to represent values that don't change, making them easily identifiable helps programmers quickly recognize them.  
 
-## Functions/Methods
+### 1.3 Functions/Methods  
 Use camelCase for method names.  
-*Example:*  
-![Method Example](images/CodingStandard/f1.PNG)  
-**Reason:** This helps in naming methods in a way that reflects their actions, keeping your code clean and understandable.
+Example:  
+ ```java
+ public void calculateTotal() { ... }
+ ```
+**Reason**: This helps in naming methods in a way that reflects their actions, keeping your code clean and understandable.  
 
-## Classes
+### 1.4 Classes  
 Class names should be written in PascalCase.  
-*Example:*  
-![Class Example](images/CodingStandard/cl1.PNG)  
-**Reason:** PascalCase improves readability by capitalizing the first letter of each word in the class name. This convention is also a standard practice in Java.
+Example:  
+ ```java
+ public class UserProfile { ... }
+ ```
+**Reason**: PascalCase improves readability by capitalizing the first letter of each word in the class name. This convention is also a standard practice in Java.  
 
-## XML Elements
+### 1.5 XML Elements  
 Use lowercase and separate words with underscores.  
-*Example:*  
-![XML Example](images/CodingStandard/x1.PNG)  
-**Reason:** Using lowercase with underscores ensures that XML names remain consistent and compatible, avoiding case-sensitivity issues that might arise in different programming languages or systems, like Java. Separating words with underscores makes multi-word names more readable.
+Example:  
+ ```xml
+ <user_profile> ... </user_profile>
+ ```
+**Reason**: Using lowercase with underscores ensures that XML names remain consistent and compatible, avoiding case-sensitivity issues that might arise in different programming languages or systems, like Java. Separating words with underscores makes multi-word names more readable.  
 
-## Packages
+### 1.6 Packages  
 Use lowercase names, with no underscores, following the hierarchical naming structure.  
-*Example:*  
-![Package Example](images/CodingStandard/p1.PNG)  
-**Reason:** This is the standard practice for package names in Java and Android to ensure compatibility across different platforms.
+Example:  
+ ```java
+ package com.example.app;
+ ```
+**Reason**: This is the standard practice for package names in Java and Android to ensure compatibility across different platforms.  
 
-# Layout Conventions
+---
 
-## Indentation
+# Chapter 2  
+## Layout Conventions  
+
+### 2.1 Indentation  
 Use 4 spaces per indentation level. Do not use tabs.  
-*Example:*  
-![Indentation Example](images/CodingStandard/i1.PNG)  
-**Reason:** This creates a clear visual hierarchy in code structutr, making it easier to follow.
+Example:  
+ ```java
+ if (condition) {
+     executeTask();
+ }
+ ```
+**Reason**: This creates a clear visual hierarchy in code structure, making it easier to follow.  
 
-## Empty Lines
-Add an empty line between:
-- Methods
-- Blocks of unrelated code  
-*Example:*  
-![Empty Lines Example](images/CodingStandard/em1.PNG)  
-**Reason:** Using empty lines to separate different sections of code improves readability. This also helps to separate different sections of your code.
+### 2.2 Empty Lines  
+Add an empty line between:  
+- Methods  
+- Blocks of unrelated code.  
+Example:  
+ ```java
+ public void method1() { ... }  
+  
+ public void method2() { ... }
+ ```
+**Reason**: Using empty lines to separate different sections of code improves readability. This also helps to separate different sections of your code.  
 
-## Braces
+### 2.3 Braces  
 Always put the opening brace `{` on the same line as the statement.  
-*Example:*  
-![Braces Example](images/CodingStandard/B1.PNG)  
-**Reason:** Placing the opening brace on the same line as the statement makes the code more compact and readable, reducing unnecessary vertical space.
+Example:  
+ ```java
+ public class Sample {
+     public void method() {
+     }
+ }
+ ```
+**Reason**: Placing the opening brace on the same line as the statement makes the code more compact and readable, reducing unnecessary vertical space.  
 
-# Member Order
+---
 
+# Chapter 3  
+## Member Order  
 The member order defines the structure inside a class, ensuring consistency across the codebase.  
-**Recommended Order Inside a Class:**
-1. Constants
-2. Variables
-3. Constructors
-4. Methods: Public methods, followed by private methods  
-*Example:*  
-![Member Order Example](images/CodingStandard/m1.PNG)  
-**Reason:** This ordering follows a natural top-down structure. Constants provide class-level information, fields represent the object's state, constructors initialize the state, and methods define the behavior of the class. This logical order helps in understanding and maintaining the code structure.
+**Recommended Order Inside a Class**:  
+1. Constants  
+2. Variables  
+3. Constructors  
+4. Methods: Public methods followed by private methods  
 
-# Code Comments
+**Example**:  
+ ```java
+ public class Vehicle {
+     // Constant
+     private static final int MAX_SPEED = 180;
 
-## Inline Comments
+     // Variable
+     private int speed;
+
+     // Constructor
+     public Vehicle(int speed) {
+         this.speed = speed;
+     }
+
+     // Public Method
+     public int getSpeed() {
+         return speed;
+     }
+
+     // Private Method
+     private void checkSpeed() {
+         if (speed > MAX_SPEED) {
+             speed = MAX_SPEED;
+         }
+     }
+ }
+ ```
+**Reason**: This logical order helps in understanding and maintaining the code structure.  
+
+---
+
+# Chapter 4  
+## Code Comments  
+
+### 4.1 Inline Comments  
 Use inline comments to clarify complex logic.  
-*Example:*  
-![Inline Comments Example](images/CodingStandard/in1.PNG)  
-**Reason:** Using inline comments highlights why certain decisions were made.
+Example:  
+ ```java
+ int total = calculateTotal(); // Total amount calculated based on user input
+ ```
+**Reason**: Using inline comments highlights why certain decisions were made.  
 
-## Method and Class Comments
-Each method/class should have a Javadoc comment to describe its purpose, parameters, and return value (for methods).  
-*Example:*  
-![Method and Class Comments Example](images/CodingStandard/mcm1.PNG)  
-**Reason:** Even if the code is well-written, the purpose of a method/class and their behavior/functionality may not always be immediately clear from just the code itself. By providing a high-level overview of what the method/class does, you make it much easier for others to understand the method’s functionality without needing to examine its implementation details line by line.
+### 4.2 Method and Class Comments  
+Each method/class should have a Javadoc comment to describe its purpose, parameters, and return value (for methods). These comments help developers understand the purpose and behavior of a method or class without needing to read through the entire code. This is especially useful when working on large projects or when multiple developers are involved.  
 
-## XML Layout Comments
+**Example**:  
+
+In this example, we have a class `Order` with a method `calculateTotal`. The method calculates the total price of an order based on the quantity of an item and the price per item.
+
+```java
+/**
+ * Represents an order in an e-commerce system.
+ * The Order class holds details about the quantity of items and price per item,
+ * and it includes a method to calculate the total price.
+ */
+public class Order {
+
+    // Fields to store quantity and price per item
+    private int quantity;
+    private double price;
+
+    /**
+     * Constructor for the Order class.
+     * Initializes an order with the specified quantity and price per item.
+     *
+     * @param quantity The number of items in the order.
+     * @param price The price of a single item.
+     */
+    public Order(int quantity, double price) {
+        this.quantity = quantity;
+        this.price = price;
+    }
+
+    /**
+     * This method calculates the total price for the order.
+     * It multiplies the quantity of items by the price of each item.
+     *
+     * @return The total price for the order.
+     */
+    public double calculateTotal() {
+        return quantity * price;
+    }
+
+    /**
+     * Gets the quantity of items in the order.
+     *
+     * @return The quantity of items.
+     */
+    public int getQuantity() {
+        return quantity;
+    }
+
+    /**
+     * Sets the quantity of items in the order.
+     *
+     * @param quantity The new quantity of items.
+     */
+    public void setQuantity(int quantity) {
+        this.quantity = quantity;
+    }
+
+    /**
+     * Gets the price per item.
+     *
+     * @return The price of a single item.
+     */
+    public double getPrice() {
+        return price;
+    }
+
+    /**
+     * Sets the price per item.
+     *
+     * @param price The new price of a single item.
+     */
+    public void setPrice(double price) {
+        this.price = price;
+    }
+}
+```
+
+**Reason**: Providing a high-level overview of what the method/class does makes it much easier for others to understand its functionality without needing to examine the implementation details line by line.  
+
+## 4.3 XML Layout Comments  
 Add comments in XML files to explain the section.  
-*Example:*  
-![XML Layout Comments Example](images/CodingStandard/xc.PNG)  
-**Reason:** This helps in understanding the structure and purpose of different parts of your XML configuration.
+Example:  
+ ```xml
+ <!-- Layout for the user profile screen -->
+ <LinearLayout
+     android:orientation="vertical"
+     android:layout_width="match_parent"
+     android:layout_height="match_parent">
+ </LinearLayout>
+ ```
+**Reason**: This helps in understanding the structure and purpose of different parts of your XML configuration.  
 
-# Error Handling
+---
 
-- Use specific exceptions rather than catching or throwing generic exceptions.  
-  *Example:*  
-  ![Error Handling Example](images/CodingStandard/e1.PNG)  
-  **Reason:** Using specific exceptions like `IOException`, `SQLException`, or `NullPointerException` provides clear information about what went wrong making error handling more precise and informative.
+# Chapter 5  
+## Error Handling  
 
-- Avoid empty catch blocks.  
-  *Example:*  
-  ![Error Handling Example](images/CodingStandard/e2.PNG)  
-  **Reason:** Avoiding empty catch blocks ensures that errors are either properly handled or logged, preventing silent failures.
+### Specific Exceptions  
+Use specific exceptions rather than catching or throwing generic exceptions.  
+Example:  
+ ```java
+ try {
+     FileReader file = new FileReader("data.txt");
+ } catch (FileNotFoundException e) {
+     e.printStackTrace();
+ }
+ ```
+**Reason**: Using specific exceptions like `IOException`, `SQLException`, or `NullPointerException` provides clear information about what went wrong, making error handling more precise and informative.  
 
-# Code Reusability
+### Avoid Empty Catch Blocks  
+Avoid empty catch blocks.  
+Example:  
+ ```java
+ try {
+     // code that might throw an exception
+ } catch (IOException e) {
+     e.printStackTrace(); // Handle the exception
+ }
+ ```
+**Reason**: Avoiding empty catch blocks ensures that errors are either properly handled or logged, preventing silent failures.  
 
-- DRY (Don't Repeat Yourself)  
-  **Reason:** Avoid duplicating code by abstracting common logic into reusable methods or classes. This keeps codebase clean and maintainable.
+---
 
-- Use interfaces and abstract classes.  
-  **Reason:** It helps define shared behavior and promotes polymorphism.  This allows you to write more flexible and reusable code.
-  ![Code Reusability Example](images/CodingStandard/pl.PNG)
 
 ## References
 
