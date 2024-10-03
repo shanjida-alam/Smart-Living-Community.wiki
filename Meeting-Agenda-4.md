@@ -17,4 +17,4 @@
 
 # General Items
 
-* A Trello board needs to be opened and updated for the project. Team members will post tasks and details there. Columns need to be decided, and one person should be assigned the task to the board and invite others.
+* A Class Diagram needs to be created and updated for the project. Team members will contribute by defining the structure and details of each component. Key elements of the diagram need to be decided, and one person should be assigned the task to create the diagram and invite others to review and provide feedback.
