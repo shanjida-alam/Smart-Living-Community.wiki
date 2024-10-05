@@ -1,9 +1,8 @@
 # Date, Time, and Platform
-**07 October, 2024** | **12:30 PM** | **CSE-101**
+`07 October, 2024`  `12:30 PM`  `CSE-101`
 
 # Meeting Chair and Note Taker
-**Chair:** Jubaer Ahmad Khan  
-**Note Taker:** Hasneen Tamanna
+`Jubaer Ahmad Khan`  `Hasneen Tamanna`
 
 # Information Updates/Reminders
 
