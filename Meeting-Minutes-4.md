@@ -21,6 +21,6 @@
 
 | Action                                                | Allocated Member(s)        |   Deadline      |
 |:-----------------------------------------------------:|:--------------------------:|:---------------:|
-| **Implement MVVM**                                    | JK, SA, HT, SH, IH, TH     |   02/10/2024    |
+| **Implement MVVM**                                    | JK, SA, HT, SH, IH, TH     |   03/10/2024    |
 
 
