@@ -21,6 +21,6 @@
 
 | Action                                                | Allocated Member(s)        |   Deadline      |
 |:-----------------------------------------------------:|:--------------------------:|:---------------:|
-| **Research on Class Diagram For LivSmart**            | JK, SA, HT, SH, IH, TH     |   05/10/2024    |
+| **Implement MVVM**                                    | JK, SA, HT, SH, IH, TH     |   02/10/2024    |
 
 
