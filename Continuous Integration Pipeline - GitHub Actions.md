@@ -1,14 +1,14 @@
-# Continuous Integration for BMI Calculator App Using GitHub Actions
+# Continuous Integration for Smart Living Community Using GitHub Actions
 
 ## 1. Introduction
 
-In the modern software development lifecycle, the ability to deliver high-quality software quickly and efficiently is essential. Continuous Integration (CI) plays a vital role in this process by automating the build and testing of applications after every code change. This report details the steps involved in setting up Continuous Integration for a simple **BMI Calculator Android App** (Java + XML) using **GitHub Actions** and Gradle as the build tool.
+In the modern software development lifecycle, the ability to deliver high-quality software quickly and efficiently is essential. Continuous Integration (CI) plays a vital role in this process by automating the build and testing of applications after every code change. This report details the steps involved in setting up Continuous Integration for **Smart Living Community** (Which is a Java + XML project) using **GitHub Actions** and Gradle as the build tool.
 
 ## 2. Objective
 
 The primary objectives of this report are:
 - To understand what Continuous Integration (CI) is and why it is needed.
-- To provide a step-by-step guide for setting up CI for the BMI Calculator project using GitHub Actions.
+- To provide a step-by-step guide for setting up CI for the Smart Living Community project using GitHub Actions.
 - To troubleshoot common issues encountered during the CI setup process.
 
 ## 3. What is Continuous Integration?
@@ -172,7 +172,7 @@ In some cases, you may encounter a permissions issue with the Gradle wrapper (`.
 | *Fig 12: After adding the line shown in Fig 10, now click on **Re-run all jobs** as depicted*                           |
 ## 9. Conclusion
 
-In this report, we covered Continuous Integration (CI) Pipeling basics and how to set it up using **GitHub Actions** for the BMI Calculator Android project. **CI** automates the process of building and testing your application, ensuring that integration issues are caught early, thus helping deliver higher-quality software faster. By following the step-by-step guide, you can now ensure that your BMI Calculator project is continuously built and tested with every code change.
+In this report, we covered Continuous Integration (CI) Pipeling basics and how to set it up using **GitHub Actions** for the Smart Living Community project. **CI** automates the process of building and testing your application, ensuring that integration issues are caught early, thus helping deliver higher-quality software faster. By following the step-by-step guide, you can now ensure that your Smart Living Community project is continuously built and tested with every code change.
 
 ## 10. References
 
