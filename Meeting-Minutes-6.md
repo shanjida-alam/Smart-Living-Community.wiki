@@ -9,6 +9,7 @@
 - Hasneen Tamanna (HT)  
 - Md.Tanvir Hossain Saon (TH)  
 - Jubaer Ahmad Khan (JK)
+- Solaimi Hamid (SH)  
 
 
 # Decisions for Sprint-1 Planning
