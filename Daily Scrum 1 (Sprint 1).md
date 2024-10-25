@@ -1,7 +1,7 @@
 ## **Meeting Notes - 26-10-2024**  
 
 ### **Date, Duration, and Location:**  
-`26-OCTOBER-2024` `6:00 PM` `20 Minutes` `Discord Voice Channel`  
+`28-OCTOBER-2024` `6:00 PM` `1 Hour 30 Minutes` `Discord Voice Channel`  
 
 ### Editor
 `Jubaer Ahmad Khan`
