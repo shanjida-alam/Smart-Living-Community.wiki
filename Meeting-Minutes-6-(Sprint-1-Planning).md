@@ -1,7 +1,7 @@
 ## **Meeting Notes - 25-10-2024**  
 
 # Date, Duration and Location:
-`25-OCTOBER-2024` `6:00 PM` ` 1 Hour 00 Minutes` `DISCORD VOICE CHANNEL` 
+`25-OCTOBER-2024` `8:00 PM` ` 1 Hour 00 Minutes` `DISCORD VOICE CHANNEL` 
 
 ### **Attendees:**  
 - **Shanjida Alam** (SA)  
@@ -13,7 +13,7 @@
 
 ## **Daily Scrum Time**  
 - **Frequency:** Every 2 days  
-- **Time:** 8:00 PM  
+- **Time:** 6:00 PM  
 
 ## **Scrum Roles**  
 
