@@ -22,7 +22,7 @@
 
 ## **Decisions from Daily Scrum 1**  
 
-1. Create branches using the format `<name>_<feature>`.
+1. Create github branches in project repo using the format `<name>_<feature>`.
 2. Design UI components for the project using XML and Java, ensuring adherence to proper documentation and coding standards.
 3. Team members assigned to Login and Registration should complete the backend integration with Firebase authentication.
 
