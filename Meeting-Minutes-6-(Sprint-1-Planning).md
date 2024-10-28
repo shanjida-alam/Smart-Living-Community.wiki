@@ -1,7 +1,7 @@
 ## **Meeting Notes - 25-10-2024**  
 
 # Date, Duration and Location:
-`25-OCTOBER-2024` `8:00 PM` ` 1 Hour 30 Minutes` `DISCORD VOICE CHANNEL` 
+`25-OCTOBER-2024` `6:00 PM` ` 1 Hour 00 Minutes` `DISCORD VOICE CHANNEL` 
 
 ### **Attendees:**  
 - **Shanjida Alam** (SA)  
@@ -32,4 +32,4 @@
 
 | Action                                                | Allocated Member(s)        |   Deadline      |
 |:-----------------------------------------------------:|:--------------------------:|:---------------:|
-| Creating **Product Backlog** and **Sprint-1 Backlog**    | SH, IH, TH ,SA, HT, JK     |   26/10/2024     |                 
+| Creating **Product Backlog** and **Sprint-1 Backlog** | SH, IH, TH ,SA, HT, JK     |   26/10/2024    |                 
