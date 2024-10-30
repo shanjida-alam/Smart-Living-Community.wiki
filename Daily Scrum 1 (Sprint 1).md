@@ -11,25 +11,19 @@
 - **Jubaer Ahmad Khan** (JK)  
 - **Solaimi Hamid** (SH)  
 
----
-
 ## **Daily Scrum Time**  
 - **Frequency:** Every 2 days  
 - **Time:** 6:00 PM  
-
----
 
 ## **Scrum Roles**  
 - **Scrum Master:** Jubaer Ahmad Khan (JK)  
 - **Product Owners:** Irtifa Haider (IH), Shanjida Alam (SA)  
 - **Development Team Members:** SH, IH, TH, SA, HT, JK  
 
----
-
 ## **Team Task Progress**  
 
 | **Tasks Completed**               | **Allocated Member(s)** |
-|-----------------------------------|-------------------------|
+|-----------------------------------|:-------------------------:|
 | Set up the `master` branch, integrated template code, created component navigation, and added necessary project dependencies | JK |
 | Created a new branch, developed the registration page, prepared the UI design, and pushed the branch `totinee-registration` to GitHub | HT |
 | Developed the residents' dashboard, checked data passing using dummy data, and worked on project documentation | TH |
@@ -37,4 +31,3 @@
 | Developed `ServiceRequestActivity`, `ServiceRequestAdapter`, `ServiceRequestViewModel`, `ServiceRequest Model`, and `activity_service_request` | SH |
 | Set up a new branch, designed the UI for the "Create Event" feature, and prepared to start working on the next UI design | IH |
 
----
