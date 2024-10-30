@@ -3,6 +3,8 @@
 ### **Date, Duration, and Location:**  
 `26-OCTOBER-2024` `6:00 PM` `20 Minutes` `Discord Voice Channel`  
 
+### Editor
+`Jubaer Ahmad Khan`
 ### **Attendees:**  
 - **Shanjida Alam** (SA)  
 - **Irtifa Haider** (IH)  
