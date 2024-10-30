@@ -17,7 +17,7 @@
 
 ## **Scrum Roles**  
 - **Scrum Master:** Jubaer Ahmad Khan (JK)  
-- **Product Owners:** Shanjida Alam (SA)  
+- **Product Owner:** Shanjida Alam (SA)  
 - **Development Team Members:** SH, IH, TH, SA, HT, JK  
 
 ## **Team Task Progress**  
