@@ -1,7 +1,7 @@
 ## **Meeting Notes - 28-10-2024**  
 
 ### **Date, Duration, and Location:**  
-`28-OCTOBER-2024` `6:00 PM` `20 Minutes` `Discord Voice Channel`  
+`28-OCTOBER-2024` `6:00 PM` `15 Minutes` `Discord Voice Channel`  
 
 ### **Attendees:**  
 - **Solaimi Hamid** (SH)  
