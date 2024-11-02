@@ -46,19 +46,96 @@
    * A few bugs from previous sprints were more complex than anticipated.
    * Communication around task dependencies needed improvement.
 
-## 4. Gather Data
+## 4. Sprint Performance Analysis
 
-* **What went well?**
-   * The team was able to implement user login and authentication successfully.
-   * Initial testing of the product dashboard was completed.
-   * Successfully read data from the firebase database and showing the resident profile.
-* **What didn't go well?**
-   * A few complex bugs from previous sprints took longer to fix than expected.
-   * Communication around task dependencies could have been improved.
-   * Arise complexity to updating data in the database.
-* **How can we improve**
-   * Allocate more time for complex bug fixes during sprint planning.
-   * Establish a weekly sync for team members handling interdependent tasks.
+## What Went Well? 🎉
+
+> ### Project Setup & Architecture
+* ✅ Successfully set up the master branch and integrated template code
+* ✅ Maintained single-activity architecture with multiple fragments
+* ✅ Established proper project dependencies and component navigation
+* ✅ Successfully integrated Firebase with the project
+
+> ### Feature Development
+✅ Completed major UI & Features implementations:
+  - Service Request functionality
+  - Registration system
+  - Login interface
+  - Various user dashboards (Resident, Secretary, Security Officer)
+  - Event management system
+  - Profile management features
+
+> ### Team Collaboration
+- ✅ Consistent attendance in daily scrums
+- ✅ Regular meetings every 2 days
+- ✅ Clear documentation of progress
+- ✅ Effective branch management and version control
+- ✅ Successfully merged 6 pull requests from teammates 
+
+> ### Technical Achievements
+- ✅ Successfully implemented email authentication
+- ✅ Unicode generation and assigning it for each resident
+- ✅ Integrated Firebase Firestore for data storage
+- ✅ Implemented MVVM architecture patterns
+- ✅ Created comprehensive navigation graphs to handle fragments
+
+## What Didn't Go Well? 🚧
+
+> ### Technical Challenges
+- ❌ Difficulties with RecyclerView integration
+- ❌ Issues with navigation graph flow
+- ❌ Challenges with data binding in XML layouts
+- ❌ Problems with Firebase connection (particularly for team members new to NoSQL)
+
+> ### Data Management Issues
+- ❌ Challenges in fetching and updating data from Firebase
+- ❌ Difficulties in proper data validation
+- ❌ Issues with database integration
+
+> ### Integration Challenges
+- ❌ Runtime errors during activity navigation
+- ❌ Problems with adapter class binding
+- ❌ Gradle configuration issues
+- ❌ Challenges in implementing email authentication properly
+
+> ### Individual Issues
+
+ - **Profile Management Delay** ❌  
+   - Feature progress impacted due to team member's health condition
+   - Unit testing phase pending completion
+   - Will be prioritized in the upcoming sprint
+
+ - **Event Management Status** ❌
+   - Development timeline affected by team member's illness
+   - Feature implementation partially completed
+   - Both feature completion and unit testing moved to next sprint
+
+## How Can We Improve? 📈
+
+> ### Technical Improvements
+1. Implement more comprehensive unit testing across all features
+2. Create detailed documentation for common issues and their solutions
+3. Establish standard practices for Firebase integration
+4. Set up regular code review sessions to catch issues early
+5. Organize the template codes, then discuss it with teammates to maintain team synchronization
+
+> ### Process Improvements
+1. Create templates for common implementations to avoid repetitive issues
+2. Establish a knowledge-sharing system for technical solutions
+3. Set up pair programming sessions for complex features
+4. Do a review for testing before pushing code to GitHub
+
+> ### Quality Assurance
+1. Implement systematic unit testing for all new features
+2. Create test cases (TDD) before implementation
+3. Establish error handling standards
+
+> ### Documentation
+1. Maintain up-to-date documentation for all features
+2. Create troubleshooting guides for common issues
+3. Document best practices for Firebase integration
+4. Keep clear records of architectural decisions
+5. Maintain the coding standards stictly
 
 ## 5. Discussion
 
