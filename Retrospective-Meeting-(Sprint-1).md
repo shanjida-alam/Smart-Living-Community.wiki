@@ -159,4 +159,5 @@ Key Topics
    * Improved task dependency communication is crucial for the next sprint.
    * Bug management will be addressed earlier in sprint planning.
 * **Feedback:**
-   * "You guys are doing good things, try to put more fuel on it" - Jubaer
+   * "You guys are doing good things, try to put more fuel on it" ~ Jubaer
+   * "Putting some extra effort will make this project great" ~ Irtifa
