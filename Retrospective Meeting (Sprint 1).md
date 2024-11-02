@@ -57,13 +57,17 @@
 * ✅ Successfully integrated Firebase with the project
 
 > ### Feature Development
-✅ Completed major UI & Features implementations:
-  - Service Request functionality
-  - Registration system
-  - Login interface
-  - Various user dashboards (Resident, Secretary, Security Officer)
-  - Event management system
-  - Profile management features
+ ✅ Completed major UI & Features implementations:
+
+ | Feature | Team Member |
+ |---------|------------|
+ | Service Request functionality | Mst.Solaimi Hamid |
+ | Registration system | Hasneen Tamanna |
+ | Login interface, Project templates | Jubaer Ahmad Khan |
+ | User Dashboards (Resident, Secretary, Security Officer) | Md.Tanvir Hossain Saon |
+ | Event management system | Irtifa Haider |
+ | Profile management features | Shanjida Alam |
+
 
 > ### Team Collaboration
 - ✅ Consistent attendance in daily scrums
@@ -101,12 +105,12 @@
 > ### Individual Issues
 
  - **Profile Management Delay** ❌  
-   - Feature progress impacted due to team member's health condition
+   - Feature progress impacted due to team member's (SA) health condition
    - Unit testing phase pending completion
    - Will be prioritized in the upcoming sprint
 
  - **Event Management Status** ❌
-   - Development timeline affected by team member's illness
+   - Development timeline affected by team member's (IH) illness
    - Feature implementation partially completed
    - Both feature completion and unit testing moved to next sprint
 
