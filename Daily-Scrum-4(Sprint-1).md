@@ -26,7 +26,7 @@
 
 ## **Team Task Progress**  
 
-1. **What did you do yesterday?**
+1. **Completed Task**
    - Shanjida Alam: 
 
      * Successfully fetched data from the database and displayed it in the user interface.
@@ -58,7 +58,7 @@
        * Implemented the **ServiceRequestFragment** for submitting service requests,using `Spinner`.
        * Created the **ServiceRequestModel** class with Firestore annotations for request properties.
        * Developed the **ResidentRequestViewModel** to manage service request submissions and handle Firestore callbacks.
-2. **What Issues has been raised??**
+2. **Issue Faced**
    
    - Shanjida Alam: 
      * Encountered challenges while fetching data from the database.
@@ -80,7 +80,7 @@
         * Encountered minor issues with **Firestore integration**, particularly around data fetching and error handling during submission.
         * Faced challenges in ensuring data validation before submission.
 
-3. **What will you do today?**
+3. **Upcoming Activities:**
    
    - Shanjida Alam: 
      * Conduct unit testing to ensure the functionality is working as expected.
