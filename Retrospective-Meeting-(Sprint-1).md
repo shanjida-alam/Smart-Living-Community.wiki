@@ -25,11 +25,11 @@
 
 * **Mood Check:** "How are you feeling about this sprint-1?"
    * **Responses:**
-      * Srijoni: "I've gained confidence"
+      * Solaimi: "I've gained confidence"
       * Shanjida: "Took me so much time, but eventually learned many things and gained more patience"
       * Irtifa: "A bit overwhelmed by the scope, but learned a lot."
       * Totinee: "Goes smooth so far, hoping to face new challenges"
-      * Saon: "Confident, but some tasks took longer than expected."
+      * Tanvir: "Confident, but some tasks took longer than expected."
       * Jubaer: "That was really a challenging task to setup the project template codes"
       
 
