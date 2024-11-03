@@ -34,4 +34,3 @@
 | Created a registration app, Integrated with Firebase, Checked data is being stored in firestore, Generated documentation, Implement email authentication for sending unitCodes | HT |
 | Modified the design of Resident Dashboard, Create Resident Dashboard app, Implemented modified design of resident dashboard | TH |
 | Explored firebase console, Established the connection between database and the project, Testing Fetching & Migration of firebase firestore database | JK |
-
