@@ -33,7 +33,7 @@
 | 3. SA     | Explored Test Driven Development | None       |Create User Interface for collecting the complaints , Create Complaints Model |
 | 4. TH     | Explored TDD resources and considered possible test cases for my feature. | None                 | Create the layout design and develop the necessary models for my feature. |                                          |
 | 5. HT     | Explored TDD videos and tutorials | None                 | Create UI for create bill, Create BillModel, push changes to github   |
-| 6. JK     | Explored TDD | None                 | Will work on Test case and model for my feature                                 |
+| 6. JK     | Explored TDD and started writing codes to implement it | None                 | Will work on Test case and model for my feature                                 |
 
 
 ## Notes
