@@ -3,14 +3,14 @@
 # Date, Duration and Location:
 `03-November-2024` `10:30 AM` ` 30 Minutes` `CSE ROOM 203` 
 
-### **Attendees:**  
+### **Attendees:** 
+- **Solaimi Hamid** (SH)  
 - **Shanjida Alam** (SA)  
 - **Irtifa Haider** (IH)  
 - **Hasneen Tamanna** (HT)  
 - **Md. Tanvir Hossain Saon** (TH)  
 - **Jubaer Ahmad Khan** (JK)  
-- **Solaimi Hamid** (SH)  
-
+ 
 ## **Daily Scrum Time**  
 - **Frequency:** Every 2 days  
 - **Time:** 6:00 PM  
