@@ -35,6 +35,5 @@
 | 5. HT     | Explored TDD videos and tutorials | None                 | Create UI for create bill, Create BillModel, push changes to github   |
 | 6. JK     | Explored TDD and started writing codes to implement it | None                 | Will work on Test case and model for my feature                                 |
 
-
 ## Notes
 - **Maintain a Single Activity with Multiple Fragments**: Ensure the project follows a single-activity structure, with navigation handled through multiple fragments. This approach promotes modularity, easier navigation management, and better alignment with modern Android architecture practices.
