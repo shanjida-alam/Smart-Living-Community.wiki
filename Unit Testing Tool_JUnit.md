@@ -25,6 +25,7 @@ testImplementation 'junit:junit:4.13.2'
 ```
 ### Step 2: Create a Test Class
 Let’s say we have a Calculator class in LivSmart that performs basic calculations. We create a corresponding test class, CalculatorTest, to test its methods.
+```java
 public class CalculatorTest {
     private Calculator calculator;
 
@@ -39,6 +40,7 @@ public class CalculatorTest {
         assertEquals("Addition result should be 8", 8, result);
     }
 }
+```
 - `@Before` annotation initializes the `Calculator` object before each test.
 - `@Test` annotation marks a test method, where we check the `add` method’s result.
 
