@@ -31,7 +31,13 @@
 | Created navigation graph for add service request, Design layout of add service request, Create RecyclerView, Modified layout | SH |
 | Updated SRS, Modified the Resident Profile UI Page | SA |
 | Created Fragment for Event View Card, Worked on Create Event Layout and Adapter File, Explored firebase console, Established the connection between database and the project | IH |
+<<<<<<< HEAD
 | Created a registration app, Integrated with firebase, Checked data is being stored in firestore, Generated documentation, Implement email authentication for sending unitCodes | HT |
 | Modified the design of Resident Dashboard, Create Resident Dashboard app, Implemented modified design of resident dashboard | TH |
 | Explored firebase console, Established the connection between database and the project, Testing Fetching & Migration of firebase firestore database | JK |
 
+=======
+| Created a registration app, Integrated with Firebase, Checked data is being stored in firestore, Generated documentation, Implement email authentication for sending unitCodes | HT |
+| Modified the design of Resident Dashboard, Create Resident Dashboard app, Implemented modified design of resident dashboard | TH |
+| Explored firebase console, Established the connection between database and the project, Testing Fetching & Migration of firebase firestore database | JK |
+>>>>>>> f1bd3874b489f0124fd271b9f8ab557222992838
