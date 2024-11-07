@@ -43,6 +43,7 @@ Some well-known Architectural Patterns:
 - **View**: Handles the presentation of data to the user. It is the user interface (UI) part that displays data and collects user input.
 - **Controller**: Acts as an intermediary between the Model and View. It processes user input from the View, updates the Model accordingly, and sends data back to the View.
 
+
 **Flow:**
 - User interacts with the **View** → **Controller** processes input → **Model** is updated → **View** is updated with new data.
 
@@ -72,32 +73,38 @@ Some well-known Architectural Patterns:
 ---
 
 ### 3. Model-View-ViewModel (MVVM)
+
 **Description:**
 - **Model**: Represents the data and business logic, similar to MVC and MVP.
 - **View**: Displays the data and provides user interaction, but with a key difference: it binds to the **ViewModel**.
-- **ViewModel**: An abstraction of the View, holding the logic for the View. It handles user input and data presentation, but it does not directly reference the View. The **View** and **ViewModel** communicate using **data binding**, where changes in one are automatically reflected in the other.
+- **ViewModel**: An abstraction of the View, holding the logic for the View. It handles user input and data presentation but does not directly reference the View. The **View** and **ViewModel** communicate using **data binding**, where changes in one are automatically reflected in the other.
+- **Repository**: Acts as an intermediary between the **Model** and **ViewModel**. It is responsible for managing data operations, such as fetching data from remote or local sources, and serves as a single source of truth for the application’s data.
+- **Utils**: Contains helper functions or classes that are shared across the application. These may include utilities for formatting data, managing dates and times, or handling common tasks to reduce code redundancy and improve maintainability.
 
 **Flow:**
-- User interacts with the **View** → **ViewModel** is updated through **data binding** → **Model** is updated → Changes in the **Model** are reflected in the **ViewModel** and automatically updated in the **View**.
+- User interacts with the **View** → **ViewModel** is updated through **data binding** → **Repository** retrieves or updates **Model** data → Changes in the **Model** are reflected in the **ViewModel** and automatically updated in the **View**.
 
 **Example:**
 - WPF (Windows Presentation Foundation) and Xamarin often use this pattern, as do modern Android architectures with tools.
 
 **Key Benefit:**
-- Automatic data binding between **View** and **ViewModel** reduces boilerplate code. The **ViewModel** contains no reference to the View, allowing easier unit testing.
+- Automatic data binding between **View** and **ViewModel** reduces boilerplate code. The **ViewModel** contains no reference to the View, allowing easier unit testing. The **Repository** centralizes data access, enhancing maintainability, and the **Util** layer provides shared resources, optimizing code reuse.
+
 
 ---
 
 ## Why MVVM for LivSmart:
 MVVM (Model-View-ViewModel) is a popular architectural pattern used in Android development, particularly with modern frameworks, because it separates the business logic from the user interface (UI) to make the application easier to maintain, test, and extend.
 
-MVVM (Model-View-ViewModel) is an ideal architectural pattern for the Liv Smart project due to its ability to separate the business logic from the user interface (UI), making the app more maintainable, scalable, and easier to test. In an application like Liv Smart, where users interact with various data sources (e.g., smart devices, user accounts, notifications, etc.), this separation ensures that changes in one layer do not affect the other layers.
-
+MVVM (Model-View-ViewModel) is an ideal architectural pattern for the Liv Smart project due to its ability to separate the business logic from the user interface (UI), making the app more maintainable, scalable, and easier to test. In an application like Liv Smart, where users interact with various data sources (e.g. user accounts, notifications, etc.), this separation ensures that changes in one layer do not affect the other layers. 
 When we say that MVVM separates business logic from the user interface (UI), it means that the parts of our application that handle the core functionality (like fetching and processing data, applying business rules) are kept completely separate from the parts that handle how things look and interact with the user (buttons, text fields, etc.).
 
 1. **Model (Business Logic)**: In Liv Smart, the Model layer will be responsible for managing data sources, like fetching device data from a remote server, storing user preferences, or handling notifications. This data layer is isolated from the UI, meaning any changes in the way data is fetched or stored won’t affect the user interface.
 2. **View (UI)**: The UI in Liv Smart will display the data to the user, such as showing device statuses or user notifications, and handle user interactions (like turning devices on/off or adjusting settings). The View is purely concerned with how the data looks and doesn’t need to worry about where the data comes from.
 3. **ViewModel (Mediator)**: The ViewModel connects the Model and the View by managing the data flow and preparing it for the UI. In Liv Smart, the ViewModel will be responsible for fetching device data, transforming it into a format that can be displayed by the View, and responding to user interactions.
+4. **Repository (Data Management)**: The **Repository** layer centralizes all data operations for **LivSmart** by providing a consistent API for the **ViewModel** to interact with data sources. Whether fetching data from a remote server or local database, the Repository ensures a single source of truth for the application’s data.
+
+5. **Utils (Helper Functions)**: In **LivSmart**, **Util** functions will help streamline common tasks across the app, like date formatting or string manipulation, improving code readability and maintainability.
 
 With MVVM, each component (Model, ViewModel, and View) has a single, clearly defined responsibility:
 
@@ -111,197 +118,433 @@ With MVVM, each component (Model, ViewModel, and View) has a single, clearly def
 - **Loose Coupling Between ViewModel and Model**: The ViewModel retrieves data from the Model but doesn’t depend on how the data is fetched or stored. You can switch from a REST API to a local database without changing the ViewModel’s logic. This separation ensures that data-related changes (like switching data sources) don’t affect how the app’s state is managed in the ViewModel.
 
 ---
+
+The app follows MVVM (Model-View-ViewModel) architecture pattern for better separation of concerns and maintainability.
+
+```
+com.example.smartlivingcommunity/
+├── data/
+│   ├── model/
+|   |   ├──EventDataModel            # Data models and entities
+│   └── repository/ 
+|   |   ├──EventRepository        # Data repositories
+├── ui/
+│   ├── view/
+│   │   ├── AddEventView 
+│   │   ├── MainActivity         # Main content using Fragment UI components
+│   │   ├── EventDetailsView
+│   │   ├── EventUpdateView  
+│   └── viewmodel/          # ViewModels for UI components
+│   │   ├── AddEventViewModel 
+│   │   ├── EventDetailsViewModel 
+│   │   ├── EventUpdateViewModel 
+└── utils/                  # Utility classes and helper functions
+```
 ## Example MVVM Implementation Code:
+
 
 ### 1. **Model Layer** (Handles the data)
 
 ```java
-// User.java (Model)
-public class User {
-    private String name;
-    private String email;
+// EventModel.java (Model)
+package com.example.createevent.data.model;
 
-    // Constructor
-    public User(String name, String email) {
-        this.name = name;
-        this.email = email;
+/**
+ * Represents an Event data model with details about an event.
+ * Includes information such as title, description, time, location, key, and image URL.
+ * This model is used for storing and retrieving event data from Firebase.
+ *
+ * @author Irtifa
+ */
+public class EventDataModel {
+
+    private String eventTitle; // The title of the event
+    private String eventDesc;  // A brief description of the event
+    private String eventTime;  // The time at which the event takes place
+    private String eventLocation; // The location where the event is held
+    private String key; // Unique key identifier for the event in the database
+
+
+    /**
+     * Default constructor for EventDataModel.
+     */
+    public EventDataModel() {}
+
+    /**
+     * Parameterized constructor for creating an EventDataModel with specific details.
+     *
+     * @param eventTitle     The title of the event.
+     * @param eventDesc      The description of the event.
+     * @param eventTime      The time of the event.
+     * @param eventLocation  The location of the event.
+     */
+    public EventDataModel(String eventTitle, String eventDesc, String eventTime, String eventLocation) {
+        this.eventTitle = eventTitle;
+        this.eventDesc = eventDesc;
+        this.eventTime = eventTime;
+        this.eventLocation = eventLocation;
     }
 
-    // Getters
-    public String getName() {
-        return name;
+    // Getters and setters
+
+    /**
+     * Gets the unique key identifier for the event.
+     *
+     * @return The key of the event.
+     */
+    public String getKey() {
+        return key;
     }
 
-    public String getEmail() {
-        return email;
+    /**
+     * Sets the unique key identifier for the event.
+     *
+     * @param key The key to set for the event.
+     */
+    public void setKey(String key) {
+        this.key = key;
     }
+
+    /**
+     * Gets the title of the event.
+     *
+     * @return The title of the event.
+     */
+    public String getEventTitle() {
+        return eventTitle;
+    }
+
+    /**
+     * Gets the description of the event.
+     *
+     * @return The description of the event.
+     */
+    public String getEventDesc() {
+        return eventDesc;
+    }
+
+    /**
+     * Gets the time of the event.
+     *
+     * @return The time of the event.
+     */
+    public String getEventTime() {
+        return eventTime;
+    }
+
+    /**
+     * Gets the location of the event.
+     *
+     * @return The location of the event.
+     */
+    public String getEventLocation() {
+        return eventLocation;
+    }
+
+
 }
 ```
 2. Repository (Responsible for providing data, could be from API or database)
 ```java
-// UserRepository.java
-import androidx.lifecycle.MutableLiveData;
+// EventRepository.java
+package com.example.createevent.data.repository;
 
-import java.util.ArrayList;
-import java.util.List;
+import androidx.annotation.NonNull;
+import com.example.createevent.data.model.EventDataModel;
+import com.google.firebase.firestore.CollectionReference;
+import com.google.firebase.firestore.FirebaseFirestore;
 
-public class UserRepository {
+/**
+ * Repository class for handling event data operations in Firebase.
+ * Provides methods for adding, updating, and deleting events from Firebase Firestore.
+ * This class interacts with Firebase Firestore and serves as a data layer for the application's ViewModel.
+ *
+ * @author Irtifa
+ */
+public class EventRepository {
 
-    private List<User> userList = new ArrayList<>();
+    private final CollectionReference eventsCollection;
 
-    public UserRepository() {
-        // Sample data
-        userList.add(new User("John Doe", "john.doe@example.com"));
-        userList.add(new User("Jane Smith", "jane.smith@example.com"));
+    /**
+     * Initializes the EventRepository, setting up references to the Firebase Firestore
+     * collection for event data storage.
+     */
+    public EventRepository() {
+        FirebaseFirestore db = FirebaseFirestore.getInstance();
+        eventsCollection = db.collection("events");
     }
 
-    public MutableLiveData<List<User>> getUsers() {
-        MutableLiveData<List<User>> usersLiveData = new MutableLiveData<>();
-        usersLiveData.setValue(userList); // Setting the sample data in LiveData
-        return usersLiveData;
+    /**
+     * Saves an event to Firestore.
+     *
+     * @param eventDataModel The event data to save.
+     * @param callback       A callback to notify the result of the save operation.
+     */
+    public void saveEvent(EventDataModel eventDataModel, OnEventCallback callback) {
+        eventsCollection.add(eventDataModel)
+                .addOnSuccessListener(documentReference -> callback.onCallback(true))
+                .addOnFailureListener(e -> callback.onCallback(false));
+    }
+
+    /**
+     * Updates an existing event in Firestore.
+     *
+     * @param key            The document ID of the event to update.
+     * @param eventDataModel The updated event data.
+     * @param callback       A callback to notify the result of the update operation.
+     */
+    public void updateEvent(String key, EventDataModel eventDataModel, OnEventCallback callback) {
+        if (key == null || key.isEmpty()) {
+            callback.onCallback(false);
+            return;
+        }
+
+        eventsCollection.document(key)
+                .set(eventDataModel)
+                .addOnCompleteListener(task -> callback.onCallback(task.isSuccessful()))
+                .addOnFailureListener(e -> callback.onCallback(false));
+    }
+
+    /**
+     * Deletes an event from Firestore.
+     *
+     * @param key      The document ID of the event to delete.
+     * @param callback A callback to notify the result of the delete operation.
+     */
+    public void deleteEvent(@NonNull String key, OnEventCallback callback) {
+        if (key == null || key.isEmpty()) {
+            callback.onCallback(false);
+            return;
+        }
+
+        eventsCollection.document(key)
+                .delete()
+                .addOnSuccessListener(aVoid -> callback.onCallback(true))
+                .addOnFailureListener(e -> callback.onCallback(false));
+    }
+
+    /**
+     * Interface for callback to handle asynchronous event operations.
+     */
+    public interface OnEventCallback {
+        void onCallback(boolean success);
     }
 }
+
 ```
 3. ViewModel Layer (Handles business logic and exposes data to the UI)
 ```java
-// UserViewModel.java
+// AddEventViewModel.java
+package com.example.createevent.ui.viewmodel;
+
 import androidx.lifecycle.LiveData;
 import androidx.lifecycle.MutableLiveData;
 import androidx.lifecycle.ViewModel;
+import com.example.createevent.data.model.EventDataModel;
+import com.example.createevent.data.repository.EventRepository;
 
-import java.util.List;
+/**
+ * ViewModel for managing event data in the Add Event feature.
+ * This ViewModel communicates with the EventRepository for data operations
+ * and maintains LiveData objects for observing data changes in the UI.
+ * @author Irtifa
+ */
+public class AddEventViewModel extends ViewModel {
 
-public class UserViewModel extends ViewModel {
+    private final EventRepository eventRepository; // Repository for handling data operations
+    private final MutableLiveData<String> title = new MutableLiveData<>();
+    private final MutableLiveData<String> description = new MutableLiveData<>();
+    private final MutableLiveData<String> time = new MutableLiveData<>();
+    private final MutableLiveData<String> location = new MutableLiveData<>();
+    private final MutableLiveData<Boolean> isSaved = new MutableLiveData<>(false);
 
-    private final UserRepository userRepository;
-    private final MutableLiveData<List<User>> usersLiveData;
-
-    public UserViewModel() {
-        userRepository = new UserRepository();
-        usersLiveData = userRepository.getUsers();
+    public AddEventViewModel(EventRepository eventRepository) {
+        this.eventRepository = new EventRepository(); // Initializes the EventRepository
     }
 
-    public LiveData<List<User>> getUsersLiveData() {
-        return usersLiveData;
-    }
-}
-```
-4.View Layer (Activity) (UI observing the ViewModel)
-```java
-// MainActivity.java
-import android.os.Bundle;
-import androidx.appcompat.app.AppCompatActivity;
-import androidx.lifecycle.Observer;
-import androidx.lifecycle.ViewModelProvider;
-import androidx.recyclerview.widget.LinearLayoutManager;
-import androidx.recyclerview.widget.RecyclerView;
+    // Getters for LiveData
+    public LiveData<String> getTitle() { return title; }
+    public LiveData<String> getDescription() { return description; }
+    public LiveData<String> getTime() { return time; }
+    public LiveData<String> getLocation() { return location; }
+    public LiveData<Boolean> isSaved() { return isSaved; }
 
-import java.util.List;
+    // Setters for updating event data in LiveData
+    public void setTitle(String title) { this.title.setValue(title); }
+    public void setDescription(String description) { this.description.setValue(description); }
+    public void setTime(String time) { this.time.setValue(time); }
+    public void setLocation(String location) { this.location.setValue(location); }
 
-public class MainActivity extends AppCompatActivity {
+    /**
+     * Saves the event data using the EventRepository.
+     * Constructs an EventDataModel with the current field values
+     * and passes it to the repository for saving.
+     */
+    public void saveEvent() {
+        if (title.getValue() != null && description.getValue() != null &&
+                time.getValue() != null && location.getValue() != null) {
 
-    private UserViewModel userViewModel;
-    private RecyclerView recyclerView;
-    private UserAdapter userAdapter;
+            EventDataModel newEvent = new EventDataModel(
+                    title.getValue(),
+                    description.getValue(),
+                    time.getValue(),
+                    location.getValue()
+            );
 
-    @Override
-    protected void onCreate(Bundle savedInstanceState) {
-        super.onCreate(savedInstanceState);
-        setContentView(R.layout.activity_main);
-
-        recyclerView = findViewById(R.id.recyclerView);
-        recyclerView.setLayoutManager(new LinearLayoutManager(this));
-
-        userAdapter = new UserAdapter();
-        recyclerView.setAdapter(userAdapter);
-
-        // ViewModel initialization
-        userViewModel = new ViewModelProvider(this).get(UserViewModel.class);
-
-        // Observe the data and update the UI
-        userViewModel.getUsersLiveData().observe(this, new Observer<List<User>>() {
-            @Override
-            public void onChanged(List<User> users) {
-                // Update the UI when the data changes
-                userAdapter.setUserList(users);
-            }
-        });
-    }
-}
-```
-5. RecyclerView Adapter (For displaying the list of users)
-```java
-// UserAdapter.java
-import android.view.LayoutInflater;
-import android.view.View;
-import android.view.ViewGroup;
-import android.widget.TextView;
-
-import androidx.annotation.NonNull;
-import androidx.recyclerview.widget.RecyclerView;
-
-import java.util.List;
-
-public class UserAdapter extends RecyclerView.Adapter<UserAdapter.UserViewHolder> {
-
-    private List<User> userList;
-
-    public void setUserList(List<User> users) {
-        this.userList = users;
-        notifyDataSetChanged(); // Notify the RecyclerView that data has changed
-    }
-
-    @NonNull
-    @Override
-    public UserViewHolder onCreateViewHolder(@NonNull ViewGroup parent, int viewType) {
-        View view = LayoutInflater.from(parent.getContext())
-                .inflate(android.R.layout.simple_list_item_2, parent, false);
-        return new UserViewHolder(view);
-    }
-
-    @Override
-    public void onBindViewHolder(@NonNull UserViewHolder holder, int position) {
-        User user = userList.get(position);
-        holder.nameTextView.setText(user.getName());
-        holder.emailTextView.setText(user.getEmail());
-    }
-
-    @Override
-    public int getItemCount() {
-        return userList == null ? 0 : userList.size();
-    }
-
-    static class UserViewHolder extends RecyclerView.ViewHolder {
-        TextView nameTextView, emailTextView;
-
-        public UserViewHolder(@NonNull View itemView) {
-            super(itemView);
-            nameTextView = itemView.findViewById(android.R.id.text1);
-            emailTextView = itemView.findViewById(android.R.id.text2);
+            // Pass event data to repository
+            eventRepository.saveEvent(newEvent, success -> isSaved.setValue(success));
         }
     }
 }
+
 ```
-6. XML Layout
+4.View Layer (Activity) (UI observing the ViewModel)
+```java
+// AddEventView.java
+package com.example.createevent.ui.view;
+
+import android.os.Bundle;
+
+import androidx.activity.EdgeToEdge;
+import androidx.appcompat.app.AppCompatActivity;
+import androidx.core.graphics.Insets;
+import androidx.core.view.ViewCompat;
+import androidx.core.view.WindowInsetsCompat;
+
+import com.example.createevent.R;
+
+/**
+ * Activity class for adding a new event.
+ * Handles the layout and UI setup for adding event details.
+ * @author Irtifa
+ */
+public class AddEventView extends AppCompatActivity {
+
+    /**
+     * Called when the activity is first created.
+     * Sets up the UI and applies edge-to-edge window insets handling.
+     *
+     * @param savedInstanceState If the activity is being re-initialized after previously being shut down,
+     *                           this Bundle contains the data it most recently supplied.
+     */
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+
+        // Enables edge-to-edge layout in this activity
+        EdgeToEdge.enable(this);
+
+        // Sets the content view for the activity
+        setContentView(R.layout.activity_add_event);
+
+        // Applies window insets to the main view to handle system bars' padding
+        ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {
+            Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
+            v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
+            return insets;
+        });
+    }
+}
+
+```
+6. XML Layout 
+
 ```xml
+<!--acitivity_add_event-->
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context=".MainActivity">
+    android:orientation="vertical"
+    tools:context=".ui.view.AddEventView">
 
-    <androidx.recyclerview.widget.RecyclerView
-        android:id="@+id/recyclerView"
+    <androidx.cardview.widget.CardView
         android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        android:layout_margin="16dp"
-        app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintEnd_toEndOf="parent" />
-</androidx.constraintlayout.widget.ConstraintLayout>
+        android:layout_height="wrap_content"
+        android:layout_marginTop="50dp"
+        android:layout_marginEnd="20dp"
+        android:layout_marginStart="20dp"
+        app:cardCornerRadius="30dp"
+        app:cardElevation="20dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_gravity="center_horizontal"
+            android:padding="20dp"
+            android:background="@drawable/lavender_border">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Enter Event Data"
+                android:textSize="30sp"
+                android:textAlignment="center"
+                android:textColor="@color/lavender"/>
+
+
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:id="@+id/uploadEvent"
+                android:background="@drawable/lavender_border"
+                android:layout_marginTop="20dp"
+                android:padding="16dp"
+                android:hint="Enter Event name"
+                android:gravity="start|center_vertical"
+                android:textColor="@color/lavender"/>
+
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="80dp"
+                android:id="@+id/uploadDesc"
+                android:background="@drawable/lavender_border"
+                android:layout_marginTop="20dp"
+                android:padding="16dp"
+                android:hint="Enter description"
+                android:gravity="start|center_vertical"
+                android:textColor="@color/lavender"/>
+
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:id="@+id/uploadTime"
+                android:background="@drawable/lavender_border"
+                android:layout_marginTop="20dp"
+                android:padding="16dp"
+                android:hint="Enter Time"
+                android:gravity="start|center_vertical"
+                android:textColor="@color/lavender"/>
+
+            <EditText
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:id="@+id/uploadLoc"
+                android:background="@drawable/lavender_border"
+                android:layout_marginTop="20dp"
+                android:padding="16dp"
+                android:hint="Enter Location"
+                android:gravity="start|center_vertical"
+                android:textColor="@color/lavender"/>
+
+            <Button
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:text="Add Event"
+                android:id="@+id/saveButton"
+                android:textSize="18sp"
+                android:layout_marginTop="20dp"
+                app:cornerRadius = "20dp"/>
+
+        </LinearLayout>
+
+    </androidx.cardview.widget.CardView>
+
+</ScrollView>
 ```
 ---
 # Why Not Other Patterns?
