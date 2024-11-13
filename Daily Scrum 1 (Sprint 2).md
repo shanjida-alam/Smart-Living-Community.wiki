@@ -29,10 +29,10 @@
 | MEMBER(S) | What we did yesterday? | What problems faced? | What will do today? |
 |-----------|-----------------------------------------------------|----------------------|----------------------------------------------------------------|
 | 1. SH     | Explored TDD resources and considered possible test cases for my feature. | None                 | Solve the testcases and develop the necessary models for my feature.    |
-| 2. IH     | Explored resources on TDD,Created new branch for My feature and Push it to Git| None                 |Will generate test case for my feature   |
-| 3. SA     | Explored Test Driven Development | None       |Create User Interface for collecting the complaints , Create Complaints Model |
-| 4. TH     | Explored TDD resources and considered possible test cases for my feature. | None                 | Create the layout design and develop the necessary models for my feature. |                                          |
-| 5. HT     | Explored TDD videos and tutorials | None                 | Create UI for create bill, Create BillModel, push changes to github   |
+| 2. SA     | Explored Test Driven Development | None       |Create User Interface for collecting the complaints , Create Complaints Model |
+| 3. IH     | Explored resources on TDD,Created new branch for My feature and Push it to Git| None                 |Will generate test case for my feature   |
+| 4. HT     | Explored TDD videos and tutorials | None                 | Create UI for create bill, Create BillModel, push changes to github   |
+| 5. TH     | Explored TDD resources and considered possible test cases for my feature. | None                 | Create the layout design and develop the necessary models for my feature. |                                          
 | 6. JK     | Explored TDD and started writing codes to implement it | None                 | Will work on Test case and model for my feature                                 |
 
 ## Notes

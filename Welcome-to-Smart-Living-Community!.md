@@ -58,15 +58,81 @@ The Smart Living Community App is designed to provide a user friendly interface.
 	<p align="center">
   <img src="images/Workflow1.png" alt="image description" />
 </p>
-# Assests
+
+# Assets
 The Smart Living Community project needs multiple assets which are:
 
-Physical Infrastructure Assets:
+## 1. **User Interface (UI) Assets:**
 
-1.Landscape designs, plants, trees, and smart irrigation systems.
-2.Rooftop gardens and eco-friendly roofing materials.
+  - **Icons:**  
+  Icons for service requests, notifications, user profiles, settings, etc.  
+  
+  - **Images:**  
+  High-quality images for different service categories (e.g., plumbing, electrical).  
+  
+  - **Buttons:**  
+  Custom-designed buttons for submitting requests, managing tasks, or navigating between pages.  
+  
+  - **Banners and Logos:**  
+  Branding elements such as a logo for the Smart Living Community and any promotional banners.  
+  
+  - **Color Palette & Fonts:**  
+  Consistent colors and typography for a cohesive visual theme.
 
-Safety and Security Assets:
-1.Emergency Alarm Asset
-2.Video monitoring Asset
+## 2. **Data Assets:**
+
+  - **Sample Data Files:**  
+  JSON or XML files with example user data, service requests, notifications, and system configurations.  
+  
+  - **Database Schema:**  
+  A structured model for Firestore collections to support user profiles, service requests, and manager records.
+
+## 3. **Audio Assets:**
+
+  - **Notification Sounds:**  
+  Custom sound files for notifications on service updates or new messages.  
+  
+  - **Feedback Sounds:**  
+  Simple sounds for actions like button clicks or successful form submissions.
+
+## 4. **Code Assets:**
+
+  - **View Models:**  
+  Components for managing the UI state and data binding for various fragments and activities.  
+
+  - **Repository Classes:**  
+  Classes that interface with Firestore or other data sources to handle data retrieval and updates.  
+  
+  - **Utility Classes:**  
+  Helper classes for common functions (e.g., date formatting, network checks).  
+  
+  - **Adapters:**  
+  List and view adapters for displaying service request lists, notifications, etc.  
+  
+  - **Test Cases:**  
+  JUnit and Mockito tests for testing functionalities within the MVVM architecture.
+
+## 5. **Network Assets:**
+
+  - **API Configurations:**  
+  If any external APIs are integrated (e.g., weather updates, chat integrations).  
+  
+  - **Mock Network Requests:**  
+  Mock responses to simulate network conditions during development and testing.
+
+## 6. **Documentation Assets:**
+
+  - **User Manual:**  
+  Guide explaining how to use the Smart Living Community app, covering both resident and manager functionalities.  
+
+  - **Developer Documentation:**  
+  Documentation of the codebase, architecture (e.g., MVVM pattern usage), and major classes/components.
+
+## 7. **Other Visual Assets:**
+
+  - **Charts and Graphs Assets:**  
+  Visual representations for displaying analytics or service status updates.  
+
+  - **Backgrounds & Patterns:**  
+  Custom backgrounds or decorative elements to enhance visual appeal.
 
