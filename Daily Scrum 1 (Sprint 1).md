@@ -28,7 +28,7 @@
 
 | MEMBER(S) | What we did yesterday? | What problems faced? | What will do today? |
 |-----------|-----------------------------------------------------|----------------------|----------------------------------------------------------------|
-| 1. SH     | Developed `ServiceRequestActivity`, `ServiceRequestAdapter`, `ServiceRequestViewModel`, `ServiceRequest Model` and `activity_service_request` | Integrated RecyclerView and Updated the navigation graph                | Ddsign User Interface for Service Request   |
+| 1. SH     | Developed `ServiceRequestActivity`, `ServiceRequestAdapter`, `ServiceRequestViewModel`, `ServiceRequest Model` and `activity_service_request` | Integrated RecyclerView and Updated the navigation graph                | Design User Interface for Service Request   |
 | 2. SA     | Created the resident profile interface, set up a new branch and started planning upcoming feature development | Flow of navigation graph               |Update SRS  |
 | 3. IH     | Set up a new branch, designed the UI for the "Create Event" feature  | None       |Prepare to start working on the next UI design |
 | 4. HT     |Created a new branch,developed the registration page,  prepared the UI design, and pushed the branch `totinee-registration` to GitHub  | None                 | Create registration app, integrate with firebase |                                          |
