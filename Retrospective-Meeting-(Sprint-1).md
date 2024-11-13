@@ -9,7 +9,7 @@
 * **Duration:** 45 minutes
 
 **Attendees:**
-* **Solaimi Hamid** (SH)
+* **Mst.Solaimi Hamid** (SH)
 * **Shanjida Alam** (SA)
 * **Irtifa Haider** (IH)
 * **Hasneen Tamanna** (HT)
